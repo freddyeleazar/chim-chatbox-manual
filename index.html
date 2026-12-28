@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manual práctico del chatbox de CHIM para Skyrim SE: modos, botones, tono, Rechat, Soulgaze, ejemplos y consejos.">
+  <meta name="theme-color" content="#0d0b09">
+  <meta property="og:title" content="CHIM Chat · Manual de uso">
+  <meta property="og:description" content="Guía práctica del chatbox de CHIM para Skyrim SE: modos, botones, tono, Rechat, Soulgaze, ejemplos y consejos.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://freddyeleazar.github.io/chim-chatbox-manual/">
+  <meta property="og:image" content="https://freddyeleazar.github.io/chim-chatbox-manual/assets/img/overview-pins.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://freddyeleazar.github.io/chim-chatbox-manual/">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <title>CHIM Chat · Manual de uso</title>
+  <link rel="stylesheet" href="assets/css/manual.css?v=1.2">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="topbar">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sidebar">☰ Menú</button>
+    <div class="topbar-title">CHIM Chat · Manual</div>
+    <a class="btn btn-ghost" href="#chuleta" style="padding:6px 10px;font-size:12px">Chuleta</a>
+  </header>
+  <div class="sidebar-overlay"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <a class="brand" href="#inicio">
+      <span class="brand-mark">C</span>
+      <span class="brand-text">
+        <strong>CHIM Chat</strong>
+        <span>Manual de uso · Español</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Secciones">
+      <div class="side-label">Empezar</div>
+      <a href="#inicio"><span class="ico">✦</span> Portada</a>
+      <a href="#primeros-pasos"><span class="ico">🚀</span> Primeros pasos</a>
+      <a href="#vista-general"><span class="ico">🗺️</span> Vista general</a>
+      <div class="side-label">Controles</div>
+      <a href="#targets"><span class="ico">🎯</span> Objetivos y BGL</a>
+      <a href="#perfil"><span class="ico">🧩</span> Perfil y LLM Model</a>
+      <a href="#mood"><span class="ico">🎭</span> Tono (Mood)</a>
+      <a href="#modo"><span class="ico">🎚️</span> Mode</a>
+      <div class="nav nav-sub" aria-label="Modos">
+        <a href="#modo-standard">Standard</a>
+        <a href="#modo-whisper">Whisper</a>
+        <a href="#modo-close">Close</a>
+        <a href="#modo-shout">Shout</a>
+        <a href="#modo-narrator">Narrator</a>
+        <a href="#modo-director">Director</a>
+        <a href="#modo-cheat">Cheat Mode</a>
+        <a href="#modo-hypnosis">Hypnosis</a>
+        <a href="#modo-smartwait">Smart Wait</a>
+        <a href="#modo-autochat">Auto Chat</a>
+        <a href="#modo-inject">Event Inject</a>
+        <a href="#modo-injectchat">Inject &amp; Chat</a>
+      </div>
+      <a href="#rechat"><span class="ico">💬</span> Rechat Mode</a>
+      <a href="#botones"><span class="ico">🔘</span> Botones</a>
+      <a href="#fila-inferior"><span class="ico">🧰</span> Fila inferior</a>
+      <a href="#contexto"><span class="ico">📜</span> Contexto reciente</a>
+      <div class="side-label">Sacarle partido</div>
+      <a href="#tips"><span class="ico">💡</span> Tips y errores</a>
+      <a href="#chuleta"><span class="ico">📌</span> Chuleta rápida</a>
+      <a href="#tutoriales"><span class="ico">🎬</span> Mini tutoriales</a>
+    </nav>
+
+    <div class="sidebar-card">
+      <strong>CHIM Chat · Manual</strong>
+      Basado en CHIM 3.5.1 y en el comportamiento real del servidor. La interfaz del juego está en inglés; aquí se explica todo en español.
+      <br><br>
+      <a href="https://github.com/freddyeleazar/chim-chatbox-manual" target="_blank" rel="noopener">Ver en GitHub ↗</a>
+    </div>
+  </aside>
+
+  <main class="main" id="contenido">
+    <div class="wrap">
+
+      <!-- ===================== PORTADA ===================== -->
+      <header class="hero" id="inicio">
+        <div class="eyebrow">Manual del jugador</div>
+        <h1>CHIM Chat<br><span class="accent">Manual de uso</span></h1>
+        <p class="lead">Todo lo que necesitas para hablar con los NPC de Skyrim, dirigir escenas, lanzar secretos, inventar acontecimientos y sacar partido al chatbox de CHIM sin tocar archivos ni consolas.</p>
+        <div class="hero-meta">
+          <span class="pill">🎮 Skyrim SE 1.6.1170</span>
+          <span class="pill">🧩 CHIM 3.5.1</span>
+          <span class="pill">💬 Interfaz en inglés, guía en español</span>
+          <span class="pill">📅 Actualizado: 28 dic 2026</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn primary" href="#vista-general">Empezar por lo básico</a>
+          <a class="btn" href="#modo">Ver los 12 modos</a>
+          <a class="btn btn-ghost" href="#chuleta">Chuleta rápida</a>
+        </div>
+      </header>
+
+      <section class="section" id="primeros-pasos">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Ruta rápida</div>
+            <h2>Primeros pasos en 5 minutos</h2>
+          </div>
+        </div>
+        <p class="intro">Si es tu primera vez con el chatbox, haz solo esto. Con estos cinco pasos ya puedes jugar; el resto del manual es para cuando quieras sacarle más partido.</p>
+
+        <div class="callout tip">
+          <strong>🚪 Cómo abrir y cerrar el chat</strong>
+          <p>Abre el chat con la <strong>tecla de chat de CHIM</strong> que tengas asignada en el MCM de CHIM (sección de controles/teclas). No hay una tecla universal igual para todos los perfiles: usa la tuya. Para cerrarlo, pulsa <kbd>Esc</kbd> o la <strong>×</strong> de arriba a la derecha. Después de <strong>Send</strong> el chat suele cerrarse solo para volver al juego; vuelve a abrirlo con la misma tecla cuando quieras seguir.</p>
+        </div>
+
+        <div class="three-col">
+          <div class="card">
+            <h4>1. Abre el chat</h4>
+            <p>Pulsa tu tecla de chat mirando la escena. Verás el panel con <strong>TARGETS</strong> a la izquierda y <strong>CHIM Chat</strong> en el centro.</p>
+          </div>
+          <div class="card">
+            <h4>2. Deja lo básico</h4>
+            <p>Deja <strong>Auto</strong>, <strong>Standard</strong> y tono <strong>— (No mood)</strong>. Con eso ya puedes hablar con el NPC que tengas delante o al que mires.</p>
+          </div>
+          <div class="card">
+            <h4>3. Habla y pulsa Send</h4>
+            <p>Escribe algo como <em>“Hola, ¿quién eres?”</em> y pulsa <strong>Send</strong> o <kbd>Enter</kbd>. El NPC responderá y podrá hacer alguna acción.</p>
+          </div>
+          <div class="card">
+            <h4>4. Prueba los atajos</h4>
+            <p>Sin cambiar de modo, escribe <code>%No mires ahora…</code> para susurrar, <code>(Un cuervo entra por la ventana…)</code> para improvisar un evento o <code>@Describe la escena…</code> para narrar.</p>
+          </div>
+          <div class="card">
+            <h4>5. Guarda antes de innovar</h4>
+            <p>Los modos <strong>Director</strong>, <strong>Hypnosis</strong>, <strong>Cheat Mode</strong> y las acciones de <strong>Narrator</strong> pueden cambiar NPC u objetos. Guarda la partida antes de probarlos.</p>
+          </div>
+          <div class="card">
+            <h4>6. Si quieres seguir</h4>
+            <p>Pulsa <strong>Continue Speaking</strong> para que el NPC amplíe; si quieres silencio, <strong>Stop All Dialogue</strong>; si algo se atasca, <strong>Halt AI Actions</strong>.</p>
+          </div>
+        </div>
+
+        <div class="toc-grid">
+          <a class="toc-card" href="#vista-general"><b>🗺️ Vista general</b><span>Qué es cada zona de la pantalla.</span></a>
+          <a class="toc-card" href="#modo"><b>🎚️ Los 12 modos</b><span>Fichas con ejemplos y consejos.</span></a>
+          <a class="toc-card" href="#chuleta"><b>📌 Chuleta rápida</b><span>Quiero hacer X → modo/botón que uso.</span></a>
+          <a class="toc-card" href="#tutoriales"><b>🎬 Mini tutoriales</b><span>Recetas paso a paso.</span></a>
+        </div>
+      </section>
+
+      <section class="section" id="vista-general">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Primer vistazo</div>
+            <h2>Vista general del chatbox</h2>
+          </div>
+        </div>
+        <p class="intro">El chatbox es el panel que abre la conversación con CHIM. Arriba eliges <strong>a quién hablas</strong> y <strong>cómo</strong>; en el centro escribes tu mensaje; abajo tienes los botones de control y el <strong>Contexto reciente</strong> que la IA usará para responder.</p>
+        <div class="chips" aria-label="Palabras que verás en esta guía">
+          <span class="chip"><b>NPC:</b> personaje no jugador</span>
+          <span class="chip"><b>BGL:</b> Background Life, vida autónoma del NPC</span>
+          <span class="chip"><b>Mood:</b> tono de tu personaje</span>
+          <span class="chip"><b>Rechat:</b> continuación automática entre NPC</span>
+          <span class="chip"><b>LLM Model:</b> selector de modelo</span>
+        </div>
+
+        <figure>
+          <img src="assets/img/overview-pins.jpg" width="1324" height="590" decoding="async" alt="Captura anotada del chatbox de CHIM con 12 números señalando sus zonas: objetivos, objetivo actual, perfil, modo, modelo, Rechat, tono, mensaje, botones, fila inferior, borrar eventos y contexto reciente.">
+          <figcaption><strong>Figura 1.</strong> El chatbox con las zonas numeradas. Pulsa la imagen para ampliarla.</figcaption>
+        </figure>
+
+        <div class="legend-grid">
+          <a class="legend-item" href="#targets"><span class="legend-num">1</span><span><strong>TARGETS:</strong> lista de a quién puedes hablar (Auto, Everyone o un NPC concreto).</span></a>
+          <a class="legend-item" href="#targets"><span class="legend-num">2</span><span><strong>Current Target:</strong> el objetivo activo, su distancia y el botón <em>Add BGL</em>.</span></a>
+          <a class="legend-item" href="#perfil"><span class="legend-num">3</span><span><strong>Profile:</strong> perfil de IA asignado. Se abre para ver o cambiar ajustes del perfil.</span></a>
+          <a class="legend-item" href="#modo"><span class="legend-num">4</span><span><strong>Mode:</strong> los 12 modos de conversación. El más usado es <em>Standard</em>.</span></a>
+          <a class="legend-item" href="#perfil"><span class="legend-num">5</span><span><strong>LLM Model:</strong> ranura de modelo del perfil (Standard, Fast, Powerful, Experimental).</span></a>
+          <a class="legend-item" href="#rechat"><span class="legend-num">6</span><span><strong>Rechat Mode:</strong> cómo continúan las charlas entre NPC (Tight, Conversational, Group, Random).</span></a>
+          <a class="legend-item" href="#mood"><span class="legend-num">7</span><span><strong>Tono / Mood:</strong> botones de emoción para dar tono a tus líneas.</span></a>
+          <a class="legend-item" href="#botones"><span class="legend-num">8</span><span><strong>Cuadro de texto:</strong> aquí escribes lo que dices o la instrucción para el modo elegido.</span></a>
+          <a class="legend-item" href="#botones"><span class="legend-num">9</span><span><strong>Position y botones:</strong> mover el chat y controlar envío, continuación, parada y espera.</span></a>
+          <a class="legend-item" href="#fila-inferior"><span class="legend-num">10</span><span><strong>Vanilla Dialogue:</strong> activa o desactiva la captura de diálogos y charlas vanilla.</span></a>
+          <a class="legend-item" href="#fila-inferior"><span class="legend-num">11</span><span><strong>Soulgaze y Delete Events:</strong> capturas visuales y borrado de eventos recientes.</span></a>
+          <a class="legend-item" href="#contexto"><span class="legend-num">12</span><span><strong>Contexto reciente:</strong> las últimas líneas y eventos que la IA tiene delante.</span></a>
+        </div>
+
+        <div class="two-col">
+          <div class="card">
+            <h4>🧭 Cómo se usa en 20 segundos</h4>
+            <ol>
+              <li>Deja <strong>Auto</strong> en TARGETS y <strong>Standard</strong> en MODE.</li>
+              <li>Escribe tu frase en el cuadro y pulsa <strong>Send</strong> (o Enter).</li>
+              <li>El NPC elegido responde, habla y, si procede, ejecuta una acción.</li>
+              <li>Si quieres que siga hablando sin escribir, pulsa <strong>Continue Speaking</strong>.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>⌨️ Teclas básicas</h4>
+            <ul>
+              <li><kbd>Enter</kbd>: envía el mensaje.</li>
+              <li><kbd>Shift</kbd> + <kbd>Enter</kbd>: hace un salto de línea dentro del cuadro de texto.</li>
+              <li><kbd>Esc</kbd>: cierra el menú de perfil si está abierto o, si no, cierra el chat.</li>
+              <li>La <strong>X</strong> de arriba a la derecha también cierra el chat.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout tip">
+          <strong>💡 Consejo para empezar</strong>
+          <p>No necesitas tocar todos los controles para jugar. Durante una partida normal te bastará con <strong>Auto + Standard + No mood</strong>. Los modos especiales son herramientas puntuales: pruébalos de uno en uno.</p>
+        </div>
+
+        <div class="callout tech">
+          <strong>🧪 Nota técnica</strong>
+          <p>Las etiquetas visibles del chatbox están en inglés (TARGETS, PROFILE, MODE, RECHAT MODE, Send, etc.) incluso en la capa española. Esta guía mantiene esos nombres para que sepas qué botón pulsar y los explica en español.</p>
+        </div>
+      </section>
+
+      <!-- ===================== TARGETS ===================== -->
+      <section class="section" id="targets">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">A quién hablas</div>
+            <h2>TARGETS, Current Target y Add BGL</h2>
+          </div>
+        </div>
+        <p class="intro">La columna izquierda decide quién recibe tu mensaje. Es lo primero que debes mirar si un NPC no responde o responde otro.</p>
+
+        <figure class="fig-small">
+          <img src="assets/img/targets.jpg" width="307" height="412" loading="lazy" decoding="async" alt="Panel TARGETS con las opciones Auto, Everyone y los NPC Hadvar, Cornexio Matio, Goharth El Martillo y Brandling con sus distancias.">
+          <figcaption><strong>Figura 2.</strong> El panel TARGETS. La fila activa aparece con borde dorado; la distancia se muestra a la derecha.</figcaption>
+        </figure>
+
+        <h3>Qué significa cada fila</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Fila</th><th>Qué hace</th><th>Cuándo usarla</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Auto</strong> <span class="chip"><b>Mode</b></span></td>
+                <td>CHIM elige el objetivo según el contexto: lo que miras, el último NPC con el que hablas o la voz/interacción más cercana. Es el modo por defecto.</td>
+                <td>Para jugar normal y para hablar con quien estás mirando sin tocar la lista.</td>
+              </tr>
+              <tr>
+                <td><strong>Everyone</strong> <span class="chip"><b>Broadcast</b></span></td>
+                <td>Tu línea se dirige a todos los presentes. El objetivo actual muestra <em>Everyone (Broadcast)</em> y el servidor trata la entrada como conversación de grupo.</td>
+                <td>Brindis, avisos al grupo, órdenes colectivas o comentarios para una taberna llena.</td>
+              </tr>
+              <tr>
+                <td><strong>Nombre del NPC</strong> <span class="chip">3.8m</span></td>
+                <td>Fuerzas a que ese NPC sea el objetivo. Aparece el sufijo <em>(Override)</em> cuando la selección es manual. Puede mostrar una puntuación de afinidad si existe una relación guardada.</td>
+                <td>Cuando Auto elige a otra persona o quieres asegurarte de hablar con alguien concreto.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4>Detalles útiles</h4>
+        <ul>
+          <li><strong>Pulsar un NPC</strong> lo marca como objetivo manual. Si vuelves a pulsar ese mismo NPC (o pulsas <strong>Auto</strong>), quitas el forzado y vuelves al automático.</li>
+          <li>La distancia en metros te ayuda a saber si está cerca. Los NPC lejanos pueden no oír un susurro o una frase normal.</li>
+          <li>La afinidad solo aparece cuando el servidor tiene guardada una relación para ese NPC; no aparece en Auto, Everyone ni Narrator.</li>
+          <li>Al cambiar de modo, el chatbox limpia la selección manual y vuelve a <strong>Auto</strong> (o a <strong>Everyone</strong> si Auto no está disponible) para evitar mantener un objetivo forzado sin querer.</li>
+        </ul>
+
+        <h3>Current Target y Add BGL</h3>
+        <p><strong>Current Target</strong> muestra el objetivo real que se usará ahora mismo, con su distancia. <strong>Add BGL</strong> solo aparece cuando hay un único NPC real seleccionado (incluido un Auto que haya resuelto a un NPC); no aparece con Everyone, con el Narrador ni sin objetivo.</p>
+        <p><strong>Background Life (BGL)</strong> es la simulación de vida autónoma de CHIM: un NPC añadido puede tener actividades propias cuando no lo miras o no está en tu grupo. Añadirlo o quitarlo desde este botón no cambia su seguimiento ni sus acciones actuales.</p>
+
+        <div class="ui-mock" aria-label="Estados del botón Add BGL">
+          <div class="ui-mock-title"><span>Add BGL · estados del botón</span><span class="ui-badge">Background Life</span></div>
+          <div class="ui-row">
+            <span class="ui-badge">Loading…</span><span>→</span>
+            <span class="ui-btn gold">Add BGL</span><span>→</span>
+            <span class="ui-badge">Adding…</span><span>→</span>
+            <span class="ui-btn">In BGL (plugin antiguo)</span><span>/</span>
+            <span class="ui-btn">Remove BGL</span><span>→</span>
+            <span class="ui-badge">Removing…</span>
+          </div>
+          <p style="margin:8px 0 0;color:var(--muted)">Con el plugin actual, un NPC añadido muestra <strong>Remove BGL</strong> y pasa por <strong>Removing…</strong> al quitarlo; con un plugin antiguo puede verse <strong>In BGL</strong> deshabilitado en su lugar. Añadir a un NPC a Background Life lo mete en la simulación de vida autónoma de CHIM (actividades fuera de tu vista). Quitarlo lo marca como “no inscrito” y evita que vuelva a añadirse automáticamente hasta que lo añadas tú de nuevo.</p>
+        </div>
+
+        <div class="examples">
+          <div class="example">
+            <span class="ex-num">1</span>
+            <div class="ex-body"><span class="say">Hadvar → Add BGL</span><span class="why">Añade a tu seguidor a Background Life para que tenga actividad propia cuando no lo mires.</span></div>
+          </div>
+          <div class="example">
+            <span class="ex-num">2</span>
+            <div class="ex-body"><span class="say">Hadvar → Remove BGL</span><span class="why">Lo saca de Background Life sin despedirlo ni tocar su seguimiento en CHIM.</span></div>
+          </div>
+        </div>
+
+        <div class="callout tip">
+          <strong>💡 Consejos</strong>
+          <ul>
+            <li>Si un NPC no responde, primero mira <strong>Current Target</strong>: puede estar en <em>No target</em> o en otro NPC por un clic anterior.</li>
+            <li>Para dirigirte a un grupo pequeño que está delante, no uses Everyone si no quieres que también respondan los que pasan por allí: usa una fila de NPC concreta o el modo <strong>Close</strong>.</li>
+            <li>Si <strong>Add BGL</strong> está en <em>Loading…</em>, espera a que termine la carga de la partida; el botón se habilita cuando CHIM termina de preparar Background Life.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===================== PERFIL Y MODELO ===================== -->
+      <section class="section" id="perfil">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Ajustes de IA</div>
+            <h2>Profile y LLM Model</h2>
+          </div>
+        </div>
+        <p class="intro">Son los controles de <strong>cómo piensa</strong> el NPC. Para jugar normalmente no hace falta tocarlos; están para ajustar el comportamiento o la velocidad cuando quieras algo más fino.</p>
+
+        <figure>
+          <img src="assets/img/top.jpg" width="1026" height="196" loading="lazy" decoding="async" alt="Fila superior del chatbox: CHIM Chat, Current Target Hadvar con Add BGL, Profile Default Profile FIXED, Mode Standard, LLM Model Standard y Rechat Mode Conversational.">
+          <figcaption><strong>Figura 3.</strong> Fila superior: objetivo, perfil, modo, modelo y modo de Rechat.</figcaption>
+        </figure>
+
+        <h3>El botón Profile</h3>
+        <p>Muestra el perfil asignado y si es <strong>FIXED</strong> (siempre usa el mismo) o <strong>Random</strong> (elige entre los conectores configurados). Al pulsarlo se abre la ventana <strong>Profile &amp; LLM</strong>.</p>
+
+        <div class="ui-mock" aria-label="Esquema de la ventana Profile and LLM">
+          <div class="ui-mock-title"><span>Profile &amp; LLM</span><span>×</span></div>
+          <div class="ui-row"><span class="ui-badge">Hadvar</span><span>No profile slot · Default Profile</span></div>
+          <div class="ui-row"><span class="ui-badge">Assigned Profile</span><span class="ui-select">Default Profile ▾</span></div>
+          <div class="ui-row">
+            <span class="ui-btn">🎲 Random LLM <span class="ui-badge">OFF</span></span>
+            <span class="ui-btn">📃 Middle Term Memory <span class="ui-badge">OFF</span></span>
+          </div>
+          <div class="ui-row">
+            <span class="ui-btn">📘 Auto Diary <span class="ui-badge">OFF</span></span>
+            <span class="ui-btn">⏳ Auto Diary Wait <span class="ui-badge">OFF</span></span>
+          </div>
+          <p style="margin:8px 0 0;color:var(--muted)">Esquema de la ventana real. En esta instalación solo existe el perfil <strong>Default Profile</strong>, en modo <strong>FIXED</strong>.</p>
+        </div>
+
+        <ul>
+          <li><strong>Assigned Profile:</strong> permite asignar a un NPC concreto uno de los perfiles disponibles (ranuras 1–4). Solo se puede asignar cuando hay <strong>un único NPC</strong> seleccionado; con Everyone, el Narrador o sin objetivo aparece deshabilitado. El cambio afecta a ese NPC, no a toda la partida.</li>
+          <li><strong>Random LLM:</strong> cuando está activo, ese perfil va rotando entre sus conectores configurados de forma probabilística (no es un sorteo uniforme en cada respuesta: empieza con un 25 % de cambiar y la probabilidad sube si repite, hasta un máximo de 5 usos). Si solo hay una ranura configurada, no cambia nada; en esta instalación las cuatro ranuras usan el mismo conector, así que activarlo tampoco cambiaría el modelo. Mientras esté activo, el selector global <strong>LLM Model</strong> queda bloqueado (el tooltip lo indica: “Disable Random LLM on the target profile to change the LLM model.”).</li>
+          <li><strong>Middle Term Memory, Auto Diary y Auto Diary Wait:</strong> son valores por defecto del <strong>perfil</strong>; afectan a los NPC que usan ese perfil. Actívalos solo si sabes que quieres memoria de medio plazo o diario automático para ese perfil.</li>
+        </ul>
+
+        <h3>LLM Model</h3>
+        <p>Es un selector <strong>global</strong> de ranura del perfil. Cada opción apunta a una de las cuatro ranuras de conectores:</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Opción</th><th>Ranura del perfil</th><th>Qué significa</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Standard</strong></td><td>Conector primario</td><td>El modelo normal de conversación.</td></tr>
+              <tr><td><strong>Fast</strong></td><td>Conector secundario</td><td>Pensado para respuestas más rápidas si el perfil tiene un conector distinto aquí.</td></tr>
+              <tr><td><strong>Powerful</strong></td><td>Conector terciario</td><td>Pensado para respuestas más elaboradas si hay otro modelo asignado.</td></tr>
+              <tr><td><strong>Experimental</strong></td><td>Conector cuaternario</td><td>Ranura para probar otro modelo sin tocar las anteriores.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout warn">
+          <strong>⚠️ Importante en esta instalación</strong>
+          <p>Las cuatro opciones de <strong>LLM Model</strong> apuntan hoy al <strong>mismo</strong> modelo de conversación. Por eso, cambiar entre <strong>Standard, Fast, Powerful y Experimental</strong> no cambia la velocidad ni el modelo: todas dan el mismo resultado. El selector solo te servirá si algún día configuras conectores distintos en esas ranuras del perfil. Por la misma razón, activar <strong>Random LLM</strong> ahora no cambiaría de modelo (solo bloquearía el selector).</p>
+        </div>
+        <details class="tech-details">
+          <summary>Nota técnica: conectores de esta instalación</summary>
+          <p>El perfil 1 tiene las cuatro ranuras (<code>llm_primary_id</code>, <code>llm_secondary_id</code>, <code>llm_tertiary_id</code>, <code>llm_quaternary_id</code>) apuntando al conector 11, <code>CommandCode GLM-5.3 Flash (Diálogo)</code> (<code>max_tokens 750</code>, <code>reasoning_effort=low</code>). El formateador y las tareas de fondo usan el conector 12, <code>DeepSeek V4.1 Flash (Fondo)</code>, y el fallback es el conector 10, <code>DeepSeek V4 Flash</code>.</p>
+        </details>
+
+        <div class="examples">
+          <div class="example">
+            <span class="ex-num">1</span>
+            <div class="ex-body"><span class="say">Perfil Default Profile · FIXED · LLM Model Standard</span><span class="why">Configuración recomendada para jugar: un solo modelo estable para todos los NPC.</span></div>
+          </div>
+          <div class="example">
+            <span class="ex-num">2</span>
+            <div class="ex-body"><span class="say">Hadvar → Profile &amp; LLM → Asignar un perfil distinto</span><span class="why">Útil si en el futuro creas un perfil más narrativo para seguidores y otro más rápido para mercaderes.</span></div>
+          </div>
+        </div>
+
+        <div class="callout tip">
+          <strong>💡 Consejos</strong>
+          <ul>
+            <li>Si no vas a cambiar de modelo, deja <strong>LLM Model en Standard</strong> y <strong>Random LLM en OFF</strong>.</li>
+            <li>Si el selector LLM Model aparece atenuado, no está roto: el perfil del objetivo está en <strong>Random LLM</strong>.</li>
+            <li>Los interruptores de la ventana de perfil son del perfil, no una orden para el NPC. No los confundas con el modo <em>Hypnosis</em>, que sí reescribe la personalidad de un NPC concreto.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===================== MOOD ===================== -->
+      <section class="section" id="mood">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Cómo lo dices</div>
+            <h2>Tono del jugador (Mood)</h2>
+          </div>
+        </div>
+        <p class="intro">Los botones redondos encima del cuadro de texto indican <strong>con qué tono habla tu personaje</strong>. No cambian lo que dices, sino cómo lo dices, y ayudan a que el NPC reaccione de forma coherente.</p>
+
+        <figure class="fig-medium">
+          <img src="assets/img/mood.jpg" width="730" height="126" loading="lazy" decoding="async" alt="Fila de botones de tono: sin tono, feliz, triste, enfadado, molesto, asustado, sorprendido, confundido, desconfiado, juguetón, coqueto y lápiz para tono personalizado, con el campo de texto personalizado a la derecha.">
+          <figcaption><strong>Figura 4.</strong> Fila de Mood. El botón <strong>—</strong> es “sin tono”; el lápiz activa el tono personalizado.</figcaption>
+        </figure>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Botón</th><th>Nombre</th><th>Indicación que añade a tu línea</th></tr></thead>
+            <tbody>
+              <tr><td><strong>—</strong></td><td>No mood</td><td>Ninguna. Tu línea se envía tal cual.</td></tr>
+              <tr><td>😊</td><td>Happy</td><td>“habla con tono alegre”</td></tr>
+              <tr><td>🙁</td><td>Sad</td><td>“habla con tono triste”</td></tr>
+              <tr><td>😠</td><td>Angry</td><td>“habla con tono enfadado”</td></tr>
+              <tr><td>😒</td><td>Annoyed</td><td>“habla con tono molesto”</td></tr>
+              <tr><td>😨</td><td>Scared</td><td>“habla con tono asustado”</td></tr>
+              <tr><td>😮</td><td>Surprised</td><td>“habla con tono sorprendido”</td></tr>
+              <tr><td>😕</td><td>Confused</td><td>“habla con tono confundido”</td></tr>
+              <tr><td>🧐</td><td>Suspicious</td><td>“habla con tono desconfiado”</td></tr>
+              <tr><td>😏</td><td>Playful</td><td>“habla con tono juguetón”</td></tr>
+              <tr><td>😘</td><td>Flirty</td><td>“habla con tono coqueto”</td></tr>
+              <tr><td>✏️</td><td>Custom</td><td>“habla <em>tu texto personalizado</em>” (máximo 80 caracteres).</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4>Cómo funciona de verdad</h4>
+        <ul>
+          <li>En el juego verás solo los iconos; al pasar el ratón por encima aparece su nombre en inglés (Happy, Sad, Angry…). La tabla de arriba te ayuda a identificarlos.</li>
+          <li>El tono elegido se añade como una indicación entre paréntesis a tu línea en el historial de la conversación (internamente en inglés; por ejemplo, “(speaks in a happy tone.)”). La IA lo lee como contexto de interpretación.</li>
+          <li>Tu elección se guarda en el propio chat y se recupera al volver a abrir el chat o la partida: si eliges 😊, seguirá activo hasta que elijas otro o vuelvas a <strong>—</strong>.</li>
+          <li>El modo <strong>Director</strong> no envía tono (no es una línea hablada por tu personaje). <strong>Hypnosis</strong> y <strong>Smart Wait</strong> tampoco usan el selector de tono.</li>
+          <li>Si eliges <strong>Custom</strong> y dejas el texto vacío, el chat no se envía y te pide que describas el tono o elijas otro (máximo 80 caracteres).</li>
+        </ul>
+
+        <div class="examples">
+          <div class="example">
+            <span class="ex-num">1</span>
+            <div class="ex-body"><span class="say">Qué alegría volver a verte, Hadvar.</span><span class="why">Con <strong>😊 Happy</strong> seleccionado: tu personaje suena amistoso y el NPC puede responder con más calidez.</span></div>
+            <button class="copy-btn" type="button">Copiar</button>
+          </div>
+          <div class="example">
+            <span class="ex-num">2</span>
+            <div class="ex-body"><span class="say">No me hagas esperar otra vez.</span><span class="why">Con <strong>😠 Angry</strong> seleccionado: marca enfado sin que tengas que escribir “estoy enfadado”.</span></div>
+            <button class="copy-btn" type="button">Copiar</button>
+          </div>
+          <div class="example">
+            <span class="ex-num">3</span>
+            <div class="ex-body"><span class="say">Claro, seguro que fue un dragón.</span><span class="why">Con <strong>✏️ Custom</strong> y el texto «con ironía y cansancio»: matiz que no tiene botón propio.</span></div>
+            <button class="copy-btn" type="button">Copiar</button>
+          </div>
+        </div>
+
+        <div class="callout tip">
+          <strong>💡 Consejos</strong>
+          <ul>
+            <li>Usa el tono con moderación: describe <strong>cómo</strong> lo dices, no hace falta escribir “con tono…” en la frase.</li>
+            <li>En tono personalizado, frases cortas funcionan mejor: “con ironía”, “con prisa”, “como si estuvieras herido”.</li>
+            <li>Si una conversación normal empieza a sonar rara, vuelve a <strong>— (No mood)</strong> para descartar que el tono esté sesgando las respuestas.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===================== MODOS ===================== -->
+      <section class="section" id="modo">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">El corazón del chatbox</div>
+            <h2>MODE: los 12 modos explicados</h2>
+          </div>
+        </div>
+        <p class="intro">El selector <strong>Mode</strong> decide qué hace CHIM con lo que escribes. La mayoría de modos son <strong>diálogo</strong>; otros convierten tu texto en una escena, una orden de director, una espera narrada o un evento del mundo. Aquí tienes cada uno con ejemplos reales y sacados del comportamiento del código.</p>
+
+        <figure class="fig-tiny">
+          <img src="assets/img/modemenu.jpg" width="236" height="301" loading="lazy" decoding="async" alt="Menú desplegable de Mode con los 12 modos: Standard, Whisper, Close, Shout, Narrator, Director, Cheat Mode, Hypnosis, Smart Wait, Auto Chat, Event Inject e Inject & Chat.">
+          <figcaption><strong>Figura 5.</strong> El menú de Mode abierto. El botón <strong>?</strong> junto a “MODE” recuerda los atajos de un solo uso.</figcaption>
+        </figure>
+
+        <h3>Atajos de un solo uso</h3>
+        <p>Si empiezas tu mensaje con uno de estos símbolos, CHIM aplica ese modo <strong>solo en ese mensaje</strong> y no cambia el modo guardado. Mientras escribes, la etiqueta del modo muestra una vista previa (por ejemplo, <em>Whisper (%)</em>).</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Símbolo al inicio</th><th>Modo para ese mensaje</th><th>Ejemplo rápido</th></tr></thead>
+            <tbody>
+              <tr><td><code>%</code></td><td>Whisper</td><td><code>%No mires ahora…</code></td></tr>
+              <tr><td><code>%%</code></td><td>Close</td><td><code>%%Escuchad todos…</code></td></tr>
+              <tr><td><code>!!</code></td><td>Shout</td><td><code>!!¡Hadvar, ven aquí!</code></td></tr>
+              <tr><td><code>@</code></td><td>Narrator</td><td><code>@Describe la tormenta…</code></td></tr>
+              <tr><td><code>&gt;</code></td><td>Director</td><td><code>&gt;Haz que Hadvar se despida…</code></td></tr>
+              <tr><td><code>#</code></td><td>Cheat Mode</td><td><code>#dame 1000 monedas de oro</code></td></tr>
+              <tr><td><code>**</code></td><td>Auto Chat</td><td><code>**agradece al herrero…</code></td></tr>
+              <tr><td><code>((…))</code></td><td>Event Inject</td><td><code>((Empieza a llover…))</code></td></tr>
+              <tr><td><code>(…)</code></td><td>Inject &amp; Chat</td><td><code>(Un cuervo entra por la ventana…)</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout tip">
+          <strong>💡 El truco más rentable del chatbox</strong>
+          <p>Deja el selector en <strong>Standard</strong> y usa los prefijos para lo puntual: <code>%</code> para susurrar, <code>@</code> para narrar, <code>(…)</code> para improvisar un evento, <code>**</code> para que tu personaje diga algo elaborado. Así no tienes que cambiar de modo a cada rato.</p>
+        </div>
+
+        <div class="callout warn">
+          <strong>⚠️ Antes de leer los modos</strong>
+          <p>Los ejemplos son orientativos: CHIM manda la petición al servidor y el modelo decide la respuesta. En las acciones del juego, el resultado real depende de las acciones disponibles en tu partida, del NPC y de las comprobaciones del juego; que un NPC diga que hizo algo no demuestra por sí solo que la acción se ejecutó.</p>
+        </div>
+
+        <!-- STANDARD -->
+        <article class="mode-card mode-standard" id="modo-standard">
+          <div class="mode-head">
+            <span class="mode-badge">MODO 01</span>
+            <h3>Standard</h3>
+            <span class="mode-symbol">Sin símbolo · modo por defecto</span>
+          </div>
+          <div class="mode-body">
+            <p class="mode-summary">La conversación normal con el objetivo elegido. Es el modo para casi todo: charlar, preguntar, pedir cosas y seguir la historia.</p>
+            <div class="mode-tags"><span class="tag">A quién: Current Target (Auto, NPC o Everyone)</span><span class="tag">Usa tu tono Mood</span><span class="tag">Permite acciones y Rechat</span></div>
+            <ul>
+              <li>Usa el objetivo actual. Con <strong>Auto</strong> decide CHIM; con un NPC concreto fuerzas a quién hablas; con <strong>Everyone</strong> hablas en grupo.</li>
+              <li>El NPC responde con su personalidad y puede encadenar acciones de su perfil (seguir, esperar, comerciar, atacar, leer un libro, etc.) cuando la petición encaja.</li>
+              <li>Permite que la conversación continúe entre NPC (según Rechat) y que El Narrador intervenga cuando corresponde.</li>
+            </ul>
+            <h4>Ejemplos</h4>
+            <div class="examples">
+              <div class="example"><span class="ex-num">1</span><div class="ex-body"><span class="say">Cuéntame qué pasó en Helgen, Hadvar.</span><span class="why">Pregunta directa al objetivo; el NPC responde en su estilo.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">2</span><div class="ex-body"><span class="say">¿Tienes algún trabajo para mí?</span><span class="why">Conversación normal con un NPC que puede ofrecer una tarea o responder en personaje.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">3</span><div class="ex-body"><span class="say">Sígueme y espérame junto a la puerta.</span><span class="why">Petición con posible acción de seguidor; el resultado depende de las acciones disponibles y de la escena.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">4</span><div class="ex-body"><span class="say">**agradece al herrero con humildad y promete pagarle cuando puedas</span><span class="why">Dentro de Standard, el prefijo <code>**</code> hace un Auto Chat de un solo uso.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+            </div>
+            <div class="callout tip"><strong>💡 Consejos</strong><ul><li>Si no estás usando un modo especial, vuelve siempre a Standard; es el más predecible.</li><li>Si el NPC responde a otra persona, pulsa su fila en TARGETS o pulsa Auto.</li><li>Para dar una orden compleja (seguir, esperar, venir), háblale como lo harías en la vida real: “Ven conmigo”, “Espérame aquí”, “Dame eso”.</li></ul></div>
+          </div>
+        </article>
+
+        <!-- WHISPER -->
+        <article class="mode-card mode-whisper" id="modo-whisper">
+          <div class="mode-head">
+            <span class="mode-badge">MODO 02</span>
+            <h3>Whisper</h3>
+            <span class="mode-symbol"><code>%</code> al inicio</span>
+          </div>
+          <div class="mode-body">
+            <p class="mode-summary">Hablas en susurro a un NPC cercano. El radio de escucha se reduce y el servidor indica al modelo que responda en voz baja, con discreción y en privado.</p>
+            <div class="mode-tags"><span class="tag">A quién: NPC cercano</span><span class="tag">Privado y de radio corto</span><span class="tag">Sin Rechat ni narración aleatoria</span></div>
+            <ul>
+              <li>Pensado para secretos, confidencias o palabras que no deben oír los demás.</li>
+              <li>El servidor añade una instrucción explícita de susurro y el historial guarda la marca de susurro; en la petición de susurro no se encadenan charlas entre NPC ni interjecciones del Narrador.</li>
+              <li>Si el NPC está demasiado lejos o no tienes un objetivo claro, puede no oírte: acércate o selecciónalo en TARGETS.</li>
+            </ul>
+            <h4>Ejemplos</h4>
+            <div class="examples">
+              <div class="example"><span class="ex-num">1</span><div class="ex-body"><span class="say">%No mires ahora, pero hay alguien vigilándonos desde la puerta.</span><span class="why">Secreto para un solo NPC; los demás no deberían captarlo.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">2</span><div class="ex-body"><span class="say">%Pásame la llave sin que se entere el resto del grupo.</span><span class="why">Entrega discreta; usa Whisper para que sea en voz baja.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">3</span><div class="ex-body"><span class="say">%¿De verdad confías en el jarl? Respóndeme bajito.</span><span class="why">Confidencia personal con un NPC cercano.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+            </div>
+            <div class="callout tip"><strong>💡 Consejos</strong><ul><li>Usa Whisper con un único NPC; si seleccionas Everyone estás pidiendo un susurro a todo el mundo y pierde sentido.</li><li>No sirve para discursos ni para llamar a alguien que está al otro lado de la plaza: para eso está <strong>Shout</strong>.</li><li>El saludo en susurro no abre charla entre NPC, así que es perfecto cuando quieres controlar tú la conversación.</li></ul></div>
+          </div>
+        </article>
+
+        <!-- CLOSE -->
+        <article class="mode-card mode-close" id="modo-close">
+          <div class="mode-head">
+            <span class="mode-badge">MODO 03</span>
+            <h3>Close</h3>
+            <span class="mode-symbol"><code>%%</code> al inicio</span>
+          </div>
+          <div class="mode-body">
+            <p class="mode-summary">Hablas en voz privada a un grupo pequeño que está cerca de ti. El plugin calcula quién puede oír a corta distancia (unos 200 unidades; 100 si vas agachado) y el servidor indica a la IA que solo esas personas pueden escuchar y participar.</p>
+            <div class="mode-tags"><span class="tag">A quién: grupo cercano</span><span class="tag">Radio corto ~200 u (100 agachado)</span><span class="tag">El respondedor no excluye a los demás oyentes</span></div>
+            <ul>
+              <li>Es el punto intermedio entre <strong>Standard</strong> (hablar normal) y <strong>Whisper</strong> (un solo NPC en voz baja).</li>
+              <li>Elegir un NPC como objetivo decide quién responde primero, pero los demás que estén dentro del radio también oyen y pueden intervenir.</li>
+              <li>En el historial aparece como “hablando en privado con…”; permite respuestas entre los presentes (Rechat), pero no interjecciones aleatorias del Narrador en esa petición.</li>
+            </ul>
+            <h4>Ejemplos</h4>
+            <div class="examples">
+              <div class="example"><span class="ex-num">1</span><div class="ex-body"><span class="say">%%Escuchad, el plan es entrar por la cocina y no tocar la campana.</span><span class="why">Explicas un plan a los que están cerca, sin que lo oiga toda la taberna.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">2</span><div class="ex-body"><span class="say">%%Chicos, necesito que me esperéis aquí dentro de diez minutos.</span><span class="why">Orden/aviso de grupo en voz privada.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">3</span><div class="ex-body"><span class="say">%%No lo comentéis en voz alta: creo que el mercader oculta algo.</span><span class="why">Comentario para la mesa o grupo cercano.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+            </div>
+            <div class="callout tip"><strong>💡 Consejos</strong><ul><li>Si es un secreto para una sola persona, usa <strong>Whisper</strong>. Si quieres que te oiga un grupo de 2–4 personas, <strong>Close</strong>.</li><li>Funciona especialmente bien con seguidores alrededor tuyo o en una mesa de taberna.</li><li>Recuerda que “privado” aquí significa “solo los que están muy cerca”; no es un canal cifrado.</li></ul></div>
+          </div>
+        </article>
+
+        <!-- SHOUT -->
+        <article class="mode-card mode-shout" id="modo-shout">
+          <div class="mode-head">
+            <span class="mode-badge">MODO 04</span>
+            <h3>Shout</h3>
+            <span class="mode-symbol"><code>!!</code> al inicio</span>
+          </div>
+          <div class="mode-body">
+            <p class="mode-summary">Hablas fuerte para que tu voz llegue más lejos. El plugin aumenta el alcance de la ruta y el servidor registra la línea como hablar en voz alta desde lejos.</p>
+            <div class="mode-tags"><span class="tag">A quién: NPC a distancia</span><span class="tag">Más alcance, sin privacidad</span><span class="tag">Para llamar la atención</span></div>
+            <ul>
+              <li>Úsalo para llamar a un seguidor que se quedó atrás, avisar a guardias o retar a alguien desde lejos.</li>
+              <li>No es un canal privado: mucha más gente puede oírte y reaccionar.</li>
+              <li>El historial lo marca como hablar en voz alta desde lejos; la IA puede responder con un tono más alto o más público.</li>
+            </ul>
+            <h4>Ejemplos</h4>
+            <div class="examples">
+              <div class="example"><span class="ex-num">1</span><div class="ex-body"><span class="say">!!¡Hadvar, deja de mirar el mapa y ven aquí!</span><span class="why">Llamar a un seguidor que está lejos.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">2</span><div class="ex-body"><span class="say">!!¡Guardias, hay un ladrón en el mercado!</span><span class="why">Alerta que debe oír gente a distancia.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">3</span><div class="ex-body"><span class="say">!!¡Bandido, si quieres pelear, baja al camino!</span><span class="why">Provocación o reto desde lejos.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+            </div>
+            <div class="callout tip"><strong>💡 Consejos</strong><ul><li>No grites secretos ni órdenes delicadas: usa <strong>Whisper</strong> o <strong>Close</strong>.</li><li>Si solo quieres que un seguidor te siga sin que se entere media ciudad, háblale de cerca con <strong>Standard</strong>.</li><li>Los gritos pueden hacer que NPC hostiles o guardias se interesen por la escena; aprovéchalo o evítalo según el momento.</li></ul></div>
+          </div>
+        </article>
+
+        <!-- NARRATOR -->
+        <article class="mode-card mode-narrator" id="modo-narrator">
+          <div class="mode-head">
+            <span class="mode-badge">MODO 05</span>
+            <h3>Narrator</h3>
+            <span class="mode-symbol"><code>@</code> al inicio</span>
+          </div>
+          <div class="mode-body">
+            <p class="mode-summary">Hablas directamente con <strong>El Narrador</strong>. Tu texto no va a un NPC: el servidor lo convierte en una petición de narrador (`narrator_inputtext`), carga su perfil y te responde con narración y voz del Narrador.</p>
+            <div class="mode-tags"><span class="tag">A quién: solo El Narrador</span><span class="tag">Narración, descripción, saltos de tiempo</span><span class="tag">Tiene acciones propias</span></div>
+            <ul>
+              <li>Ideal para describir el entorno, cerrar una escena, resumir lo que ha pasado o improvisar un cambio de tiempo.</li>
+              <li>El Narrador tiene disponible su propio catálogo de acciones: crear NPC, dar oro u objetos, invocar NPC, teletransportar, matar, usar Soulgaze, leer el diario de misiones, etc. Por eso puede cambiar cosas reales de la partida.</li>
+              <li>Sí usa el tono <strong>Mood</strong> si eliges uno: se añade a tu línea como en cualquier conversación. Los modos que no lo usan son <strong>Director</strong>, <strong>Hypnosis</strong> y <strong>Smart Wait</strong>.</li>
+            </ul>
+            <h4>Ejemplos</h4>
+            <div class="examples">
+              <div class="example"><span class="ex-num">1</span><div class="ex-body"><span class="say">@Describe cómo cae la noche sobre Carrera Blanca mientras el grupo acampa.</span><span class="why">Narración atmosférica sin tocar a los NPC.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">2</span><div class="ex-body"><span class="say">@Narra un salto de tiempo hasta el amanecer y dime qué encontramos al despertar.</span><span class="why">El Narrador resume el paso del tiempo en la ficción.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">3</span><div class="ex-body"><span class="say">@Narra que empieza a llover con fuerza sobre el camino.</span><span class="why">Describe un cambio de escena para el contexto posterior.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">4</span><div class="ex-body"><span class="say">@Dale 100 monedas de oro a Hadvar.</span><span class="why">Usa la acción de Narrador <em>SpawnGold</em> para dar oro a un objetivo.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">5</span><div class="ex-body"><span class="say">@Teletransporta a Hadvar a la puerta de la ciudad.</span><span class="why">Usa la acción <em>TeleportNPC</em>; puede mover al NPC de verdad.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+            </div>
+            <div class="callout tip"><strong>💡 Consejos</strong><ul><li>Habla al Narrador en imperativo o presente: “Describe…”, “Narra…”, “Haz que…”.</li><li>Si quieres que un NPC concreto hable, no uses Narrator: usa Standard o Director.</li><li>Como el Narrador puede crear objetos, NPC o teletransportar, guarda la partida antes de pedir cambios grandes.</li><li>Usa <code>@</code> delante de una frase desde Standard para una intervención puntual sin cambiar de modo.</li></ul></div>
+          </div>
+        </article>
+
+        <!-- DIRECTOR -->
+        <article class="mode-card mode-director" id="modo-director">
+          <div class="mode-head">
+            <span class="mode-badge">MODO 06</span>
+            <h3>Director</h3>
+            <span class="mode-symbol"><code>&gt;</code> al inicio</span>
+          </div>
+          <div class="mode-body">
+            <p class="mode-summary">Conviertes tu mensaje en una <strong>orden de director de escena</strong>. CHIM pide al modelo Director que escriba una escena con uno o varios NPC cercanos elegibles: sus líneas, a quién van dirigidas y, si procede, acciones que acompañan a la escena.</p>
+            <div class="mode-tags"><span class="tag">A quién: actores cercanos elegibles</span><span class="tag">Escenas guionizadas de varios NPC</span><span class="tag">Usa conector Director</span></div>
+            <ul>
+              <li>Tu frase <strong>no se muestra como línea hablada por tu personaje</strong>: es una instrucción para el director. Los actores hablan y actúan según el plan generado.</li>
+              <li>Puede usar varios NPC a la vez (normalmente 2–3), siempre que estén cerca, disponibles y sean elegibles; no usa NPC lejanos, ocupados o al jugador.</li>
+              <li>El plan puede incluir acciones del catálogo (seguir, esperar, atacar, comerciar, etc.) además de las líneas. Si la petición no encaja o el modelo falla, puede mostrar un aviso o una respuesta de respaldo; no garantiza que una acción concreta se ejecute.</li>
+              <li>Usa el conector Director configurado en CHIM (en esta copia está activo). Si dejas el modo guardado en Director, tras la petición vuelve a Standard; el prefijo <code>&gt;</code> no toca tu modo guardado.</li>
+            </ul>
+            <h4>Ejemplos</h4>
+            <div class="examples">
+              <div class="example"><span class="ex-num">1</span><div class="ex-body"><span class="say">Haz que Hadvar se despida del grupo como si no fuera a volver.</span><span class="why">Escena dramática con un actor; el director escribe su despedida y el tono.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">2</span><div class="ex-body"><span class="say">Que dos ciudadanos empiecen a discutir por el precio del pan y el herrero intente calmarlos.</span><span class="why">Varios actores con líneas encadenadas y conflicto social.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">3</span><div class="ex-body"><span class="say">Organiza una discusión tensa: que los guardias del pueblo interroguen a un ciudadano sospechoso y otro vecino intente calmarlos.</span><span class="why">Escena de tensión entre NPC que ya están cerca; puede incluir acciones o movimiento.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">4</span><div class="ex-body"><span class="say">Haz que el herrero le pida a su ayudante que le traiga hierro.</span><span class="why">Petición simple entre dos NPC cercanos.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+            </div>
+            <div class="callout tip"><strong>💡 Consejos</strong><ul><li>Describe el <strong>resultado</strong> que quieres ver (“que se despidan”, “que discutan”), no el guion palabra por palabra; el Director escribe las líneas.</li><li>Nombra a los actores si te importa quién participa y asegúrate de que están cerca.</li><li><strong>Director no crea NPC nuevos ni hace aparecer bandidos de la nada:</strong> solo usa personajes que ya están cerca. Para crear, invocar o teletransportar NPC, usa <strong>Narrator</strong>.</li><li>Para una conversación normal contigo, no uses Director: usa Standard. Director brilla en escenas entre NPC o cambios de ambiente.</li><li>Si la escena mueve o ataca a alguien, guarda antes por si no te gusta el resultado.</li></ul></div>
+          </div>
+        </article>
+
+        <!-- CHEAT MODE -->
+        <article class="mode-card mode-cheat" id="modo-cheat">
+          <div class="mode-head">
+            <span class="mode-badge">MODO 07</span>
+            <h3>Cheat Mode</h3>
+            <span class="mode-symbol"><code>#</code> al inicio</span>
+          </div>
+          <div class="mode-body">
+            <p class="mode-summary">Modo trampa: todo lo que escribes se envía como una instrucción prioritaria que el NPC debe obedecer “aunque rompa su personaje”, con las acciones habilitadas. No es diálogo normal.</p>
+            <div class="mode-tags"><span class="tag">A quién: objetivo actual</span><span class="tag">Rompe el personaje a propósito</span><span class="tag">Usa el catálogo de acciones</span></div>
+            <ul>
+              <li>El servidor envuelve tu texto entre <code>&lt; &gt;</code> y lo marca como orden prioritaria; el modelo intenta satisfacerla con sus acciones disponibles.</li>
+              <li>No espera que el NPC mantenga su personalidad, sus objetivos o su forma de hablar. Es una herramienta de prueba o de sandbox.</li>
+              <li>Puede afectar al oro, inventario, posición, relaciones o quests según las acciones disponibles y la escena; guarda antes si no quieres sorpresas.</li>
+            </ul>
+            <h4>Ejemplos</h4>
+            <div class="examples">
+              <div class="example"><span class="ex-num">1</span><div class="ex-body"><span class="say">#dame 1000 monedas de oro</span><span class="why">Ejemplo del propio código del modo; se envía como orden de trampa.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">2</span><div class="ex-body"><span class="say">#sígueme y no te separes de mí</span><span class="why">Pide una acción de seguimiento sin pasar por la conversación normal.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">3</span><div class="ex-body"><span class="say">#abre tu inventario para comerciar conmigo</span><span class="why">Intenta abrir el comercio del NPC directamente.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+            </div>
+            <div class="callout warn"><strong>⚠️ Cuidado</strong><p>Cheat Mode está pensado para pruebas y roleplay libre. Puede romper la coherencia de la historia o dejar a un NPC en un estado raro. Si algo sale mal, no sigas insistiendo con la misma orden: prueba con Standard o <strong>Halt AI Actions</strong>.</p></div>
+          </div>
+        </article>
+
+        <!-- HYPNOSIS -->
+        <article class="mode-card mode-hypnosis" id="modo-hypnosis">
+          <div class="mode-head">
+            <span class="mode-badge">MODO 08</span>
+            <h3>Hypnosis</h3>
+            <span class="mode-symbol">Elegir en el selector</span>
+          </div>
+          <div class="mode-body">
+            <p class="mode-summary">Reescribe el perfil base de <strong>un único NPC</strong>: personalidad, objetivos, estilo de habla y ocupación, a partir de la indicación que escribes. No es una orden temporal: el cambio se guarda en el perfil del personaje.</p>
+            <div class="mode-tags"><span class="tag">A quién: un solo NPC real</span><span class="tag">Cambio persistente de perfil</span><span class="tag">Necesita conector de perfiles</span></div>
+            <ul>
+              <li>Debes tener seleccionado <strong>un solo NPC</strong> (o un Auto que ya haya resuelto a uno). No funciona con Everyone, con el Narrador ni sin objetivo: avisa “Choose one NPC for Hypnosis.” y conserva tu texto.</li>
+              <li>Necesita el conector de tareas de perfiles activo (en esta copia está configurado).</li>
+              <li>Muestra “Hypnosis started for …” al empezar y “Updated basic profile for …” al terminar. Si falla, conserva los campos anteriores del NPC.</li>
+              <li>Tras enviar con éxito, el chat vuelve a Standard; tu instrucción no se envía como diálogo.</li>
+            </ul>
+            <h4>Ejemplos</h4>
+            <div class="examples">
+              <div class="example"><span class="ex-num">1</span><div class="ex-body"><span class="say">Haz que sea un veterano cansado de la guerra, parco y desconfiado, que busca redimirse.</span><span class="why">Ideal para un guardia genérico: le da un pasado y una voz propia.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">2</span><div class="ex-body"><span class="say">Convierte a Lucan en un comerciante ambicioso que sueña con abrir una tienda en Soledad.</span><span class="why">Selecciona primero a Lucan en TARGETS: Hypnosis actúa sobre el NPC seleccionado, no sobre el nombre que escribas.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">3</span><div class="ex-body"><span class="say">Haz que este mendigo sea en realidad un antiguo bardo que habla con rimas y busca mecenas.</span><span class="why">Añade estilo de habla y ocupación; útil para dar vida a NPC olvidados.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+            </div>
+            <div class="callout warn"><strong>⚠️ Antes de usar Hypnosis</strong><p>El cambio queda guardado en el perfil del NPC y <strong>no hay un botón “deshacer”</strong> en el chatbox. Para revertirlo tendrás que editar su perfil desde el editor de NPC de CHIM o cargar una partida anterior. Guarda antes y pruébalo primero con un NPC secundario.</p></div>
+            <div class="callout tip"><strong>💡 Consejos</strong><ul><li>Úsalo con intención: el cambio queda en el perfil del NPC. Si quieres un simple efecto puntual, usa Standard o Auto Chat.</li><li>Escribe la indicación como una descripción de personaje; el generador rellena personalidad, objetivos, estilo y ocupación a partir de ella.</li><li>Si el botón no envía, revisa que haya un solo NPC seleccionado y que CHIM esté encendido; el mensaje se mantiene en el cuadro para reintentar.</li></ul></div>
+          </div>
+        </article>
+
+        <!-- SMART WAIT -->
+        <article class="mode-card mode-smartwait" id="modo-smartwait">
+          <div class="mode-head">
+            <span class="mode-badge">MODO 09</span>
+            <h3>Smart Wait</h3>
+            <span class="mode-symbol">Elegir en el selector</span>
+          </div>
+          <div class="mode-body">
+            <p class="mode-summary">Describe lo que imaginas mientras pasa el tiempo. CHIM abre el <strong>menú de espera de Skyrim</strong> (el cuadro donde eliges cuántas horas esperar) y, mientras tanto, encarga al Narrador una escena de dos párrafos que se reproducirá como narración en cuanto esté lista.</p>
+            <div class="mode-tags"><span class="tag">A quién: El Narrador</span><span class="tag">Abre el menú de espera de Skyrim</span><span class="tag">Tú eliges cuánto esperar</span></div>
+            <ul>
+              <li>No necesitas seleccionar un NPC; es una instrucción de escena para el Narrador y no usa tu tono Mood.</li>
+              <li>Usa el conector de resúmenes configurado en CHIM (en esta copia está activo). El aviso “Preparing content for SmartWait” aparece mientras se prepara la escena.</li>
+              <li><strong>Qué verás:</strong> se abre el menú de espera del juego; elige las horas que quieras esperar. La escena se prepara en paralelo y se reproduce con la voz de El Narrador cuando termina, normalmente mientras estás en el menú o justo después de confirmar la espera.</li>
+              <li>Solo se prepara una escena a la vez. Si cargas una partida anterior o cambias CHIM a Off durante la preparación, la escena se descarta. La narración queda en el historial; no es una respuesta de un NPC común.</li>
+            </ul>
+            <h4>Ejemplos</h4>
+            <div class="examples">
+              <div class="example"><span class="ex-num">1</span><div class="ex-body"><span class="say">Espero junto al fuego de la taberna hasta que amanezca; describe lo que oigo y veo.</span><span class="why">Espera atmosférica en una posada.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">2</span><div class="ex-body"><span class="say">Mientras espero en la puerta de la ciudad, pasa una patrulla que comenta el avistamiento de un dragón.</span><span class="why">Acontecimiento de fondo durante la espera.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">3</span><div class="ex-body"><span class="say">Descanso dos horas en el camino; quiero que la escena muestre el cambio de luz y a mis compañeros charlando.</span><span class="why">Salto de tiempo con ambiente y grupo.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+            </div>
+            <div class="callout tip"><strong>💡 Consejos</strong><ul><li>Escribe la escena que quieres <strong>vivir mientras esperas</strong>, no solo “espera”. Cuanto más concreto el ambiente, mejor la narración.</li><li>Elige el tiempo de espera en el menú que aparece; la narración puede llegar antes o después.</li><li>No lo uses para pedir una respuesta directa de un NPC; para eso usa Standard.</li></ul></div>
+          </div>
+        </article>
+
+        <!-- AUTO CHAT -->
+        <article class="mode-card mode-autochat" id="modo-autochat">
+          <div class="mode-head">
+            <span class="mode-badge">MODO 10</span>
+            <h3>Auto Chat</h3>
+            <span class="mode-symbol"><code>**</code> al inicio</span>
+          </div>
+          <div class="mode-body">
+            <p class="mode-summary">Tú das una indicación y CHIM la convierte en una frase dicha por tu personaje. El servidor la envuelve como <code>**(…)</code>, el conector de jugador la reescribe y el NPC reacciona a esa frase como si la hubieras dicho tú.</p>
+            <div class="mode-tags"><span class="tag">Habla tu personaje</span><span class="tag">Tú describes, la IA redacta</span><span class="tag">Usa conector Player Respeech</span></div>
+            <ul>
+              <li>Piensa en ello como “dile al modelo cómo quieres que hable tu personaje”. No es una orden directa al NPC: es una línea tuya generada a partir de tu instrucción.</li>
+              <li>Usa el conector de reescritura de jugador configurado en CHIM (en esta copia está activo). Si la reescritura falla, CHIM usa tu texto original como línea del jugador y no corta la conversación.</li>
+              <li>El resultado se limpia de narración y asteriscos para que quede como línea hablada. El prefijo <code>**</code> funciona en cualquier modo como uso puntual.</li>
+            </ul>
+            <h4>Ejemplos</h4>
+            <div class="examples">
+              <div class="example"><span class="ex-num">1</span><div class="ex-body"><span class="say">pide a Hadvar que te cuente la historia de Helgen con tono solemne</span><span class="why">En modo Auto Chat (o con <code>**</code> desde Standard) tu personaje pide eso con palabras naturales.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">2</span><div class="ex-body"><span class="say">agradece al herrero con humildad y promete pagarle cuando puedas</span><span class="why">Tu personaje dice un agradecimiento creíble; el herrero responde a esa línea.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">3</span><div class="ex-body"><span class="say">arenga brevemente a tus compañeros antes de entrar al túmulo</span><span class="why">Discurso de jugador generado; los NPC oyen el resultado, no la instrucción.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">4</span><div class="ex-body"><span class="say">**amenaza con calma al mercader y exige saber qué esconde</span><span class="why">Desde Standard, el prefijo <code>**</code> hace el Auto Chat solo para esa frase.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+            </div>
+            <div class="callout tip"><strong>💡 Consejos</strong><ul><li>Describe <strong>intención y tono</strong> (“coquetea”, “amenaza con calma”, “bromea”), no el texto exacto; así suena más natural.</li><li>No escribas “quiero que le digas a Hadvar que…” si ya estás en Auto Chat: escribe directamente la intención (“pídele a Hadvar que…”).</li><li>Si quieres hablar tú mismo con tus palabras, usa Standard. Auto Chat es para cuando te apetece rolear sin redactar.</li></ul></div>
+            <details class="tech-details"><summary>Nota técnica: el atajo <code>***</code></summary><p>Si empiezas con tres asteriscos (o <code>**(*</code>), el código lo transforma en la instrucción <code>(translate)</code> dentro de Auto Chat. Está pensado para pedir una traducción o adaptación de una frase; no es necesario para el uso normal.</p></details>
+          </div>
+        </article>
+
+        <!-- EVENT INJECT -->
+        <article class="mode-card mode-inject" id="modo-inject">
+          <div class="mode-head">
+            <span class="mode-badge">MODO 11</span>
+            <h3>Event Inject</h3>
+            <span class="mode-symbol"><code>((…))</code> al inicio</span>
+          </div>
+          <div class="mode-body">
+            <p class="mode-summary">Añade un hecho al historial <strong>sin pedir respuesta</strong>. El servidor envuelve tu texto entre paréntesis, lo guarda como evento y termina la petición: no hay audio, ni respuesta inmediata, ni acción de NPC.</p>
+            <div class="mode-tags"><span class="tag">Solo guarda contexto</span><span class="tag">Sin respuesta ni TTS</span><span class="tag">Los NPC lo verán después</span></div>
+            <ul>
+              <li>Perfecto para introducir cambios de ambiente, rumores, recuerdos o hechos que quieres que la IA tenga en cuenta en turnos posteriores.</li>
+              <li>No produce ninguna línea de diálogo ni llama al NPC en ese instante. El siguiente mensaje que envíes ya verá el evento en el contexto.</li>
+              <li>Queda registrado en el historial de eventos; si luego borras eventos recientes, puedes eliminarlo.</li>
+            </ul>
+            <h4>Ejemplos</h4>
+            <div class="examples">
+              <div class="example"><span class="ex-num">1</span><div class="ex-body"><span class="say">((Empieza a llover con fuerza y el barro cubre el camino.))</span><span class="why">Cambio de clima que los NPC tendrán en cuenta después.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">2</span><div class="ex-body"><span class="say">((Un mensajero pasa a caballo gritando que los guardias buscan a un ladrón.))</span><span class="why">Rumor o suceso de fondo sin interrumpir la escena.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">3</span><div class="ex-body"><span class="say">((Esta noche hay luna llena y se oyen lobos a lo lejos.))</span><span class="why">Ambiente para las próximas respuestas.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+            </div>
+            <div class="callout tip"><strong>💡 Consejos</strong><ul><li>Escribe en tercera persona y presente, como una acotación de narrador.</li><li>Si quieres que reaccionen <strong>ahora</strong>, usa <strong>Inject &amp; Chat</strong>.</li><li>Puedes usar varias inyecciones seguidas para preparar una escena antes de hablar.</li></ul></div>
+          </div>
+        </article>
+
+        <!-- INJECT & CHAT -->
+        <article class="mode-card mode-injectchat" id="modo-injectchat">
+          <div class="mode-head">
+            <span class="mode-badge">MODO 12</span>
+            <h3>Inject &amp; Chat</h3>
+            <span class="mode-symbol"><code>(…)</code> al inicio</span>
+          </div>
+          <div class="mode-body">
+            <p class="mode-summary">Añade un hecho al historial y <strong>además continúa el flujo normal</strong>: el objetivo elige respuesta, el NPC habla y puede ejecutar acciones. Es la forma de improvisar un evento y ver cómo reaccionan los presentes en el mismo turno.</p>
+            <div class="mode-tags"><span class="tag">Inyecta evento y responde</span><span class="tag">Usa Current Target</span><span class="tag">Puede haber acción</span></div>
+            <ul>
+              <li>Se envuelve entre paréntesis igual que Event Inject, pero no termina tras guardar: el servidor sigue el flujo de conversación normal.</li>
+              <li>El objetivo de TARGETS decide quién responde primero (Auto, NPC concreto o Everyone). Después puede continuar la charla según Rechat.</li>
+              <li>El evento queda en el historial como contexto para la respuesta y para el futuro.</li>
+            </ul>
+            <h4>Ejemplos</h4>
+            <div class="examples">
+              <div class="example"><span class="ex-num">1</span><div class="ex-body"><span class="say">(De repente, un cuervo entra por la ventana de la taberna y suelta un anillo en la mesa.)</span><span class="why">Los presentes reaccionan al suceso y el NPC objetivo responde.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">2</span><div class="ex-body"><span class="say">(El tabernero tropieza y derrama una jarra sobre la bota de Hadvar.)</span><span class="why">Provoca una reacción inmediata y puede generar una conversación entre NPC.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+              <div class="example"><span class="ex-num">3</span><div class="ex-body"><span class="say">(El herrero deja caer el martillo y todos se giran hacia el portón.)</span><span class="why">Escena de tensión; provoca una reacción inmediata de los presentes.</span></div><button class="copy-btn" type="button">Copiar</button></div>
+            </div>
+            <div class="callout tip"><strong>💡 Consejos</strong><ul><li>Escribe el suceso en presente y con algo visible u oíble por los NPC.</li><li><strong>Inject &amp; Chat no crea NPC ni objetos reales:</strong> solo añade el suceso al contexto para que reaccionen. Si quieres que aparezca alguien o algo de verdad, usa <strong>Narrator</strong>.</li><li>No pongas también tu frase hablada en el mismo mensaje; para hablar tú, usa Standard.</li><li>Desde Standard, poner <code>(…)</code> al principio de la frase ya hace esta misma función sin cambiar de modo.</li></ul></div>
+          </div>
+        </article>
+      </section>
+
+      <!-- ===================== RECHAT ===================== -->
+      <section class="section" id="rechat">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Charlas entre NPC</div>
+            <h2>Rechat Mode: Tight, Conversational, Group y Random</h2>
+          </div>
+        </div>
+        <p class="intro"><strong>Rechat</strong> es la continuación automática de una conversación entre NPC, sin que tú escribas otra vez. El selector <strong>Rechat Mode</strong> decide <strong>quién puede responder</strong> en la siguiente ronda. La opción elegida se guarda para toda la partida; la captura muestra <em>Conversational</em>.</p>
+
+        <div class="ui-mock" aria-label="Selector Rechat Mode">
+          <div class="ui-mock-title"><span>RECHAT MODE</span><span class="ui-badge">Global</span></div>
+          <div class="ui-row">
+            <span class="ui-select">Tight ▾</span>
+            <span class="ui-select">Conversational ▾</span>
+            <span class="ui-select">Group ▾</span>
+            <span class="ui-select">Random ▾</span>
+          </div>
+          <p style="margin:8px 0 0;color:var(--muted)">Las cuatro opciones se ven en el desplegable; elige una y el chat la guarda en el servidor.</p>
+        </div>
+
+        <div class="two-col">
+          <div class="card">
+            <h4><span class="dot" style="background:#8a6ab8"></span> Tight</h4>
+            <p><strong>Solo responde la persona a la que va dirigida la última frase.</strong> Si ese NPC no tiene nada que añadir, acaba de hablar o ya no está disponible, la conversación se detiene ahí.</p>
+            <ul>
+              <li>Ideal para conversaciones privadas, tensas o controladas.</li>
+              <li>Menos ruido y menos intervenciones inesperadas.</li>
+            </ul>
+            <p><strong>Ejemplos:</strong></p>
+            <ul>
+              <li>Preguntas en privado a Hadvar por su pasado: solo él replica; la charla no se abre a los demás.</li>
+              <li>Le dices algo a un guardia: únicamente el guardia puede contestar; si no tiene nada que añadir, la cadena acaba.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4><span class="dot" style="background:#4b93c4"></span> Conversational</h4>
+            <p><strong>Ida y vuelta centrada entre dos personas.</strong> Responde primero el interlocutor de la frase y luego el otro; los presentes alrededor pueden entrar como recurso, pero no son la prioridad.</p>
+            <ul>
+              <li>La opción más natural para dos personas que se responden.</li>
+              <li>Los demás oyentes pueden terciar, pero la charla vuelve a la pareja principal.</li>
+            </ul>
+            <p><strong>Ejemplos:</strong></p>
+            <ul>
+              <li>Dos amigos discuten sobre el precio del hierro: alternan respuestas centradas en la pareja.</li>
+              <li>Le preguntas a un mercader y su ayudante tercia una vez; la charla vuelve a los dos principales.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4><span class="dot" style="background:#4f9a6a"></span> Group</h4>
+            <p><strong>Rota alrededor de los presentes.</strong> Da prioridad a los demás NPC cercanos que están escuchando antes de volver a los dos que ya hablaron; así hablan más voces.</p>
+            <ul>
+              <li>Pensado para tabernas, campamentos y grupos de 3 o más NPC.</li>
+              <li>Da más variedad de voces y evita que dos personas acaparen la charla.</li>
+            </ul>
+            <p><strong>Ejemplos:</strong></p>
+            <ul>
+              <li>Tres compañeros alrededor de la hoguera: la respuesta salta entre los presentes antes de volver a los dos iniciales.</li>
+              <li>En una taberna llena, el comentario de un parroquiano da pie a que responda otro cliente cercano.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4><span class="dot" style="background:#c77a2d"></span> Random</h4>
+            <p><strong>Elige uno de los tres estilos al azar por charla.</strong> Mantiene el estilo elegido durante esa conversación (unos 2 minutos por grupo de participantes) y en la siguiente charla puede tocar otro distinto.</p>
+            <ul>
+              <li>Máxima variedad: a veces íntima, a veces coral.</li>
+              <li>El estilo puede cambiar de una conversación a otra, no dentro de la misma charla.</li>
+            </ul>
+            <p><strong>Ejemplos:</strong></p>
+            <ul>
+              <li>Una vez la charla se queda entre dos y otra se abre a todo el grupo; la siguiente tanda puede cambiar de estilo.</li>
+              <li>La misma pregunta a dos NPC distintos puede derivar en una respuesta íntima o en una discusión general.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout tech">
+          <strong>🧪 Cómo se decide si hay Rechat</strong>
+          <p>El modo solo decide <strong>a quién</strong> se elige. Que la conversación continúe depende también de la probabilidad y el número de rondas configurados en el perfil (en la copia local, 2 rondas y 50 % de probabilidad). Los NPC ocupados o inconscientes se saltan; un NPC dormido solo responde si la frase va dirigida directamente a él; los inactivos también se omiten. El que acaba de hablar no puede responderse a sí mismo. En <strong>Whisper</strong> no se encadenan charlas; en <strong>Close</strong> sí pueden participar los que oyen.</p>
+        </div>
+
+        <div class="callout tip">
+          <strong>💡 Consejos</strong>
+          <ul>
+            <li>Si quieres controlar una conversación importante, elige <strong>Tight</strong>; si buscas ambiente de taberna, <strong>Group</strong>; si quieres que fluya natural entre dos, <strong>Conversational</strong>.</li>
+            <li>Si los NPC no dejan de hablar entre ellos y quieres silencio, cambia a <strong>Tight</strong> o usa <strong>Everyone</strong>/una línea directa a un NPC; también puedes bajar las rondas o la probabilidad de Rechat en el perfil de CHIM.</li>
+            <li>No confundas <strong>Rechat Mode</strong> con <strong>Mode</strong>: el primero es cómo siguen hablando los NPC; el segundo es cómo se procesa tu mensaje.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===================== BOTONES ===================== -->
+      <section class="section" id="botones">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Control del turno</div>
+            <h2>Botones: qué hace cada uno</h2>
+          </div>
+        </div>
+        <p class="intro">Todos los botones están pensados para controlar el ritmo de la conversación sin borrar tu partida ni tocar archivos. Estos son sus efectos reales:</p>
+
+        <figure>
+          <img src="assets/img/buttons.jpg" width="1026" height="150" loading="lazy" decoding="async" alt="Fila de botones del chatbox: Position con flechas arriba, centro y abajo; Send, Continue Speaking, Clear Text, Stop All Dialogue, Halt AI Actions, Wait Here; abajo Vanilla Dialogue ON, Soulgaze, Last 5 y Delete.">
+          <figcaption><strong>Figura 6.</strong> Fila de acciones y fila inferior. Cada botón se explica abajo.</figcaption>
+        </figure>
+
+        <div class="button-grid">
+          <div class="button-card">
+            <h4><span class="button-demo send">Send</span> Enviar mensaje</h4>
+            <p>Envía el texto al modo elegido y normalmente cierra el chatbox para volver al juego. Si el cuadro está vacío no hace nada; si el tono personalizado está vacío, bloquea el envío y te avisa.</p>
+            <ul>
+              <li><strong>Enter</strong> hace lo mismo que Send; <strong>Shift+Enter</strong> hace salto de línea.</li>
+              <li>Consejo: si quieres seguir hablando sin cerrar, el chat se puede reabrir; si usas <strong>Continue Speaking</strong> no necesitas escribir.</li>
+            </ul>
+          </div>
+          <div class="button-card">
+            <h4><span class="button-demo">Continue Speaking</span> Que siga hablando</h4>
+            <p>Pide al NPC o al grupo que continúe la conversación sin que tú añadas una línea nueva. El servidor usa una petición de continuación (“el jugador hace un gesto para que siga hablando”) y no guarda una frase tuya. Si hay objetivo, cierra el chat.</p>
+            <ul>
+              <li>Útil si el NPC se quedó corto o quieres que monologue un poco más.</li>
+              <li>Si no hay objetivo o la conversación ya terminó, puede avisar de que no hay objetivo.</li>
+            </ul>
+          </div>
+          <div class="button-card">
+            <h4><span class="button-demo clear">Clear Text</span> Limpiar texto</h4>
+            <p>Vacía el cuadro de texto y quita el error de tono personalizado. No envía nada, no borra historial y no cierra el chat.</p>
+            <ul><li>Consejo: úsalo cuando estés probando varios mensajes o hayas pegado texto de más.</li></ul>
+          </div>
+          <div class="button-card">
+            <h4><span class="button-demo stop">Stop All Dialogue</span> Parar el diálogo</h4>
+            <p>Corta la reproducción de voz y el diálogo actual, descarta respuestas pendientes que aún no se hayan entregado y deja de hablar. En el registro del juego aparece “Stopped all dialogue.”</p>
+            <ul>
+              <li>No borra el historial ni los recuerdos; puedes seguir hablando después.</li>
+              <li>Úsalo si un audio se alarga, se solapa o quieres interrumpir una línea.</li>
+            </ul>
+          </div>
+          <div class="button-card">
+            <h4><span class="button-demo stop">Halt AI Actions</span> Parar acciones de la IA</h4>
+            <p>Detiene lo que los NPCs estén haciendo por orden de la IA: seguir, esperar, caminar a un destino, ejecutar paquetes o la acción actual. El juego avisa “Stopping AI actions”.</p>
+            <ul>
+              <li>Es distinto de Stop All Dialogue: aquí paras <strong>acciones</strong>, no solo la voz.</li>
+              <li>Útil si un seguidor se queda atascado o una escena dirige a los NPC a un sitio que no quieres.</li>
+            </ul>
+          </div>
+          <div class="button-card">
+            <h4><span class="button-demo wait">Wait Here</span> Esperar aquí</h4>
+            <p>Hace que el NPC vivo que tienes <strong>bajo la mira</strong> se quede esperando. No usa el objetivo del chat ni la lista TARGETS, y no hace falta que sea seguidor. El texto que tengas escrito y el cursor del cuadro se conservan.</p>
+            <ul>
+              <li><strong>Orden práctico:</strong> antes de abrir el chat, apunta con la cámara al NPC; abre el chat sin mover la cámara y pulsa <strong>Wait Here</strong>. Si no estás mirando a ningún NPC vivo, aparece “Look at a living NPC to make them wait here.”</li>
+              <li>Ideal para dejar quieto a un NPC mientras exploras o hablas con otro; el NPC del chat puede ser otro distinto.</li>
+            </ul>
+          </div>
+          <div class="button-card">
+            <h4><span class="button-demo plain">↑ − ↓</span> Position</h4>
+            <p>Mueve la ventana del chat arriba, al centro o abajo. La posición elegida se recuerda en el propio chatbox.</p>
+            <ul><li>Consejo: en pantallas pequeñas, la posición central o superior suele dejar ver mejor la escena.</li></ul>
+          </div>
+          <div class="button-card">
+            <h4><span class="button-demo plain">×</span> Cerrar</h4>
+            <p>Cierra el chat sin enviar nada. También puedes pulsar <strong>Esc</strong>; si el menú de perfil está abierto, Esc cierra primero ese menú.</p>
+            <ul><li><strong>Ojo:</strong> cerrar con X o Esc descarta el texto que hayas escrito y no hayas enviado. Solo <strong>Wait Here</strong> conserva el borrador y el foco del cuadro.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout tip">
+          <strong>💡 Orden mental para saber qué pulsar</strong>
+          <ul>
+            <li><strong>No quiero oír más voz:</strong> Stop All Dialogue.</li>
+            <li><strong>El NPC está haciendo algo que no quiero / se quedó atascado:</strong> Halt AI Actions.</li>
+            <li><strong>Quiero que este NPC se quede quieto aquí:</strong> míralo y pulsa Wait Here.</li>
+            <li><strong>Quiero que el NPC siga hablando sin escribir:</strong> Continue Speaking.</li>
+            <li><strong>El chat tapa la acción:</strong> mueve Position o pulsa ×.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===================== FILA INFERIOR ===================== -->
+      <section class="section" id="fila-inferior">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Contexto y utilidades</div>
+            <h2>Vanilla Dialogue, Soulgaze y Delete Events</h2>
+          </div>
+        </div>
+
+        <h3>Vanilla Dialogue (ON / OFF)</h3>
+        <p>Este botón refleja el ajuste de comportamiento <strong>Vanilla Dialogue</strong> de la partida. No desactiva el diálogo normal de Skyrim ni los subtítulos: lo que controla es si CHIM <strong>escucha y guarda</strong> lo que ocurre en el diálogo vanilla y en las charlas ambiente de los NPC cercanos.</p>
+        <div class="two-col">
+          <div class="card">
+            <h4>✅ Vanilla Dialogue ON</h4>
+            <ul>
+              <li>Las conversaciones del menú de diálogo de Skyrim y el parloteo ambiente de los NPC cercanos se añaden al contexto de la IA.</li>
+              <li>Los NPC de CHIM pueden referirse a lo que dijo un NPC en una conversación vanilla.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>🚫 Vanilla Dialogue OFF</h4>
+            <ul>
+              <li>No se captura ni el diálogo vanilla ni el parloteo ambiente.</li>
+              <li>El diálogo normal, los subtítulos y las conversaciones de CHIM siguen funcionando igual.</li>
+            </ul>
+          </div>
+        </div>
+        <p>El estado se guarda por partida; el botón espera a que el juego le diga el valor real antes de habilitarse. El signo <strong>?</strong> a su derecha muestra esta misma explicación en el juego.</p>
+        <div class="callout tip"><strong>💡 Consejo</strong><p>Deja Vanilla Dialogue en <strong>ON</strong> si te gusta que los NPC de CHIM reaccionen a lo que dicen los personajes normales; ponlo en <strong>OFF</strong> si juegas con muchos NPC y quieres reducir ruido y consumo de contexto.</p></div>
+
+        <h3>Soulgaze</h3>
+        <p>El botón <strong>Soulgaze</strong> abre tres acciones visuales. El punto de estado y el texto que lo acompañan indican si la ubicación actual ya tiene una descripción visual guardada. Las tres cierran el chat automáticamente antes de capturar, para que la captura muestre la escena y no la interfaz.</p>
+        <div class="ui-mock" aria-label="Menú de Soulgaze">
+          <div class="ui-mock-title"><span>Soulgaze</span><span class="ui-badge">Estado de la ubicación</span></div>
+          <div class="ui-row">
+            <span class="ui-btn gold">Capture Visual Description</span>
+            <span class="ui-btn">Update Targeted NPC Portrait</span>
+            <span class="ui-btn">Describe Scene</span>
+          </div>
+          <p style="margin:8px 0 0;color:var(--muted)">Punto verde/ámbar: descripción guardada para esta ubicación. Punto apagado: aún no hay descripción; puedes capturarla.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo usarla</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>Capture Visual Description</strong></td>
+                <td>Captura una descripción visual de la ubicación actual y la guarda (o la refresca si ya existía). El texto queda como contexto visual del lugar.</td>
+                <td>Al llegar a una ciudad, taberna o paraje importante; si has cambiado la escena y quieres actualizarla.</td>
+              </tr>
+              <tr>
+                <td><strong>Update Targeted NPC Portrait</strong></td>
+                <td>Refresca el retrato del NPC que estás mirando en ese momento. Debes apuntar con la mira a un NPC de CHIM activado.</td>
+                <td>Después de cambiarle el equipo, el aspecto o la apariencia a un seguidor.</td>
+              </tr>
+              <tr>
+                <td><strong>Describe Scene</strong></td>
+                <td>Toma una captura de lo que estás viendo ahora y pide al NPC activado más cercano que describa o comente la escena. Si no hay ninguno cerca, avisa.</td>
+                <td>Para que un NPC comente un paisaje, un objeto raro o una escena que quieres destacar.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout tech"><strong>🧪 Lo que necesitas</strong><p>Soulgaze necesita un conector de visión configurado y funcionando (en esta copia hay uno). Si falla la captura, no podrá generar la descripción. <strong>Describe Scene</strong> necesita además un NPC activado de CHIM cerca para comentar la escena; si no, avisa de que no hay ninguno cerca.</p></div>
+        <details class="tech-details">
+          <summary>Nota técnica: conector de visión</summary>
+          <p>La integración usa el conector ITT/Soulgaze de CHIM (<code>core_itt_connector</code>; en la copia local está configurado un conector global de OpenRouter). El chatbox cierra la ventana antes de capturar para que la imagen muestre la escena.</p>
+        </details>
+        <div class="examples">
+          <div class="example"><span class="ex-num">1</span><div class="ex-body"><span class="say">En una taberna nueva: Soulgaze → Capture Visual Description</span><span class="why">Guarda una descripción del lugar para que la IA sepa cómo es en futuras respuestas.</span></div></div>
+          <div class="example"><span class="ex-num">2</span><div class="ex-body"><span class="say">Mira a Hadvar → Soulgaze → Update Targeted NPC Portrait</span><span class="why">Actualiza su retrato si cambió de aspecto.</span></div></div>
+          <div class="example"><span class="ex-num">3</span><div class="ex-body"><span class="say">Mira una puesta de sol → Soulgaze → Describe Scene</span><span class="why">El NPC cercano comenta lo que veis en ese momento.</span></div></div>
+        </div>
+        <div class="callout tip"><strong>💡 Consejos</strong><ul><li>Captura la descripción de una ubicación al llegar: mejora mucho las respuestas ambientales y evita que la IA invente el lugar.</li><li>No uses Describe Scene esperando una respuesta de un NPC que no es el más cercano o que no está activado en CHIM.</li><li>Si la captura tarda o no notes cambios, espera a que termine la notificación antes de pulsar otra vez.</li></ul></div>
+
+        <h3>Delete Events (borrar eventos recientes)</h3>
+        <p>Debajo de Soulgaze tienes un selector de cantidad (<strong>Last 5, Last 10, Last 20, Last 50, Last 100</strong>) y el botón <strong>Delete</strong>. Sirve para eliminar los últimos eventos visibles del historial que la IA usa como contexto reciente. Se borran del registro y dejan de influir en las próximas respuestas, pero <strong>no</strong> borra recuerdos, diarios, partida ni configuraciones.</p>
+        <div class="callout warn"><strong>⚠️ Usa Last 20, 50 o 100 en esta versión</strong><p>El desplegable ofrece cinco opciones, pero el servidor actual solo acepta <strong>20, 50 o 100</strong> para borrar en bloque. Si eliges <em>Last 5</em> o <em>Last 10</em> y pulsas Delete, puede aparecer el error <code>Unsupported delete count.</code> Para borrar una sola línea, usa la papelera del Contexto reciente.</p></div>
+        <ol>
+          <li>Elige cuántos eventos quieres borrar en el desplegable.</li>
+          <li>Pulsa <strong>Delete</strong>: cambiará a <strong>“Are you sure?”</strong>.</li>
+          <li>Pulsa otra vez en menos de 5 segundos para confirmar. Si dudas, se cancela solo.</li>
+          <li>El chat te avisará cuántos eventos se borraron y refrescará el contexto.</li>
+        </ol>
+        <div class="callout tip"><strong>💡 Consejos</strong><ul><li>Borra eventos si un NPC dijo algo incoherente o si una línea tuya quedó mal traducida y no quieres que la IA la tome como contexto.</li><li>Para borrar una sola línea, pasa el ratón por el Contexto reciente y pulsa la papelera de esa fila (dos clics seguidos; a los 3 segundos se cancela la confirmación).</li><li>Si no estás seguro, no borres en bloque: el historial es útil para que la conversación tenga memoria reciente.</li></ul></div>
+      </section>
+
+      <!-- ===================== CONTEXTO ===================== -->
+      <section class="section" id="contexto">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Lo que la IA tiene delante</div>
+            <h2>Contexto reciente</h2>
+          </div>
+        </div>
+        <p class="intro">El panel inferior muestra las últimas líneas y eventos que CHIM considera contexto reciente. Es tu forma más directa de ver <strong>qué sabe la IA</strong> en este momento.</p>
+
+        <figure>
+          <img src="assets/img/context.jpg" width="1324" height="181" loading="lazy" decoding="async" alt="Panel CONTEXTO RECIENTE con una entrada de narración en cursiva y líneas de Hadvar con hora, nombre y texto, además de iconos de papelera a la derecha.">
+          <figcaption><strong>Figura 7.</strong> Contexto reciente: hora, nombre del hablante, texto y, a la derecha, la papelera para borrar una entrada concreta. El botón <strong>−</strong> minimiza el panel.</figcaption>
+        </figure>
+
+        <ul>
+          <li><strong>Hora y hablante:</strong> cada línea muestra la hora y quién habla (Hadvar, Eleazar, etc.). Las líneas entre paréntesis o en cursiva pueden ser acciones o narración.</li>
+          <li><strong>Texto visible:</strong> se muestra en español (capa de visualización); el texto interno que usa el modelo puede estar en inglés. Eso es normal.</li>
+          <li><strong>Papelera 🗑️:</strong> borra esa entrada concreta. Pulsa dos veces seguidas; si pasan más de 3 segundos, la confirmación se cancela. También desaparece del contexto que verá la IA.</li>
+          <li><strong>Botón − (arriba a la derecha):</strong> minimiza o restaura el panel para dejar más sitio a la escena.</li>
+          <li><strong>New context:</strong> si te has desplazado hacia arriba y llegan líneas nuevas, aparece un aviso para bajar de nuevo al final. Púlsalo para volver a la última línea.</li>
+          <li><strong>Desplazamiento:</strong> puedes hacer scroll dentro del panel para releer conversaciones anteriores.</li>
+        </ul>
+
+        <details class="tech-details">
+          <summary>Nota técnica: qué guarda el Contexto reciente</summary>
+          <p>El panel lee el registro de eventos reciente del servidor y muestra la capa de visualización en español (<code>data_display</code> si existe; si no, se traduce de forma perezosa). Los eventos internos de control (por ejemplo, <code>prechat</code>, <code>rechat</code>, <code>infonpc</code>) no se muestran. Al borrar una entrada se elimina la fila correspondiente del historial visible; no se borran memorias ni diarios.</p>
+        </details>
+
+        <div class="callout tip"><strong>💡 Consejos</strong><ul><li>Antes de culpar al modelo de una respuesta rara, mira el Contexto reciente: muchas veces está reaccionando a una línea antigua o a un evento olvidado.</li><li>Si una línea tuya salió mal por un error de traducción o de tono, bórrala con la papelera antes de seguir; así no contamina los siguientes turnos.</li><li>Usa <strong>Event Inject</strong> para añadir contexto útil y <strong>Delete Events</strong> para quitar el que no quieres.</li></ul></div>
+      </section>
+
+      <!-- ===================== TIPS ===================== -->
+      <section class="section" id="tips">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Sacarle partido</div>
+            <h2>Tips y errores comunes</h2>
+          </div>
+        </div>
+
+        <h3>Los 12 tips que más se notan</h3>
+        <ul class="checklist">
+          <li><strong>Empieza simple:</strong> Auto + Standard + No mood. El 90 % de las conversaciones no necesitan nada más.</li>
+          <li><strong>Usa los prefijos de un solo uso</strong> (<code>%</code>, <code>%%</code>, <code>!!</code>, <code>@</code>, <code>&gt;</code>, <code>#</code>, <code>**</code>, <code>(…)</code>, <code>((…))</code>) en lugar de cambiar de modo constantemente.</li>
+          <li><strong>Elige bien el canal según quién debe oírte:</strong> Whisper (un NPC, cerca, secreto), Close (grupo cercano), Shout (lejos, todos oyen), Standard (normal).</li>
+          <li><strong>Para conversaciones de dos, Tight;</strong> para ambiente de taberna, Group; para algo natural, Conversational; para variedad, Random.</li>
+          <li><strong>Usa Continue Speaking</strong> cuando quieras que el NPC siga desarrollando una idea sin añadir una frase tuya.</li>
+          <li><strong>Wait Here no usa TARGETS:</strong> mira al NPC que quieres dejar esperando. Si no miras a nadie vivo, no funciona.</li>
+          <li><strong>Stop All Dialogue ≠ Halt AI Actions:</strong> el primero corta voces/diálogo; el segundo detiene acciones y órdenes de la IA.</li>
+          <li><strong>Un cambio de escena se pide con Director o Narrator;</strong> una charla normal, con Standard. No uses Director para preguntarle la hora a un tabernero.</li>
+          <li><strong>Describe intención en Auto Chat:</strong> “coquetea”, “amenaza con calma”, “agradece con humildad” funciona mejor que dictar el texto literal.</li>
+          <li><strong>Event Inject escribe contexto sin respuesta;</strong> Inject &amp; Chat escribe el evento y provoca respuesta inmediata.</li>
+          <li><strong>Borra líneas dañadas del Contexto reciente</strong> con la papelera antes de que el modelo las copie o las tome como verdad.</li>
+          <li><strong>Guarda antes de probar Cheat Mode, Hypnosis o acciones del Narrador:</strong> pueden cambiar el perfil de un NPC, dar objetos o mover personajes de forma permanente.</li>
+        </ul>
+
+        <h3>Errores comunes y qué hacer</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Síntoma</th><th>Causa probable</th><th>Qué hacer</th></tr></thead>
+            <tbody>
+              <tr><td>Ningún NPC responde</td><td>No hay objetivo o el objetivo es otro; NPC ocupado/muerto/dormido/lejano; modo sin respuesta (Event Inject).</td><td>Mira Current Target; pulsa el NPC o Auto; comprueba que no estás en Event Inject.</td></tr>
+              <tr><td>Responde otro NPC</td><td>Tenías un objetivo manual o Auto eligió a quien mirabas.</td><td>Pulsa el NPC correcto en TARGETS o vuelve a Auto.</td></tr>
+              <tr><td>El selector LLM Model está atenuado</td><td>El perfil del objetivo tiene Random LLM activo.</td><td>Abre Profile y desactiva Random LLM, o cambia a otro objetivo.</td></tr>
+              <tr><td>Cambio Standard/Fast/Powerful/Experimental y no cambia nada</td><td>Las cuatro ranuras usan el mismo conector en esta instalación.</td><td>Es normal; para cambiar de modelo hay que configurar conectores distintos en el perfil.</td></tr>
+              <tr><td>Hypnosis no se envía</td><td>Hay varios objetivos, es Everyone/Narrador o no hay objetivo; CHIM está apagado.</td><td>Selecciona un solo NPC; el texto se conserva para reintentar.</td></tr>
+              <tr><td>Smart Wait no hace nada</td><td>Está preparando otra escena o el texto está vacío; conector de resúmenes desactivado.</td><td>Espera a que termine la escena anterior y escribe una descripción concreta.</td></tr>
+              <tr><td>Delete dice “Unsupported delete count.”</td><td>El servidor actual solo acepta 20/50/100 en bloque.</td><td>Elige Last 20, Last 50 o Last 100, o borra una línea con la papelera.</td></tr>
+              <tr><td>Un audio sigue sonando</td><td>Se encolaron varias líneas.</td><td>Stop All Dialogue; si un NPC sigue moviéndose o actuando, Halt AI Actions.</td></tr>
+              <tr><td>Una frase se tradujo rara</td><td>La traducción automática puede cambiar el matiz de una frase ambigua.</td><td>Reformula más simple o bórrala del Contexto reciente.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== CHULETA ===================== -->
+      <section class="section" id="chuleta">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Para tener a mano</div>
+            <h2>Chuleta rápida</h2>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Quiero…</th><th>Modo / botón</th><th>Prefijo</th><th>Ejemplo</th></tr></thead>
+            <tbody>
+              <tr><td>Hablar normal con un NPC</td><td>Standard</td><td>—</td><td>“Cuéntame qué pasó en Helgen.”</td></tr>
+              <tr><td>Decir un secreto a una persona</td><td>Whisper</td><td><code>%</code></td><td>“%No mires ahora…”</td></tr>
+              <tr><td>Hablar en privado a un grupo cercano</td><td>Close</td><td><code>%%</code></td><td>“%%Escuchad, el plan es…”</td></tr>
+              <tr><td>Llamar a alguien que está lejos</td><td>Shout</td><td><code>!!</code></td><td>“!!¡Hadvar, ven aquí!”</td></tr>
+              <tr><td>Pedir narración o cambiar la escena</td><td>Narrator</td><td><code>@</code></td><td>“@Describe la tormenta…”</td></tr>
+              <tr><td>Dirigir una escena entre NPC</td><td>Director</td><td><code>&gt;</code></td><td>“&gt;Haz que Hadvar se despida…”</td></tr>
+              <tr><td>Saltarme las reglas de personalidad</td><td>Cheat Mode</td><td><code>#</code></td><td>“#dame 1000 monedas de oro”</td></tr>
+              <tr><td>Reescribir la personalidad de un NPC</td><td>Hypnosis</td><td>—</td><td>“Haz que sea un veterano cansado…”</td></tr>
+              <tr><td>Esperar y que me narren qué pasa</td><td>Smart Wait</td><td>—</td><td>“Espero junto al fuego hasta el amanecer…”</td></tr>
+              <tr><td>Que mi personaje diga algo elaborado</td><td>Auto Chat</td><td><code>**</code></td><td>“**agradece al herrero…”</td></tr>
+              <tr><td>Añadir un hecho sin que respondan</td><td>Event Inject</td><td><code>((…))</code></td><td>“((Empieza a llover…))”</td></tr>
+              <tr><td>Añadir un hecho y que respondan</td><td>Inject &amp; Chat</td><td><code>(…)</code></td><td>“(Un cuervo entra por la ventana…)”</td></tr>
+              <tr><td>Que el NPC siga hablando</td><td>Continue Speaking</td><td>—</td><td>Botón, sin escribir nada nuevo</td></tr>
+              <tr><td>Dejar quieto al NPC que miro</td><td>Wait Here</td><td>—</td><td>Míralo y pulsa Wait Here</td></tr>
+              <tr><td>Cortar la voz / el diálogo</td><td>Stop All Dialogue</td><td>—</td><td>Botón rojo</td></tr>
+              <tr><td>Detener acciones/órdenes de la IA</td><td>Halt AI Actions</td><td>—</td><td>Botón rojo</td></tr>
+              <tr><td>Borrar lo que escribí sin enviar</td><td>Clear Text</td><td>—</td><td>Vacía el cuadro, no borra historial</td></tr>
+              <tr><td>Mover la ventana del chat</td><td>Position ↑ − ↓</td><td>—</td><td>Arriba, centro o abajo</td></tr>
+              <tr><td>Borrar los últimos eventos del contexto</td><td>Delete Events</td><td>—</td><td>Last 20/50/100 + Delete dos veces; o papelera de una línea</td></tr>
+              <tr><td>Capturar la descripción visual del lugar</td><td>Soulgaze</td><td>—</td><td>Capture Visual Description</td></tr>
+              <tr><td>Que un NPC comente lo que estoy viendo</td><td>Soulgaze</td><td>—</td><td>Describe Scene</td></tr>
+              <tr><td>Activar o desactivar la captura de charlas vanilla</td><td>Vanilla Dialogue</td><td>—</td><td>Botón ON / OFF</td></tr>
+              <tr><td>Añadir o quitar un NPC de Background Life</td><td>Add BGL / Remove BGL</td><td>—</td><td>Junto a Current Target</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="three-col">
+          <div class="mini-card"><strong>Escríbelo corto y claro</strong>Los NPC responden mejor a peticiones concretas que a párrafos largos llenos de instrucciones.</div>
+          <div class="mini-card"><strong>Usa el tono que quieras</strong>No hace falta escribir “con voz triste”; elige 🙁 y habla normal.</div>
+          <div class="mini-card"><strong>Borra lo que sobra</strong>Si una línea dañó la escena, papelera en Contexto reciente antes de continuar.</div>
+        </div>
+      </section>
+
+      <!-- ===================== TUTORIALES ===================== -->
+      <section class="section" id="tutoriales">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Paso a paso</div>
+            <h2>Mini tutoriales combinados</h2>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="card">
+            <h4>🎬 1. Primera conversación</h4>
+            <ol>
+              <li>Deja <strong>Auto</strong> y <strong>Standard</strong>.</li>
+              <li>Escribe <em>“Hola, ¿quién eres?”</em> y pulsa <strong>Send</strong>.</li>
+              <li>Si quieres que amplíe, pulsa <strong>Continue Speaking</strong>.</li>
+              <li>Si no quieres que siga, <strong>Stop All Dialogue</strong> y a seguir jugando.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>🤫 2. Contar un secreto a un seguidor</h4>
+            <ol>
+              <li>Pulsa la fila de tu seguidor en <strong>TARGETS</strong>.</li>
+              <li>Escribe <code>%No confíes en el jarl; tengo pruebas.</code> y envía.</li>
+              <li>La próxima vez puedes usar <code>%</code> delante de otra frase sin cambiar de modo.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>🎭 3. Dirigir una escena entre NPC</h4>
+            <ol>
+              <li>Colócate cerca de los NPC que quieres usar.</li>
+              <li>Escribe <code>&gt;Haz que dos guardias discutan sobre el dragón mientras un ciudadano los escucha.</code></li>
+              <li>Disfruta de las líneas encadenadas; si algo se descontrola, <strong>Halt AI Actions</strong>.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>🌧️ 4. Improvisar un evento y ver la reacción</h4>
+            <ol>
+              <li>Para añadir contexto sin respuesta: <code>((Empieza a llover con fuerza.))</code> (Event Inject).</li>
+              <li>Para añadirlo y que respondan ya: <code>(Un cuervo entra por la ventana y suelta un anillo.)</code> (Inject &amp; Chat).</li>
+              <li>Si la respuesta no te sirve, borra la línea con la papelera.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>⏳ 5. Esperar de forma cinematográfica</h4>
+            <ol>
+              <li>Elige el modo <strong>Smart Wait</strong>.</li>
+              <li>Escribe <em>“Espero junto al fuego hasta que amanezca; describe lo que oigo y veo.”</em> y pulsa Send.</li>
+              <li>Se abrirá el <strong>menú de espera de Skyrim</strong>: elige tú cuántas horas quieres esperar.</li>
+              <li>Mientras tanto, CHIM prepara la escena; cuando esté lista, la oirás con la voz de El Narrador (puede sonar durante el menú o justo después de confirmar la espera).</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>🍺 6. Ambiente de taberna</h4>
+            <ol>
+              <li>Pon <strong>Rechat Mode → Group</strong>.</li>
+              <li>Usa <strong>Everyone</strong> o un NPC cercano y lanza una frase que implique a varios: <em>“¿Alguien más ha visto dragones por la zona?”</em></li>
+              <li>Si quieres que los parroquianos comenten el lugar, prueba <strong>Soulgaze → Capture Visual Description</strong>.</li>
+              <li>Si la charla se alarga demasiado, cambia a <strong>Tight</strong> o pulsa <strong>Stop All Dialogue</strong>.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>🧠 7. Cambiar la personalidad de un NPC (Hypnosis)</h4>
+            <ol>
+              <li>Guarda la partida: el cambio queda en el perfil del NPC y no se deshace desde el chat.</li>
+              <li>Selecciona <strong>un solo NPC</strong> en TARGETS (no uses Everyone ni el Narrador).</li>
+              <li>Elige <strong>Mode → Hypnosis</strong>.</li>
+              <li>Escribe una descripción breve, por ejemplo: <em>“Haz que sea un veterano cansado de la guerra, parco y desconfiado, que busca redimirse.”</em></li>
+              <li>Pulsa <strong>Send</strong>. Espera el aviso “Hypnosis started for…” y luego “Updated basic profile for…”. El chat vuelve a Standard.</li>
+              <li>Habla con ese NPC en Standard para notar su nueva personalidad. Para revertir, edita su perfil en el editor de NPC de CHIM o carga la partida guardada.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>💬 8. Controlar tu tono y hablar por tu personaje</h4>
+            <ol>
+              <li>Elige un tono en la fila de <strong>Mood</strong> (por ejemplo 😊 Happy) y escribe una frase normal; el NPC sabrá con qué actitud lo dices.</li>
+              <li>Para que tu personaje improvise una frase entera, elige <strong>Auto Chat</strong> o escribe <code>**</code> delante en Standard: <em><code>**agradece al herrero con humildad</code></em>.</li>
+              <li>Vuelve a <strong>— (No mood)</strong> cuando quieras hablar de forma neutral.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>🔄 9. Elegir cómo siguen hablando los NPC</h4>
+            <ol>
+              <li>Prueba <strong>Rechat Mode → Tight</strong> para una conversación privada entre dos.</li>
+              <li>Cambia a <strong>Conversational</strong> para ida y vuelta natural, o a <strong>Group</strong> en una taberna o campamento.</li>
+              <li>Si quieres variedad sin decidir, deja <strong>Random</strong>.</li>
+              <li>Recuerda: el modo decide quién puede responder; que la charla continúe depende también de la probabilidad y las rondas del perfil.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <span>CHIM Chat · Manual de uso · Versión 1.0 · 28 dic 2026</span>
+        <span>Hecho para jugadores de <a href="https://github.com/freddyeleazar/chim-chatbox-manual" target="_blank" rel="noopener">CHIM</a> · <a href="#inicio">Volver arriba ↑</a></span>
+      </footer>
+    </div>
+  </main>
+
+  <button class="to-top" type="button" aria-label="Volver arriba">↑</button>
+  <script src="assets/js/manual.js?v=1.2"></script>
+</body>
+</html>

@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Manual práctico del chatbox de CHIM para Skyrim SE: modos, botones, tono, Rechat, Soulgaze, ejemplos y consejos.">
+  <meta name="description" content="Manual práctico del chatbox de CHIM para Skyrim SE: modos, botones, tono, Rechat, Soulgaze, Background Life, History, Rumors, ejemplos y consejos.">
   <meta name="theme-color" content="#0d0b09">
   <meta property="og:title" content="CHIM Chat · Manual de uso">
-  <meta property="og:description" content="Guía práctica del chatbox de CHIM para Skyrim SE: modos, botones, tono, Rechat, Soulgaze, ejemplos y consejos.">
+  <meta property="og:description" content="Guía práctica del chatbox de CHIM para Skyrim SE: modos, botones, tono, Rechat, Soulgaze, Background Life, History, Rumors, ejemplos y consejos.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://freddyeleazar.github.io/chim-chatbox-manual/">
   <meta property="og:image" content="https://freddyeleazar.github.io/chim-chatbox-manual/assets/img/overview-pins.jpg">
@@ -14,7 +14,7 @@
   <link rel="canonical" href="https://freddyeleazar.github.io/chim-chatbox-manual/">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <title>CHIM Chat · Manual de uso</title>
-  <link rel="stylesheet" href="assets/css/manual.css?v=1.3">
+  <link rel="stylesheet" href="assets/css/manual.css?v=1.4">
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -63,6 +63,10 @@
       <a href="#botones"><span class="ico">🔘</span> Botones</a>
       <a href="#fila-inferior"><span class="ico">🧰</span> Fila inferior</a>
       <a href="#contexto"><span class="ico">📜</span> Contexto reciente</a>
+      <div class="side-label">Background Life</div>
+      <a href="#bgl"><span class="ico">🌍</span> Background Life</a>
+      <a href="#bgl-history"><span class="ico">📚</span> History</a>
+      <a href="#bgl-rumors"><span class="ico">📰</span> Rumors</a>
       <div class="side-label">Sacarle partido</div>
       <a href="#tips"><span class="ico">💡</span> Tips y errores</a>
       <a href="#chuleta"><span class="ico">📌</span> Chuleta rápida</a>
@@ -84,16 +88,18 @@
       <header class="hero" id="inicio">
         <div class="eyebrow">Manual del jugador</div>
         <h1>CHIM Chat<br><span class="accent">Manual de uso</span></h1>
-        <p class="lead">Todo lo que necesitas para hablar con los NPC de Skyrim, dirigir escenas, lanzar secretos, inventar acontecimientos y sacar partido al chatbox de CHIM sin tocar archivos ni consolas.</p>
+        <p class="lead">Todo lo que necesitas para hablar con los NPC de Skyrim, dirigir escenas, lanzar secretos, inventar acontecimientos y sacar partido al chatbox de CHIM, incluido Background Life, su historial y sus rumores, sin tocar archivos ni consolas.</p>
         <div class="hero-meta">
           <span class="pill">🎮 Skyrim SE 1.6.1170</span>
           <span class="pill">🧩 CHIM 3.5.1</span>
+          <span class="pill">🌍 Background Life · History · Rumors</span>
           <span class="pill">💬 Interfaz en inglés, guía en español</span>
           <span class="pill">📅 Actualizado: 28 dic 2026</span>
         </div>
         <div class="hero-actions">
           <a class="btn primary" href="#vista-general">Empezar por lo básico</a>
           <a class="btn" href="#modo">Ver los 12 modos</a>
+          <a class="btn" href="#bgl">Background Life</a>
           <a class="btn btn-ghost" href="#chuleta">Chuleta rápida</a>
         </div>
       </header>
@@ -144,6 +150,7 @@
           <a class="toc-card" href="#modo"><b>🎚️ Los 12 modos</b><span>Fichas con ejemplos y consejos.</span></a>
           <a class="toc-card" href="#chuleta"><b>📌 Chuleta rápida</b><span>Quiero hacer X → modo/botón que uso.</span></a>
           <a class="toc-card" href="#tutoriales"><b>🎬 Mini tutoriales</b><span>Recetas paso a paso.</span></a>
+          <a class="toc-card" href="#bgl"><b>🌍 Background Life</b><span>Mapa, reglas, cartas, History y Rumors.</span></a>
         </div>
       </section>
 
@@ -266,7 +273,7 @@
 
         <h3>Current Target y Add BGL</h3>
         <p><strong>Current Target</strong> muestra el objetivo real que se usará ahora mismo, con su distancia. <strong>Add BGL</strong> solo aparece cuando hay un único NPC real seleccionado (incluido un Auto que haya resuelto a un NPC); no aparece con Everyone, con el Narrador ni sin objetivo.</p>
-        <p><strong>Background Life (BGL)</strong> es la simulación de vida autónoma de CHIM: un NPC añadido puede tener actividades propias cuando no lo miras o no está en tu grupo. Añadirlo o quitarlo desde este botón no cambia su seguimiento ni sus acciones actuales.</p>
+        <p><strong>Background Life (BGL)</strong> es la simulación de vida autónoma de CHIM: un NPC añadido puede tener actividades propias cuando no lo miras o no está en tu grupo. Añadirlo o quitarlo desde este botón no cambia su seguimiento ni sus acciones actuales. El panel completo —mapa, reglas, cartas, historial y rumores— se explica en <a href="#bgl">Background Life</a>.</p>
 
         <div class="ui-mock" aria-label="Estados del botón Add BGL">
           <div class="ui-mock-title"><span>Add BGL · estados del botón</span><span class="ui-badge">Background Life</span></div>
@@ -1107,6 +1114,598 @@
         <div class="callout tip"><strong>💡 Consejos</strong><ul><li>Antes de culpar al modelo de una respuesta rara, mira el Contexto reciente: muchas veces está reaccionando a una línea antigua o a un evento olvidado.</li><li>Si una línea tuya salió mal por un error de traducción o de tono, bórrala con la papelera antes de seguir; así no contamina los siguientes turnos.</li><li>Usa <strong>Event Inject</strong> para añadir contexto útil y <strong>Delete Events</strong> para quitar el que no quieres.</li></ul></div>
       </section>
 
+      <!-- ===================== BACKGROUND LIFE ===================== -->
+      <section class="section" id="bgl">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Vida autónoma</div>
+            <h2>Background Life: lo que hacen tus NPC cuando no los miras</h2>
+          </div>
+        </div>
+        <p class="intro"><strong>Background Life (BGL)</strong> es el sistema de vida autónoma de CHIM: decide qué hacen los NPC cuando no estás hablando con ellos. El chatbox sirve para conversar; este panel sirve para <strong>inscribir NPC</strong>, ponerles reglas, ver dónde están, leer lo que han hecho, escribirles cartas, crear NPC nuevos y manejar los rumores del mundo. Se abre desde el <strong>menú principal de CHIM → botón Background Life</strong>.</p>
+
+        <div class="callout tip" id="bgl-abrir">
+          <strong>🚪 Cómo abrir el panel y moverte por él</strong>
+          <ul>
+            <li>Abre el <strong>menú principal de CHIM</strong> con la tecla que tengas asignada en el MCM de CHIM (si no la recuerdas, mírala en la sección de controles/teclas del MCM) y pulsa <strong>Background Life</strong>. El panel se abre en el centro y <strong>el juego se pausa</strong> mientras lo tienes delante.</li>
+            <li>Arriba tienes tres pestañas: <strong>🌍 Background Life</strong> (mapa, NPCs y ajustes), <strong>📚 History</strong> (registro de actividad) y <strong>📰 Rumors</strong> (rumores del mundo).</li>
+            <li><strong>Refresh</strong> recarga la pestaña activa y vuelve a pedir al juego el NPC cercano. La <strong>X</strong> cierra el panel; <kbd>Esc</kbd> cierra primero el modal o desplegable que tengas abierto y, si no hay ninguno, el panel.</li>
+            <li><strong>Para que el juego ejecute lo que lanzas desde aquí</strong> (una acción, una carta, actualizar coordenadas, crear un NPC), cierra el panel con la X, deja el juego en marcha y sin pausa unos segundos y vuelve a abrirlo y pulsar Refresh para ver el resultado. Mientras el panel está abierto el juego está pausado y muchas órdenes quedan esperando.</li>
+            <li>El botón <strong>Add BGL / Remove BGL</strong> del chatbox y el botón <strong>Add to Background Life / Disable Background Life</strong> de este panel controlan la misma inscripción. El panel añade el resto: reglas, mapa, cartas, historial y rumores.</li>
+          </ul>
+        </div>
+
+        <div class="callout tech">
+          <strong>🧪 Sobre las capturas de esta sección</strong>
+          <p>Las figuras de Background Life, History y Rumors son capturas de la <strong>interfaz real de CHIM 3.5.1 con datos de ejemplo</strong>; la figura de errores reproduce un fallo. Tú verás tus propios NPC. La interfaz está en inglés y los textos internos de History, Inner Thoughts o algunos rumores pueden estar en inglés; el panel no los traduce.</p>
+        </div>
+
+        <div class="toc-grid" aria-label="Contenido de Background Life">
+          <a class="toc-card" href="#bgl-mapa"><b>🗺️ Mapa y Nearby NPC</b><span>Dónde están tus NPC y cómo inscribirlos.</span></a>
+          <a class="toc-card" href="#bgl-ajustes"><b>⚙️ Ajustes y reglas</b><span>Trigger Time, Automatic Enrollment y las 7 reglas.</span></a>
+          <a class="toc-card" href="#bgl-tarjetas"><b>🃏 Tarjetas y acciones</b><span>Trigger Action, cartas, reglas y Remove.</span></a>
+          <a class="toc-card" href="#bgl-ficha"><b>🔎 Ficha del NPC</b><span>Event History, Letters e Inner Thoughts.</span></a>
+          <a class="toc-card" href="#bgl-cartas"><b>✉️ Cartas</b><span>Escribir, recibir y responder por mensajero.</span></a>
+          <a class="toc-card" href="#bgl-crear"><b>🛠️ Create NPC</b><span>Crear un NPC con perfil propio.</span></a>
+        </div>
+
+        <div class="callout tip">
+          <strong>⚡ Empieza por aquí en 3 pasos</strong>
+          <ol>
+            <li>Elige un NPC cercano en <strong>Nearby NPC</strong> y pulsa <strong>Add to Background Life</strong>. Mejor si es alguien que no llevas contigo todo el rato: las pasadas programadas se omiten mientras está a tu lado.</li>
+            <li>En sus <strong>Rules</strong>, activa <strong>Actions</strong>, <strong>Letters</strong> y <strong>Tracking</strong> (deja el combate apagado).</li>
+            <li>Pulsa <strong>Trigger Action</strong> (fuerza una pasada aunque esté cerca), cierra el panel con la <strong>X</strong>, deja pasar unos segundos con el juego despierto y vuelve a abrir <strong>History</strong> para ver qué ha hecho. Para que actúe por su cuenta, aléjate o déjalo en su sitio.</li>
+          </ol>
+          <p>Los <a href="#tutoriales">mini tutoriales 10–14</a> lo explican paso a paso; el resto de esta sección es la referencia para cuando necesites ajustar algo.</p>
+        </div>
+
+        <p><strong>Background Life no es un chat en tiempo real</strong>: el servidor procesa a los NPC inscritos cuando el juego está en marcha y avanzando, con una periodicidad marcada por <strong>Trigger Time</strong>. Con el juego cerrado, en pausa o con este panel abierto no avanza. Por eso, después de cambiar una regla o pulsar una acción, lo normal es esperar y mirar <strong>History</strong>.</p>
+
+        <figure class="demo-fig">
+          <img src="assets/img/bgl-overview-pins.jpg" width="1540" height="920" loading="lazy" decoding="async" alt="Panel Background Life de CHIM con cuatro NPC de ejemplo: pestañas Background Life, History y Rumors; Skyrim Map a la izquierda; lista de NPCs con tarjetas en el centro; y columna derecha con Nearby NPC, ajustes globales y Selected NPC Settings. Nueve pines dorados numerados señalan las zonas principales.">
+          <figcaption><strong>Figura 8.</strong> Pestaña principal de Background Life (interfaz real con datos de ejemplo). De izquierda a derecha: mapa, tarjetas de NPC y columna de control. Pulsa la imagen para ampliarla.</figcaption>
+        </figure>
+
+        <div class="legend-grid">
+          <a class="legend-item" href="#bgl"><span class="legend-num">1</span><span><strong>Pestañas:</strong> Background Life, History y Rumors. La activa se marca en dorado.</span></a>
+          <a class="legend-item" href="#bgl"><span class="legend-num">2</span><span><strong>Refresh y X:</strong> recargar la pestaña activa y cerrar el panel.</span></a>
+          <a class="legend-item" href="#bgl-mapa"><span class="legend-num">3</span><span><strong>Skyrim Map:</strong> fecha de juego, zoom actual y mapa con marcadores de lugares y NPC.</span></a>
+          <a class="legend-item" href="#bgl-mapa"><span class="legend-num">4</span><span><strong>Controles del mapa:</strong> acercar <code>+</code>, alejar <code>−</code> y ajustar Skyrim a la vista <code>⌂</code>.</span></a>
+          <a class="legend-item" href="#bgl-crear"><span class="legend-num">5</span><span><strong>Create NPC:</strong> crear un NPC nuevo y añadirlo directamente a Background Life.</span></a>
+          <a class="legend-item" href="#bgl-tarjetas"><span class="legend-num">6</span><span><strong>Background Life NPCs:</strong> contador de inscritos y tarjetas con su actividad y reglas.</span></a>
+          <a class="legend-item" href="#bgl-nearby"><span class="legend-num">7</span><span><strong>Nearby NPC:</strong> elegir un NPC cercano y añadirlo o quitarlo de Background Life.</span></a>
+          <a class="legend-item" href="#bgl-ajustes"><span class="legend-num">8</span><span><strong>Ajustes globales:</strong> Trigger Time, Automatic Enrollment, coordenadas y Save Settings.</span></a>
+          <a class="legend-item" href="#bgl-reglas"><span class="legend-num">9</span><span><strong>Selected NPC Settings:</strong> las 7 reglas del NPC cercano. En la captura la columna se corta al final; se ven todas en la figura 9.</span></a>
+        </div>
+
+        <h3 id="bgl-mapa">Mapa de Skyrim y marcadores</h3>
+        <p>La columna izquierda muestra el mapa de Skyrim con la fecha de juego más reciente que conoce CHIM, el porcentaje de zoom y los marcadores. Si aún no hay datos del juego, la fecha aparece como <em>Loading current game date...</em> o <em>No game time recorded yet</em>.</p>
+        <ul>
+          <li><strong>Puntos pequeños con borde claro:</strong> lugares descubiertos. Pasa el ratón por encima para ver su nombre y descripción.</li>
+          <li><strong>Círculos de color con un icono:</strong> NPC inscritos que tienen coordenadas guardadas. El color identifica a cada NPC y el icono resume su última actividad (👣 viaje, 🛠️ trabajo, 💰 comercio, 🥂 socializar…). Al pasar el ratón aparece su nombre; al hacer clic se abre su <a href="#bgl-ficha">ficha</a>.</li>
+          <li><strong>Zoom:</strong> usa <code>+</code>, <code>−</code>, la rueda del ratón o arrastra el mapa para moverte. El botón <code>⌂</code> vuelve a encajar Skyrim en la vista. Cuando ves toda la provincia los marcadores de NPC son muy pequeños; acércate para distinguirlos.</li>
+          <li><strong>Botón 🗺 de una tarjeta:</strong> centra el mapa en ese NPC y lo resalta unos segundos. Si el NPC no tiene coordenadas guardadas, el botón aparece deshabilitado (<em>No saved coordinates</em>) y la línea de raza/ubicación muestra solo los datos que conoce (a veces, solo la raza).</li>
+        </ul>
+        <div class="callout tip"><strong>💡 Si el mapa sale vacío o desactualizado</strong><p>Comprueba que el juego está en marcha y que has pulsado <strong>Refresh</strong>. También puedes activar <strong>Tracking</strong> en las reglas del NPC o pulsar <strong>Update All NPC Coords</strong>; espera unos segundos y vuelve a refrescar. Un NPC sin coordenadas no puede dibujarse en el mapa hasta que el juego las envíe.</p></div>
+
+        <h3 id="bgl-nearby">Nearby NPC: elegir e inscribir</h3>
+        <p>La tarjeta <strong>Nearby NPC</strong> (figura 9, pin 1) trabaja con los NPC que CHIM tiene activados cerca de ti. El desplegable muestra sus nombres y la distancia en metros; elige uno para cargar su estado. El estado aparece en la insignia de la esquina: <em>No target</em>, <em>Disabled</em> o <em>Enabled</em> (en verde).</p>
+        <ol>
+          <li>Acércate a un NPC o míralo para que CHIM lo active. Si el desplegable dice <em>No activated NPCs nearby</em>, no hay ninguno disponible ahora mismo.</li>
+          <li>Ábrelo y elige el NPC. Debajo verás su nombre y su <strong>RefID</strong> (el código interno que identifica a ese NPC, útil si hay varios con el mismo nombre).</li>
+          <li>Pulsa <strong>Add to Background Life</strong>. El botón pasa a ser <strong>Disable Background Life</strong> en rojo y la insignia a <em>Enabled</em>.</li>
+          <li>Para quitarlo, pulsa <strong>Disable Background Life</strong> o el botón <strong>Remove</strong> de su tarjeta (dos clics: el segundo es <em>Confirm</em>). Quitarlo <strong>no borra su perfil ni lo despide como seguidor</strong>: solo lo saca de Background Life y lo marca para que la inscripción automática no lo vuelva a añadir hasta que lo añadas tú.</li>
+        </ol>
+        <p>Si el NPC no está inscrito, las casillas de <strong>Selected NPC Settings</strong> aparecen desactivadas; primero pulsa <strong>Add to Background Life</strong>. Si CHIM aún no conoce al NPC, verás <em>NPC has not been discovered by CHIM</em>: háblale o interactúa con él en el juego y vuelve a intentarlo.</p>
+        <div class="callout tip"><strong>💡 ¿Y un NPC que no tengo cerca?</strong><p>Nearby NPC solo lista NPC cercanos, así que para inscribir a alguien que no está cerca tendrás que acercarte a él cuando puedas. Una vez inscrito, aparece siempre en la lista central y puedes cambiar sus reglas con los botones <strong>Rules</strong> de su tarjeta aunque esté lejos. La opción <strong>Show all NPC coordinates</strong> solo sirve para verlos en el mapa; las tarjetas de NPC no inscritos que aparecen con ella no tienen botón para inscribirlos.</p></div>
+
+        <div class="examples">
+          <div class="example">
+            <span class="ex-num">1</span>
+            <div class="ex-body"><span class="say">Mirar a Hadvar → Nearby NPC → Hadvar (2.4m) → Add to Background Life</span><span class="why">Lo inscribe. A partir de aquí puedes activarle reglas; inscribir solo no enciende Actions, Letters ni combate.</span></div>
+          </div>
+          <div class="example">
+            <span class="ex-num">2</span>
+            <div class="ex-body"><span class="say">Tarjeta de Lydia → Remove → Confirm</span><span class="why">La saca de Background Life y evita que Automatic Enrollment la vuelva a añadir. Su perfil y su seguimiento no se tocan.</span></div>
+          </div>
+          <div class="example">
+            <span class="ex-num">3</span>
+            <div class="ex-body"><span class="say">Nearby NPC → volver a elegir a Lydia → Add to Background Life</span><span class="why">Si te arrepientes, añadirla de nuevo quita el bloqueo y la reinscribe.</span></div>
+          </div>
+        </div>
+
+        <figure class="demo-fig">
+          <img src="assets/img/bgl-sidebar.jpg" width="1242" height="462" loading="lazy" decoding="async" alt="Las tres tarjetas de la columna derecha del panel Background Life: Nearby NPC con Hadvar seleccionado, Background Life con Trigger Time 24 y Automatic Enrollment desactivado, y Selected NPC Settings con las siete reglas de Hadvar.">
+          <figcaption><strong>Figura 9.</strong> Las tres tarjetas de la columna derecha (interfaz real con datos de ejemplo). En el panel van apiladas en vertical y la columna tiene scroll; aquí se muestran recortadas y colocadas en fila para leerlas mejor.</figcaption>
+        </figure>
+
+        <div class="legend-grid">
+          <a class="legend-item" href="#bgl-nearby"><span class="legend-num">1</span><span><strong>Nearby NPC:</strong> objetivo cercano, estado, RefID y botón para inscribir o quitar de Background Life.</span></a>
+          <a class="legend-item" href="#bgl-ajustes"><span class="legend-num">2</span><span><strong>Background Life:</strong> Trigger Time, Automatic Enrollment, Events Before Enrollment, Save Settings, Show all NPC coordinates y Update All NPC Coords.</span></a>
+          <a class="legend-item" href="#bgl-reglas"><span class="legend-num">3</span><span><strong>Selected NPC Settings:</strong> las 7 reglas del NPC cercano seleccionado. La columna se desplaza si no cabe entera.</span></a>
+        </div>
+
+        <h3 id="bgl-ajustes">Ajustes globales de Background Life</h3>
+        <p>La tarjeta <strong>Background Life</strong> de la columna derecha guarda ajustes que afectan a <strong>todos los NPC</strong>. Son los mismos valores globales de Background Life que hay en los ajustes generales de CHIM; cambiarlos aquí los cambia allí y al revés.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Control</th><th>Qué hace</th><th>Valores y notas</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Trigger Time</strong></td><td>Antigüedad mínima, en horas <em>de juego</em>, que debe tener la última pasada de un NPC para que Background Life vuelva a procesarlo.</td><td>Número entre <strong>1 y 720</strong> horas; la interfaz usa pasos de 1 (enteros). Por defecto <strong>24</strong> (un día de Skyrim). Más bajo = más oportunidades de actividad y más consumo de IA. No es tiempo real ni una cadencia exacta: en cada ciclo se procesan pocos NPCs y los pasivos tienen además una regla fija de un día.</td></tr>
+              <tr><td><strong>Automatic Enrollment</strong></td><td>Inscribe automáticamente a NPC con los que tienes relación, sin que tengas que añadirlos a mano.</td><td>Desactivado por defecto. Solo añade a un NPC después de que te haya respondido y haya participado en el número de eventos registrados elegido. No añade a NPC que tú hayas quitado, a muertos, a animales o invocaciones, ni a nombres ambiguos. Solo activa la inscripción: no enciende Actions, Letters ni combate.</td></tr>
+              <tr><td><strong>Events Before Enrollment</strong></td><td>Cuántos eventos registrados con ese NPC hacen falta para que Automatic Enrollment lo inscriba.</td><td>Entre <strong>1 y 5000</strong>; por defecto <strong>200</strong>. Cuenta eventos visibles confirmados en los que ha participado el NPC, no líneas internas de control.</td></tr>
+              <tr><td><strong>Save Settings</strong></td><td>Guarda Trigger Time, el estado de Automatic Enrollment y Events Before Enrollment.</td><td>Los cambios numéricos se confirman con este botón; el interruptor de Automatic Enrollment también guarda al pulsarlo. El resultado se anuncia en la cabecera de la lista de NPCs.</td></tr>
+              <tr><td><strong>Show all NPC coordinates</strong></td><td>Hace que el panel cargue también NPC que <strong>no</strong> están inscritos en Background Life, siempre que tengan coordenadas guardadas.</td><td>No los inscribe. Sirve para consultar el mapa, pero sus tarjetas aparecerán en la lista y sus reglas darán error: para inscribirlos tienes que acercarte a ellos y usar Nearby NPC. Desmárcalo para volver a ver solo a los inscritos.</td></tr>
+              <tr><td><strong>Update All NPC Coords</strong></td><td>Pide al juego una actualización inmediata de las coordenadas de los NPC inscritos.</td><td>No activa Tracking ni cambia la frecuencia automática. Púlsalo, cierra el panel con la X, deja pasar unos segundos con el juego despierto y sin pausa y vuelve a abrir el panel y pulsar Refresh; el resultado puede tardar.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout warn"><strong>⚠️ Cuidado con Show all NPC coordinates</strong><p>Si la activas y ves tarjetas de NPC que no recuerdas haber añadido, probablemente solo tengan coordenadas guardadas. No están inscritos y su tarjeta no tiene botón para añadirlos: para cambiar sus Rules tendrás que acercarte a ellos y usar Nearby NPC. Mientras tanto sus reglas darán error.</p></div>
+        <div class="callout tip"><strong>💡 Qué valor poner a Trigger Time</strong><ul><li><strong>24</strong> (por defecto): un día de juego de antigüedad mínima; suficiente para que la vida de los NPC avance sin disparar el consumo.</li><li><strong>6–12</strong>: más oportunidades de movimiento, cartas y actividades; útil mientras pruebas o para un grupo pequeño. No esperes que cada NPC actúe cada hora: el procesador reparte las pasadas entre todos y los NPCs en modo pasivo tienen una regla fija de un día.</li><li><strong>48–168</strong>: vida más pausada para muchos NPC o si quieres ahorrar consumo de IA. <strong>720</strong> es el máximo (30 días de juego).</li></ul></div>
+
+        <h3 id="bgl-reglas">Reglas por NPC: las 7 casillas</h3>
+        <p>Cada NPC inscrito tiene siete reglas independientes. Se editan en dos sitios que cambian exactamente lo mismo: la tarjeta <strong>Selected NPC Settings</strong> de la columna derecha (para el NPC cercano que hayas elegido en Nearby NPC) o los botones <strong>Rules</strong> de la tarjeta de cada NPC en la lista central. En las tarjetas, un punto <span style="color:#4f9b68">verde</span> significa activado y uno rojo, desactivado; en la columna derecha se ven como casillas.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Regla</th><th>Qué permite</th><th>Cuándo activarla y qué vigilar</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Actions</strong></td><td>Pasa al NPC al ciclo activo de Background Life: puede decidir y ejecutar acciones como viajar, moverse, buscar a alguien, hablar, comerciar, dar objetos o propagar rumores.</td><td>Déjala apagada para una vida pasiva (pensamientos, diario, actividades locales, rumores y, si Letters está activo, cartas). Background Life está pensado para cuando el NPC no está cerca de ti: mientras está en tu grupo o a tu lado se omite (con Actions activo, tras muchas comprobaciones puede recibir una instrucción breve, pero no es lo habitual). Activar Actions <strong>no</strong> lo despide ni cambia su seguimiento. Un NPC recién creado con Create NPC la tiene activada; al añadir uno existente suele estar apagada.</td></tr>
+              <tr><td><strong>Letters</strong></td><td>Permite al NPC escribirte cartas y responder a las que tú le envíes. También habilita el botón <strong>Request Letter</strong> de su tarjeta.</td><td>Actívala si quieres correspondencia. Sin ella, Request Letter sale deshabilitado y el NPC no contestará tus cartas por su cuenta.</td></tr>
+              <tr><td><strong>Tracking</strong></td><td>Registra la posición del NPC cada hora de juego para que el mapa y el estado «dónde está» estén al día.</td><td>Necesita el juego en marcha. Sin Tracking, Background Life solo actualiza coordenadas una vez al día o cuando pulsas Update All NPC Coords.</td></tr>
+              <tr><td><strong>Combat Participation</strong></td><td>Abre la puerta a que el NPC participe en encuentros de combate de Background Life, como aliado o como rival.</td><td>Es requisito para Initiate Combat. Si quieres una vida tranquila, déjala apagada.</td></tr>
+              <tr><td><strong>Initiate Combat</strong></td><td>Permite que el NPC inicie un encuentro contra otro NPC cercano que cumpla los requisitos.</td><td>Solo tiene efecto con Combat Participation activo. Los encuentros se resuelven como simulación narrada con los datos de los NPC y luego se aplican al juego; no los diriges tú desde el chatbox.</td></tr>
+              <tr><td><strong>Lethal Outcomes</strong></td><td>Permite que un NPC pueda acabar muerto en un encuentro de Background Life.</td><td>Si está desactivado, un resultado letal se convierte en incapacitado. Los NPC esenciales o protegidos no mueren aunque la regla esté activa. Actívala con partida guardada: el cambio es real.</td></tr>
+              <tr><td><strong>Loot Encounters</strong></td><td>Permite que el ganador de un encuentro saque objetos del inventario de los participantes derrotados.</td><td>Solo objetos no equipados y que no sean de misión. Si quieres evitar robos entre NPC, déjala apagada.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout warn"><strong>⚠️ Antes de activar combate</strong><p>Guarda la partida. Activar <strong>Combat Participation</strong> y <strong>Initiate Combat</strong> puede provocar peleas entre NPC, y con <strong>Lethal Outcomes</strong> o <strong>Loot Encounters</strong> las consecuencias (muerte, pérdida de objetos) quedan en la partida. Para empezar, deja Lethal y Loot apagados y limita el combate a un NPC de prueba.</p></div>
+        <div class="three-col">
+          <div class="card"><h4>✉️ Seguidor que escribe</h4><p><strong>Actions</strong> ON, <strong>Letters</strong> ON, <strong>Tracking</strong> ON; combate OFF. Tendrá vida propia, mapa al día y podrá enviarte cartas o responder a las tuyas.</p></div>
+          <div class="card"><h4>🍃 Vida tranquila</h4><p><strong>Actions</strong> OFF, <strong>Letters</strong> ON si te apetece correspondencia, combate OFF. Sigue teniendo pensamientos, diario, actividades locales, rumores y cartas, sin peleas ni viajes automáticos (aunque Trigger Action forzado aún puede hacerle desplazarse).</p></div>
+          <div class="card"><h4>⚔️ Combate con consecuencias</h4><p>Guarda la partida; <strong>Combat Participation</strong> ON; <strong>Initiate Combat</strong> solo si quieres que empiece peleas; <strong>Lethal</strong> y <strong>Loot</strong> OFF al principio.</p></div>
+        </div>
+
+        <h3 id="bgl-tarjetas">Tarjetas de NPC y acciones</h3>
+        <p>La lista central (<strong>Background Life NPCs</strong>) muestra una tarjeta por NPC inscrito, ordenadas por nombre, con su contador arriba. Cada tarjeta resume su última actividad y concentra los botones de acción y las reglas.</p>
+        <figure class="demo-fig">
+          <img src="assets/img/bgl-card.jpg" width="1052" height="443" loading="lazy" decoding="async" alt="Dos tarjetas de NPC de ejemplo ampliadas: Hadvar, activo con Actions, Letters, Tracking y Combat Participation; y Camilla Valerius, en modo pasivo. Se señalan retrato, botón de mapa, última actividad, botones de acciones, reglas y Remove.">
+          <figcaption><strong>Figura 10.</strong> Dos tarjetas de ejemplo (interfaz real con datos de ejemplo): Hadvar, con varias reglas encendidas, y Camilla Valerius, con Actions y combate apagados. Los pines señalan las zonas de la tarjeta de Hadvar.</figcaption>
+        </figure>
+        <div class="legend-grid">
+          <a class="legend-item" href="#bgl-tarjetas"><span class="legend-num">1</span><span><strong>Retrato, nombre, raza y ubicación.</strong> Si aún no hay coordenadas, muestra solo lo que conoce (a veces, solo la raza). El punto de color identifica al NPC en el mapa.</span></a>
+          <a class="legend-item" href="#bgl-mapa"><span class="legend-num">2</span><span><strong>Botón 🗺:</strong> centra el mapa en ese NPC. Deshabilitado si no tiene coordenadas guardadas.</span></a>
+          <a class="legend-item" href="#bgl-tarjetas"><span class="legend-num">3</span><span><strong>Last activity:</strong> última actividad con su icono y un resumen. El texto completo se corta con puntos suspensivos; míralo en la ficha o en History.</span></a>
+          <a class="legend-item" href="#bgl-tarjetas"><span class="legend-num">4</span><span><strong>Actions:</strong> Trigger Action, Request Letter y Write Letter.</span></a>
+          <a class="legend-item" href="#bgl-reglas"><span class="legend-num">5</span><span><strong>Rules:</strong> las 7 reglas del NPC. Punto verde = activada; rojo = desactivada. Se guardan al pulsar.</span></a>
+          <a class="legend-item" href="#bgl-tarjetas"><span class="legend-num">6</span><span><strong>Remove:</strong> primer clic pasa a <em>Confirm</em>; el segundo clic, en menos de 3,5 s, quita al NPC y bloquea su inscripción automática.</span></a>
+        </div>
+        <p>En la tarjeta los botones usan nombres cortos: <strong>Combat</strong> = <em>Combat Participation</em>, <strong>Attack</strong> = <em>Initiate Combat</em>, <strong>Lethal</strong> = <em>Lethal Outcomes</em> y <strong>Loot</strong> = <em>Loot Encounters</em>. La columna <strong>Selected NPC Settings</strong> solo cambia las reglas del NPC elegido en Nearby NPC; si quieres tocar las reglas de un NPC concreto de la lista (esté cerca o lejos), pulsa los botones <strong>Rules</strong> de su propia tarjeta.</p>
+        <div class="button-grid">
+          <div class="button-card">
+            <h4><span class="button-demo wait">Trigger Action</span></h4>
+            <p>Fuerza una pasada inmediata de Background Life para ese NPC, sin esperar a Trigger Time. Con <strong>Actions</strong> activo se usa el ciclo completo de acciones; con Actions apagado se usa el ciclo ligero (pensamientos, diario, actividades locales, rumor o carta si Letters está activo), aunque esa pasada forzada también puede ordenar un desplazamiento sencillo como viajar a un lugar o volver a casa. Consume varias consultas a la IA y puede tardar unos segundos. La cabecera de la lista avisa de que la petición terminó, pero el resultado real se ve en <strong>History</strong> y en la ficha.</p>
+          </div>
+          <div class="button-card">
+            <h4><span class="button-demo plain">Request Letter</span></h4>
+            <p>Pide al NPC que te escriba una carta ahora, saltándose la espera entre interacciones. Está deshabilitado si <strong>Letters</strong> está apagado (al pasar el ratón avisa: <em>Turn on Letters for X to request a letter</em>). La carta sigue siendo una decisión del NPC: puede no escribirla en esa pasada. Si la escribe, llega con el mensajero del juego, así que no es instantánea.</p>
+          </div>
+          <div class="button-card">
+            <h4><span class="button-demo send">Write Letter</span></h4>
+            <p>Abre el formulario para escribirle tú una carta a ese NPC. El NPC debe estar inscrito. El envío lo recoge un mensajero y tarda unas horas de juego; los detalles están en <a href="#bgl-cartas">Cartas por mensajero</a>.</p>
+          </div>
+        </div>
+        <div class="callout tip"><strong>💡 Trigger Action no es magia instantánea</strong><p>Sirve para no esperar a que pase Trigger Time, pero el NPC sigue eligiendo qué hacer según su perfil, sus reglas y el contexto. Con <strong>Actions</strong> apagado no tendrás el ciclo activo completo, aunque la pasada forzada del ciclo ligero aún puede generar pensamientos, actividades locales, cartas, rumores o un desplazamiento sencillo. Si <strong>Letters</strong> está apagado, Request Letter seguirá deshabilitado. Después de pulsarlo, cierra el panel con la X, deja pasar unos segundos con el juego en marcha y vuelve a abrirlo: el resultado aparece en History o en la ficha.</p></div>
+
+        <h3 id="bgl-ficha">Ficha del NPC: Event History, Letters e Inner Thoughts</h3>
+        <p>Haz clic en la zona libre de una tarjeta o en un marcador de NPC del mapa para abrir su ficha. Es una ventana centrada con el nombre del NPC arriba, tres pestañas y un botón <strong>X</strong> para cerrarla (también puedes hacer clic fuera o pulsar <kbd>Esc</kbd>).</p>
+        <figure class="fig-720 demo-fig">
+          <img src="assets/img/bgl-detail.jpg" width="720" height="559" loading="lazy" decoding="async" alt="Ficha del NPC Hadvar en Background Life con las tres pestañas Event History, Letters e Inner Thoughts arriba, el botón de cerrar a la derecha y una lista de eventos con fecha, categoría y descripción en la pestaña Event History.">
+          <figcaption><strong>Figura 11.</strong> Ficha del NPC en la pestaña <strong>Event History</strong> (interfaz real con datos de ejemplo). Arriba están las tres pestañas y la <strong>X</strong> para cerrar; si hay una carta abierta encima, <kbd>Esc</kbd> cierra primero la carta.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Pestaña</th><th>Qué muestra</th><th>Para qué sirve</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Event History</strong></td><td>Los últimos 20 registros de actividad de ese NPC en Background Life, con fecha de Tamriel, categoría y texto.</td><td>Ver qué ha hecho últimamente sin bucear en la lista general. El texto puede estar en inglés.</td></tr>
+              <tr><td><strong>Letters</strong></td><td>El hilo de correspondencia: cartas tuyas y del NPC, con estado (<em>Waiting for courier</em>, <em>In transit</em>, <em>Delivered</em>, <em>Read</em>…), etiqueta <em>Answered</em> y botón <strong>Reply</strong> en las cartas del NPC. Incluye el botón <strong>✍ Write to [NPC]</strong>.</td><td>Leer la conversación por escrito, responder citando la carta recibida y ver si el mensajero ya la entregó.</td></tr>
+              <tr><td><strong>Inner Thoughts</strong></td><td>Hasta 20 entradas de diario del NPC (normalmente <em>Journal Note</em>), con fecha, tema y texto.</td><td>Entender por qué actúa como actúa. Es el monólogo interno que genera Background Life, no el historial de chat.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="bgl-cartas">Cartas por mensajero</h3>
+        <p>Background Life permite correspondencia en los dos sentidos: tú escribes al NPC y él puede escribirte a ti. Las cartas no son mensajes instantáneos: las mueve un mensajero y dependen de que el NPC esté inscrito y, para contestar, de que tenga la regla <strong>Letters</strong> activada.</p>
+        <ol>
+          <li><strong>Prepara al NPC:</strong> debe estar inscrito en Background Life. Activa <strong>Letters</strong> en sus reglas si quieres que pueda escribirte, responder a tus cartas o que funcione <strong>Request Letter</strong>. Puedes escribirle aunque Letters esté apagado, pero entonces no te responderá.</li>
+          <li><strong>Abre el formulario:</strong> pulsa <strong>Write Letter</strong> en la tarjeta o <strong>✍ Write to [NPC]</strong> en la pestaña Letters de su ficha.</li>
+          <li><strong>Escribe y envía:</strong> el texto admite hasta <strong>2000 caracteres</strong>. El pie del formulario muestra la tarifa y el tiempo de viaje configurados en tu servidor; por defecto son <strong>10 de oro</strong> y unas <strong>6 horas de juego</strong>. Pulsa <strong>Send by Courier</strong>.</li>
+          <li><strong>Espera al mensajero y paga la tarifa:</strong> el mensajero aparece cerca de ti, donde estés, y viene a recoger las cartas. Puede haber una sola carta esperando mensajero por NPC; si ya hay una en espera, el servidor te avisa. Cuando recoge las cartas pendientes, cobra la tarifa acumulada en un solo pago y el juego descuenta ese oro de tu inventario; no hace falta llevar el importe exacto (si tienes menos, descuenta lo que tengas). <strong>Request Letter</strong> no pasa por esta recogida y no muestra tarifa.</li>
+          <li><strong>Entrega:</strong> cuando llega, el NPC recibe una nota física en su inventario, la carta queda en su memoria e historial y Background Life recibe un aviso para darle ocasión de contestar si Letters está activo.</li>
+          <li><strong>Respuesta del NPC:</strong> cuando el NPC escribe, la carta llega con el mensajero clásico de Skyrim como una nota legible. En la pestaña Letters verás el botón <strong>Reply</strong> en cuanto la carta consta como enviada; al leer la nota en el juego, el estado pasa a <em>Read</em>.</li>
+          <li><strong>Responde o habla en persona:</strong> <strong>Reply</strong> abre el formulario con la carta del NPC citada arriba para que sepas a qué contestas. Cuando te encuentres cara a cara con él, CHIM le da contexto de esa correspondencia para que pueda mencionarla; tras hablarla, la correspondencia pasa a segundo plano.</li>
+        </ol>
+        <div class="callout tip"><strong>💡 ¿Cuánto tarda en contestar?</strong><p>No hay un plazo fijo: depende de Trigger Time, de cuándo pase Background Life y de que Letters esté activo. Puede ser cuestión de minutos o de bastante más tiempo de juego; no es un chat. En el ejemplo de la figura 12, Hadvar está en modo activo y respondió en su siguiente pasada.</p></div>
+
+        <figure class="fig-720 demo-fig">
+          <img src="assets/img/bgl-letters.jpg" width="720" height="519" loading="lazy" decoding="async" alt="Pestaña Letters de la ficha de Hadvar: botón Write to Hadvar, una carta enviada por el jugador marcada Delivered y Answered, y una respuesta de Hadvar marcada Read con el botón Reply.">
+          <figcaption><strong>Figura 12.</strong> Pestaña <strong>Letters</strong> de la ficha de Hadvar (interfaz real con datos de ejemplo). Se ven una carta tuya ya respondida (<em>Answered</em>) y la respuesta del NPC con <strong>Reply</strong>.</figcaption>
+        </figure>
+        <div class="legend-grid">
+          <a class="legend-item" href="#bgl-cartas"><span class="legend-num">1</span><span><strong>✍ Write to [NPC]:</strong> abre una carta nueva a ese NPC.</span></a>
+          <a class="legend-item" href="#bgl-cartas"><span class="legend-num">2</span><span><strong>Estados:</strong> <em>Delivered</em> y <em>Answered</em> en tu carta; <em>Read</em> en la del NPC. La lista completa está abajo.</span></a>
+          <a class="legend-item" href="#bgl-cartas"><span class="legend-num">3</span><span><strong>Reply:</strong> solo aparece en las cartas que te envía el NPC. Cita su texto en el formulario de respuesta.</span></a>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Estado / etiqueta</th><th>Qué significa</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Waiting for courier</strong></td><td>Tu carta está lista, pero el mensajero aún no la ha recogido. No puedes enviar otra a ese mismo NPC mientras siga así.</td></tr>
+              <tr><td><strong>In transit</strong></td><td>El mensajero ya la recogió y va de camino. Llegará tras unas horas de juego (por defecto, unas 6).</td></tr>
+              <tr><td><strong>Delivered</strong></td><td>La carta llegó al NPC. Ya está en su inventario, su memoria y su historial.</td></tr>
+              <tr><td><strong>Answered</strong></td><td>Tu carta ya tiene respuesta: el NPC te ha escrito de vuelta.</td></tr>
+              <tr><td><strong>Lost on the road</strong></td><td>Etiqueta de error de entrega. En el flujo actual el servidor no deja cartas aquí: si el mensajero falla, la carta se entrega igualmente por otra ruta. Si aparece en una carta antigua o manual, no se reintenta automáticamente.</td></tr>
+              <tr><td><strong>Sent to you</strong></td><td>El NPC te ha escrito y su carta va camino de ti con el mensajero clásico. Aún no consta como leída.</td></tr>
+              <tr><td><strong>Read</strong></td><td>Ya leíste la carta del NPC en el juego.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <figure class="fig-640 demo-fig">
+          <img src="assets/img/bgl-letter-modal.jpg" width="640" height="489" loading="lazy" decoding="async" alt="Formulario Reply to Hadvar con la carta original citada arriba, un cuadro de texto con la respuesta, la tarifa de 10 de oro y 6 horas de juego, el contador 159 de 2000 caracteres y los botones Cancel y Send by Courier.">
+          <figcaption><strong>Figura 13.</strong> Formulario de respuesta a Hadvar (interfaz real con datos de ejemplo). Arriba se cita la carta del NPC; debajo escribes la tuya (máximo 2000 caracteres); el pie muestra la tarifa, las horas de juego estimadas y el contador. La tarifa y las horas de la captura son los valores por defecto; los reales son los que muestre tu formulario.</figcaption>
+        </figure>
+
+        <p>Ejemplos de cartas que funcionan bien. Escribe como tu personaje, con un motivo concreto y una pregunta o petición clara; el NPC tiene un perfil y un diario, no un guion.</p>
+        <div class="examples">
+          <div class="example">
+            <span class="ex-num">1</span>
+            <div class="ex-body"><span class="say">Hadvar, dejé tu pañuelo en la posada de Riverwood. La posadera lo guardará hasta que pases. ¿Llegaste bien a casa? — Eleazar</span><span class="why">Referencia un hecho compartido, da una información útil y hace una pregunta fácil de responder.</span></div>
+            <button class="copy-btn" type="button">Copiar</button>
+          </div>
+          <div class="example">
+            <span class="ex-num">2</span>
+            <div class="ex-body"><span class="say">Camilla, ¿sabes algo del cargamento que desapareció en el camino a Helgen? Los comerciantes de Riverwood están preocupados. — Eleazar</span><span class="why">Pide información local; encaja con una Camilla comerciante y curiosa.</span></div>
+            <button class="copy-btn" type="button">Copiar</button>
+          </div>
+          <div class="example">
+            <span class="ex-num">3</span>
+            <div class="ex-body"><span class="say">Lydia, ¿podrías vigilar el camino del este mientras estoy fuera? Te dejaré aviso en la puerta de mi casa. — Eleazar</span><span class="why">Petición concreta y factible. Si Letters está activo, podrá responderte; si quieres una orden inmediata, háblale en persona.</span></div>
+            <button class="copy-btn" type="button">Copiar</button>
+          </div>
+          <div class="example">
+            <span class="ex-num">4</span>
+            <div class="ex-body"><span class="say">Me alegra saber que llegaste bien. Si vuelves a pasar por Riverwood, avísame: tengo noticias del molino que te interesan. Nos vemos pronto. — Eleazar</span><span class="why">Ejemplo de respuesta con Reply: contesta a lo que dijo y deja una puerta abierta para el siguiente encuentro.</span></div>
+            <button class="copy-btn" type="button">Copiar</button>
+          </div>
+        </div>
+        <div class="callout tip"><strong>💡 Una carta no es un chat</strong><ul><li>El NPC no contesta al instante: necesita una pasada de Background Life y tener <strong>Letters</strong> activo. Si necesitas respuesta ya, habla con él en persona.</li><li>Puedes ver la tarifa y las horas exactas en el propio formulario. Si dejas cartas para varios NPC, un mismo mensajero puede recogerlas todas y cobrar la tarifa acumulada en un solo cobro; no cambies de destinatario esperando que una carta «se reenvíe».</li><li>Request Letter pide al NPC que se ponga a escribirte, pero la carta es una decisión suya: puede no escribirla en esa pasada. Si no llega, prueba más tarde o escríbele tú primero.</li><li>Si la carta del NPC llega en inglés, es el idioma interno con el que la generó el modelo. Puedes responderle en español igualmente.</li></ul></div>
+
+        <h3 id="bgl-crear">Create NPC: crear un NPC con perfil propio</h3>
+        <p><strong>Create NPC</strong> crea un NPC de verdad en tu partida de Skyrim, le asigna un perfil (biografía, estilo de habla, objetivos, apariencia, disposición y oro inicial) y lo inscribe automáticamente en Background Life. El NPC aparece en la <strong>ubicación o punto de inicio</strong> que elijas (no delante de ti) y empieza con <strong>Actions</strong> y <strong>Tracking</strong> activos; <strong>Letters</strong>, combate y el resto de reglas quedan desactivados.</p>
+        <figure class="fig-920 demo-fig">
+          <img src="assets/img/bgl-create-npc.jpg" width="920" height="507" loading="lazy" decoding="async" alt="Formulario Create Background Life NPC relleno con un ejemplo: Elena, female, Breton, mage, Whiterun, con Background, Speech Style y Goals escritos, Advanced Options cerrado y los botones Cancel y Create NPC.">
+          <figcaption><strong>Figura 14.</strong> Formulario <strong>Create Background Life NPC</strong> relleno con un ejemplo (interfaz real con datos de ejemplo). Los campos obligatorios están completos; <em>Advanced Options</em> está cerrado (se abre pulsando encima).</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Campo</th><th>Obligatorio</th><th>Qué poner</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Name</strong></td><td>Sí</td><td>Nombre visible y único. No puede contener <code>@</code> ni <code>|</code>. Si ya existe un NPC con ese nombre, el formulario avisa; elige otro (o ten cuidado con mods de nombres propios).</td></tr>
+              <tr><td><strong>Gender</strong></td><td>Sí</td><td><code>male</code> (hombre) o <code>female</code> (mujer).</td></tr>
+              <tr><td><strong>Race</strong></td><td>Sí</td><td><code>Nord</code> (nórdico), <code>Imperial</code> (imperial), <code>RedGuard</code> (guardia roja), <code>Breton</code> (bretona), <code>Altmer</code> (alto elfo), <code>Bosmer</code> (bosmer), <code>Dunmer</code> (dunmer), <code>Orc</code> (orco), <code>Argonian</code> (argoniano) o <code>Khajiit</code> (khajiit).</td></tr>
+              <tr><td><strong>Class</strong></td><td>Sí</td><td><code>beggar</code> (mendigo), <code>warrior</code> (guerrero), <code>assassin</code> (asesino), <code>mage</code> (mago), <code>farmer</code> (granjero), <code>soldier</code> (soldado), <code>merchant</code> (comerciante), <code>noble</code> (noble) o <code>forsworn</code> (renegado).</td></tr>
+              <tr><td><strong>Location</strong></td><td>Sí</td><td>Ubicación de la lista; puedes escribir en el buscador para filtrar (<em>Type to find a location</em>). La lista sale de las ubicaciones que CHIM tiene registradas: si falta una, descúbrela o visítala primero en el juego. El desplegable intenta partir de tu ubicación actual.</td></tr>
+              <tr><td><strong>Background</strong></td><td>Sí</td><td>Biografía breve en una o dos frases: quién es, de dónde viene y qué le importa. Se usa como biografía estática del NPC.</td></tr>
+              <tr><td><strong>Speech Style</strong></td><td>Sí</td><td>Cómo habla: tono, muletillas, educación, humor… Una línea es suficiente y se ve mejor en el formulario.</td></tr>
+              <tr><td><strong>Goals</strong></td><td>Sí</td><td>Objetivos de Background Life: qué quiere conseguir o resolver. Guían sus acciones y se incluyen en su contexto.</td></tr>
+              <tr><td><strong>Appearance</strong> (Advanced)</td><td>No</td><td>Descripción de su aspecto o vestimenta que se guarda en su perfil de CHIM. No elige una cara ni una ropa concreta en el juego: el modelo y el equipo salen de la plantilla de raza, género y clase.</td></tr>
+              <tr><td><strong>Disposition</strong> (Advanced)</td><td>No</td><td>Rasgo de personalidad; por defecto <code>friendly</code>. Acepta texto libre (por ejemplo, <em>cautious</em> o <em>amable pero desconfiada</em>).</td></tr>
+              <tr><td><strong>Starting Point FormID</strong> (Advanced)</td><td>No</td><td>Déjalo vacío salvo que sepas exactamente qué referencia quieres: es el identificador interno de un punto concreto donde aparecer. Vacío = usa la ubicación elegida.</td></tr>
+              <tr><td><strong>Gold</strong> (Advanced)</td><td>No</td><td>Oro inicial del NPC; por defecto <strong>100</strong>.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Al pulsar <strong>Create NPC</strong>, el formulario avisa de que la creación puede tardar hasta un minuto y envía la orden al juego. Cierra el panel con la <strong>X</strong> para que Skyrim pueda procesarla. Deja Skyrim en marcha y sin pausa, sin abrir menús, hasta que el juego muestre la notificación <em>Creating [nombre]. Please keep the game running.</em> Cuando termina, el NPC aparece en la lista y en el mapa cuando llegan sus coordenadas: vuelve a abrir el panel y pulsa <strong>Refresh</strong> para comprobarlo.</p>
+        <div class="callout warn"><strong>⚠️ Si la creación no termina a la primera</strong><ul><li><em>Creation is still pending...</em>: el perfil ya está guardado. Deja el juego despierto y vuelve a enviar el formulario con <strong>el mismo nombre</strong>; el servidor reanuda la creación en vez de duplicar el NPC.</li><li><em>An NPC named ... already exists</em>: elige otro nombre. Si el nombre pertenece a un NPC creado antes con Create NPC y su creación ya terminó, volver a enviarlo responde que ya estaba creado en vez de dar error.</li><li><em>This NPC is already being created</em>: espera unos segundos y vuelve a intentarlo; no lances dos creaciones a la vez.</li><li>Si el juego confirma el spawn pero el nombre no se registra, puede haber un conflicto con un mod de nombres: revisa ese conflicto antes de reintentar.</li></ul></div>
+        <p>Tres perfiles de ejemplo. Fíjate en que <strong>Background</strong>, <strong>Speech Style</strong> y <strong>Goals</strong> sean concretos y coherentes entre sí:</p>
+        <div class="three-col">
+          <div class="card">
+            <h4>🌿 Elena (curandera)</h4>
+            <p><strong>female · Breton · mage · Whiterun · Gold 150</strong></p>
+            <p><strong>Background:</strong> Curandera bretona que vende hierbas en el mercado de Carrera Blanca. Desconfía de la magia de la corte y ayuda a los viajeros.</p>
+            <p><strong>Speech Style:</strong> Cálida y directa; usa remedios caseros como ejemplo.</p>
+            <p><strong>Goals:</strong> Vender sus remedios, descubrir quién robó su cargamento de hojas de jazmín y ganarse la confianza de los guardias.</p>
+          </div>
+          <div class="card">
+            <h4>🏹 Rolf (cazador)</h4>
+            <p><strong>male · Nord · warrior · Falkreath · Gold 80</strong></p>
+            <p><strong>Background:</strong> Exsoldado que dejó la Legión tras la guerra y ahora caza y guía a viajeros por el bosque de Falkreath.</p>
+            <p><strong>Speech Style:</strong> Parco y rudo, pero justo; habla de la guerra solo si se lo preguntan.</p>
+            <p><strong>Goals:</strong> Mantener limpio de bandidos el camino a Helgen y encontrar a su antiguo escudero.</p>
+          </div>
+          <div class="card">
+            <h4>⚖️ Mira (comerciante)</h4>
+            <p><strong>female · Imperial · merchant · Solitude · Gold 250</strong></p>
+            <p><strong>Background:</strong> Comerciante imperial que regenta un puesto de telas en Soledad y escucha más de lo que dice.</p>
+            <p><strong>Speech Style:</strong> Educada y persuasiva; sonríe con la boca y calcula con los ojos.</p>
+            <p><strong>Goals:</strong> Conseguir un contrato con la corte, descubrir quién está vendiendo seda robada y ampliar su red de contactos.</p>
+          </div>
+        </div>
+        <div class="callout tip"><strong>💡 Después de crear a tu NPC</strong><ul><li>Guarda la partida cuando el NPC ya exista y tenga sus coordenadas; así podrás volver atrás si no te gusta cómo quedó.</li><li>Empieza con <strong>Actions</strong> y <strong>Tracking</strong> activos (los trae puestos) y deja <strong>Letters</strong> y combate apagados hasta que lo veas funcionar.</li><li>Puedes ajustar sus reglas y objetivos con el tiempo: edita su perfil en el editor de NPC de CHIM o cambia sus Rules en Background Life.</li></ul></div>
+
+        <h3 id="bgl-faq">Preguntas rápidas</h3>
+        <div class="two-col">
+          <div class="card">
+            <h4>🚪 ¿Cómo abro el panel y por qué no ejecuta lo que pulso?</h4>
+            <p>Con la tecla del <strong>menú principal de CHIM</strong> asignada en el MCM, botón <strong>Background Life</strong>. El panel pausa el juego; para que Skyrim ejecute una acción, una carta o Create NPC, cierra el panel con la X, deja el juego despierto unos segundos y vuelve a abrirlo y pulsar Refresh.</p>
+          </div>
+          <div class="card">
+            <h4>😴 ¿Por qué mi NPC no hace nada?</h4>
+            <p>Las pasadas programadas se omiten si el NPC está cerca de ti o en tu grupo (con Actions activo, tras muchas comprobaciones puede recibir una instrucción breve), si el juego está en pausa o cerrado, o si aún no ha pasado Trigger Time. Revisa que tenga <strong>Actions</strong> activo (los pasivos tienen regla fija de un día de juego). Para forzar una pasada ahora, pulsa <strong>Trigger Action</strong> (también funciona con el NPC cerca), cierra el panel y mira History; para que viva por su cuenta, aléjate o déjalo en su sitio.</p>
+          </div>
+          <div class="card">
+            <h4>🧍 ¿Y si el NPC está lejos?</h4>
+            <p>Si ya está inscrito, cambia sus reglas con los botones <strong>Rules</strong> de su tarjeta en la lista central aunque esté lejos. Si aún no está inscrito, tendrás que acercarte a él y usar <strong>Nearby NPC → Add to Background Life</strong>; el panel no permite inscribir a distancia.</p>
+          </div>
+          <div class="card">
+            <h4>🐺 Si activo Actions, ¿mi seguidor se irá?</h4>
+            <p>No. Background Life no cambia el seguimiento ni despide a nadie. Mientras va contigo se omite; cuando se queda atrás o lo dejas en casa, puede actuar. Actions solo decide si usa el ciclo activo cuando se procesa.</p>
+          </div>
+          <div class="card">
+            <h4>✉️ ¿Puedo escribir con Letters apagado? ¿Cuánto cuesta?</h4>
+            <p>Sí: tu carta llega y el NPC la recordará en persona, pero no te responderá ni podrás usar Request Letter. Por defecto cuesta <strong>10 de oro por carta</strong>, que el mensajero cobra al recoger las pendientes (un solo cobro acumulado); Request Letter no cobra tarifa en el panel.</p>
+          </div>
+          <div class="card">
+            <h4>🗺️ ¿Qué hold elijo para un rumor?</h4>
+            <p>El de la comarca donde estás; en la tabla de arriba tienes las equivalencias en español. Si dudas, elige <strong>Skyrim</strong>, que funciona en todo el mapa. El panel no muestra tu hold actual en un campo aparte.</p>
+          </div>
+          <div class="card">
+            <h4>📰 Ya tengo tres rumores activos, ¿cuál sale?</h4>
+            <p>El contexto normal incluye como máximo 3 rumores activos que coincidan con tu zona/Skyrim, sin una prioridad configurable. Si quieres asegurar uno, deja 3 o menos activos para esa zona o acorta la duración de los demás.</p>
+          </div>
+          <div class="card">
+            <h4>🛠️ ¿Dónde aparece el NPC que creo?</h4>
+            <p>En la ubicación que elijas (o en el punto de inicio avanzado si rellenas ese campo), no delante de ti. Empieza con Actions y Tracking activos; Letters y combate, apagados. Mantén Skyrim abierto y sin pausa hasta que termine.</p>
+          </div>
+        </div>
+
+        <details class="tech-details">
+          <summary>Nota técnica: qué guarda Background Life y cuándo se procesa</summary>
+          <p>La inscripción se guarda en <code>core_npc_master.extended_data.background_life_enabled</code>. Las reglas viven en <code>background_life_commands</code> (Actions), <code>background_life_letters</code> (Letters), <code>metadata.gps_track</code> (Tracking) y <code>background_life_combat_participation</code>, <code>background_life_combat_initiate</code>, <code>background_life_combat_lethal</code> y <code>background_life_combat_loot</code>. Los ajustes globales son <code>BGL_TRIGGER_HOURS</code> (1–720, por defecto 24), <code>BGL_AUTO_ENROLL_ENABLED</code> (por defecto <code>false</code>) y <code>BGL_AUTO_ENROLL_EVENT_THRESHOLD</code> (1–5000, por defecto 200), compartidos con los ajustes generales. Quitar un NPC marca <code>background_life_auto_enroll_opt_out</code> para que la inscripción automática no lo vuelva a añadir. El procesador de Background Life se salta las pasadas si no hay actividad reciente del juego (180 s), si el NPC está muerto o si tiene un viaje programado; el runner activo también se salta al NPC si ya hay un encuentro activo. En cada ciclo se procesan como máximo un NPC pasivo y uno activo; los pasivos tienen además una regla fija de un día de juego. Trigger Action lanza el runner activo con <code>full forceaction</code> si Actions está activo, o el runner ligero con <code>full forceaction</code> si no; este último puede ejecutar <code>TravelTo</code>, <code>StayAtPlace</code> o <code>ReturnHome</code>, además de rumor/carta. Las acciones de combate se resuelven con un snapshot de equipo, inventario, estadísticas y hechizos (máximo 6 participantes); un resultado letal solo se permite si el NPC tiene <code>Lethal Outcomes</code> y no es esencial ni protegido. Create NPC añade también 5 de mineral de oro al inventario inicial aunque el formulario no lo muestre; el campo <code>appearance</code> se guarda en el perfil, pero el modelo físico sale de la plantilla de género/raza/clase.</p>
+        </details>
+      </section>
+
+      <!-- ===================== HISTORY ===================== -->
+      <section class="section" id="bgl-history">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">El registro de Background Life</div>
+            <h2>History: qué ha hecho cada NPC</h2>
+          </div>
+        </div>
+        <p class="intro">La pestaña <strong>📚 History</strong> del panel de Background Life es el registro cronológico de lo que han hecho tus NPC: viajes, trabajos, cartas, encuentros, avisos y errores. Sirve para saber qué ha pasado mientras estabas en otra parte y para comprobar si una regla o una acción han surtido efecto.</p>
+
+        <div class="callout warn">
+          <strong>⚠️ No confundas tres historiales distintos</strong>
+          <ul>
+            <li><strong>History (esta pestaña):</strong> actividad de <em>Background Life</em>. Es de solo lectura y muestra lo que han hecho los NPC por su cuenta.</li>
+            <li><strong>Conversation History:</strong> el botón del menú principal de CHIM que abre el historial de conversaciones del chat. No es esta pestaña.</li>
+            <li><strong>Contexto reciente:</strong> el panel del chatbox con las últimas líneas y eventos que la IA tiene delante. Tampoco es esta pestaña.</li>
+          </ul>
+        </div>
+
+        <figure class="demo-fig">
+          <img src="assets/img/bgl-history.jpg" width="1540" height="920" loading="lazy" decoding="async" alt="Pestaña History de Background Life con filtros por NPC, búsqueda y filas por página, una lista de actividades con fecha, NPC, categoría y resumen, la primera fila desplegada con hora UTC e History ID, y paginación Previous, Page 1 of 4 y Next. Siete pines dorados numerados señalan las zonas.">
+          <figcaption><strong>Figura 15.</strong> Pestaña <strong>History</strong> (interfaz real con datos de ejemplo). La primera fila está expandida; las cifras y los textos son de muestra para que se vea cómo queda el registro. Pulsa la imagen para ampliarla.</figcaption>
+        </figure>
+
+        <div class="legend-grid">
+          <a class="legend-item" href="#bgl-history"><span class="legend-num">1</span><span><strong>Pestaña History:</strong> activa en dorado. Las otras dos pestañas son Background Life y Rumors.</span></a>
+          <a class="legend-item" href="#bgl-history"><span class="legend-num">2</span><span><strong>NPC:</strong> filtra por un NPC concreto. El desplegable muestra cuántas actividades tiene cada uno.</span></a>
+          <a class="legend-item" href="#bgl-history"><span class="legend-num">3</span><span><strong>Search:</strong> busca solo en el texto de la actividad, no en el nombre del NPC ni en la categoría. Ese texto interno suele estar en inglés: prueba <code>letter</code>, <code>travel</code>, <code>trade</code> o <code>error</code>.</span></a>
+          <a class="legend-item" href="#bgl-history"><span class="legend-num">4</span><span><strong>Rows:</strong> filas por página: 20, 50 o 100.</span></a>
+          <a class="legend-item" href="#bgl-history"><span class="legend-num">5</span><span><strong>Previous / Next:</strong> páginas. Al cambiar de filtro, búsqueda o filas vuelves a la página 1.</span></a>
+          <a class="legend-item" href="#bgl-history"><span class="legend-num">6</span><span><strong>Fila expandida (opcional):</strong> haz clic en una fila (o pulsa Enter/Espacio) para ver datos técnicos como la hora del servidor en UTC y el History ID; vuelve a pulsarla para cerrarla.</span></a>
+          <a class="legend-item" href="#bgl-history"><span class="legend-num">7</span><span><strong>Contador:</strong> total de actividades que cumplen los filtros actuales.</span></a>
+        </div>
+
+        <h3>Cómo leer una fila</h3>
+        <p>Cada fila tiene siempre las mismas cuatro piezas, de izquierda a derecha: <strong>fecha de Tamriel</strong>, <strong>NPC</strong>, <strong>categoría</strong> y <strong>texto de la actividad</strong>. La lista se ordena de lo más reciente a lo más antiguo. Las fechas son de juego; si una fila está desplegada, debajo verás además la fecha y hora reales del servidor en UTC y el identificador interno (<em>History ID</em>).</p>
+        <ul>
+          <li><strong>Fecha de Tamriel:</strong> día y hora de Skyrim en que ocurrió, por ejemplo <em>Tirdas, 14:20, 18th of Last Seed, 4E 202</em>. Si aparece <em>Unknown time</em>, el evento no tenía hora de juego válida.</li>
+          <li><strong>NPC:</strong> el nombre del protagonista de la actividad.</li>
+          <li><strong>Categoría:</strong> una etiqueta corta en inglés que resume el tipo de actividad (viaje, trabajo, carta…). Las categorías las ves en la tabla de abajo.</li>
+          <li><strong>Actividad:</strong> la frase que generó Background Life, por ejemplo <em>Hadvar travels from Whiterun to Riverwood...</em>. Puede estar en inglés porque es el texto interno que se guardó; no es un fallo de traducción del manual.</li>
+        </ul>
+        <div class="callout tech"><strong>🧪 Solo lectura</strong><p>La pestaña History no tiene botones para borrar ni editar entradas. Si quieres quitar actividad del contexto de un chat, usa la papelera de <strong>Contexto reciente</strong> o <strong>Delete Events</strong>; eso no borra el registro de Background Life.</p></div>
+        <div class="callout warn"><strong>⚠️ Search entiende inglés</strong><p>El texto de las actividades suele estar en inglés. Si buscas «carta» o «viaje» puede no salir nada aunque la actividad exista; prueba <code>letter</code>, <code>travel</code>, <code>trade</code>, <code>error</code> o <code>warning</code>. El filtro <strong>NPC</strong> no tiene ese problema: elige el nombre y ves todo lo suyo.</p></div>
+
+        <h3>Categorías que te encontrarás</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Categoría (badge)</th><th>Qué suele significar</th><th>Ejemplo típico</th></tr></thead>
+            <tbody>
+              <tr><td><code>travel</code></td><td>Viaje o desplazamiento a otro lugar.</td><td><em>Hadvar travels from Whiterun to Riverwood...</em></td></tr>
+              <tr><td><code>move</code></td><td>Moverse a un punto o seguir a alguien.</td><td><em>Lydia moves to the market stalls.</em></td></tr>
+              <tr><td><code>return_home</code></td><td>Volver a su base o lugar de origen.</td><td><em>Hadvar returns to Whiterun.</em></td></tr>
+              <tr><td><code>work</code></td><td>Trabajo, oficio, entrenamiento o tarea.</td><td><em>Lydia spends the morning training...</em></td></tr>
+              <tr><td><code>sleep</code>, <code>rest</code>, <code>relax</code></td><td>Dormir, descansar o relajarse.</td><td><em>Sven rests at the Sleeping Giant Inn.</em></td></tr>
+              <tr><td><code>socialize</code>, <code>dialogue</code></td><td>Hablar o socializar con otros NPC.</td><td><em>Camilla shares news with the villagers...</em></td></tr>
+              <tr><td><code>trade</code>, <code>give</code>, <code>find</code></td><td>Comerciar, dar objetos o buscar a alguien/algo.</td><td><em>Belethor haggles with a traveling merchant...</em></td></tr>
+              <tr><td><code>letter_out</code>, <code>letter_in</code>, <code>letter</code></td><td><code>letter_out</code>: tú escribes una carta al NPC (<em>Eleazar writes a letter to Hadvar</em>). <code>letter_in</code>: el NPC recibe tu carta. <code>letter</code>: el NPC te envía una carta.</td><td><em>Hadvar sends a letter to Eleazar.</em></td></tr>
+              <tr><td><code>rumor</code></td><td>El NPC difunde o genera un rumor.</td><td><em>Hadvar spreads a rumor in Whiterun...</em></td></tr>
+              <tr><td><code>guard</code>, <code>produce_consume</code></td><td>Vigilar una zona o consumir/producir algo.</td><td><em>Lydia keeps watch at the Whiterun gates.</em></td></tr>
+              <tr><td><code>warning</code>, <code>error</code></td><td>Aviso o problema al ejecutar una acción. Revisa el texto completo: suele explicar qué falló.</td><td><em>Could not resolve destination...</em></td></tr>
+              <tr><td><code>activity</code> u otras</td><td>Actividad sin categoría más específica, o una categoría propia del tipo de encuentro.</td><td><em>Belethor spends the afternoon...</em></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Las categorías y los textos son internos y pueden aparecer tal cual en inglés. Si buscas algo concreto en <strong>Search</strong>, escribe el término en inglés: <code>letter</code>, <code>travel</code>, <code>trade</code>, <code>error</code>, <code>warning</code>… Una búsqueda en español («carta», «viaje») puede no encontrar nada aunque la actividad exista.</p>
+
+        <h3>Recetas para encontrar lo que buscas</h3>
+        <div class="two-col">
+          <div class="card">
+            <h4>🔎 Seguir los pasos de un NPC</h4>
+            <ol>
+              <li>En <strong>NPC</strong>, elige a esa persona (verás el número de actividades entre paréntesis).</li>
+              <li>Pon <strong>Rows</strong> en 50 o 100 si esperas mucho movimiento.</li>
+              <li>Haz clic en una fila solo si quieres ver datos técnicos (hora del servidor e History ID); lo útil es la fecha de Tamriel y la actividad.</li>
+              <li>Usa <strong>Next</strong> para ir a días anteriores.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>✉️ Comprobar si una carta llegó</h4>
+            <ol>
+              <li>Elige el NPC y escribe <code>letter</code> en <strong>Search</strong>.</li>
+              <li>Verás tres pistas: <code>letter_out</code> (<em>writes a letter to...</em>, la escribiste tú), <code>letter_in</code> (<em>receives a letter from...</em>, la recibió) y <code>letter</code> (<em>sends a letter to...</em>, te la envió él).</li>
+              <li>Si no aparece <code>letter_in</code>, tu carta aún no consta como recibida; revisa la pestaña <a href="#bgl-cartas">Letters</a> de su ficha.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>⚠️ Buscar errores o avisos</h4>
+            <ol>
+              <li>Deja <strong>NPC</strong> en All NPCs y escribe <code>error</code> en <strong>Search</strong>.</li>
+              <li>Prueba también <code>warning</code> o <code>failed</code>; los textos internos están en inglés.</li>
+              <li>Si no sale nada, borra la búsqueda y revisa la actividad normal del NPC: quizá simplemente está en modo pasivo o no ha pasado Trigger Time.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>🗓️ Ver la actividad reciente de todos</h4>
+            <ol>
+              <li><strong>NPC → All NPCs</strong>, <strong>Search</strong> vacío y <strong>Rows → 20</strong>.</li>
+              <li>Las filas de arriba son lo más reciente. El contador te dice cuántas actividades hay en total.</li>
+              <li>Si la lista está vacía, mira <a href="#tips-bgl">Errores de Background Life</a> o pulsa <strong>Trigger Action</strong> en una tarjeta y vuelve a refrescar.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="callout tip"><strong>💡 History vacío o «No data received from server»</strong><ul><li><strong>No Background Life activity matches these filters</strong> con la lista vacía: no hay actividad que cumpla los filtros. Prueba All NPCs, borra Search y vuelve a la página 1.</li><li><strong>No data received from server</strong> en rojo: el panel no obtuvo respuesta del servidor; pasa cuando CHIM no está conectado o la conexión se cortó. Espera unos segundos y pulsa <strong>Refresh</strong> o reabre el panel; si el juego acaba de arrancar, dale tiempo. Si sigue igual, cierra Skyrim y vuelve a abrirlo con el acceso directo del lanzador.</li><li><strong>Lista vacía sin filtros</strong>: puede que ningún NPC tenga aún reglas activas, que Trigger Time no haya llegado o que el juego esté en pausa. Activa Actions en un NPC y usa Trigger Action para forzar una pasada.</li></ul></div>
+        <p>La captura de errores de la figura 18, en <a href="#tips-bgl">Tips y errores</a>, muestra este y otros mensajes de carga del panel para que los reconozcas de un vistazo.</p>
+
+        <details class="tech-details">
+          <summary>Nota técnica: de dónde sale History</summary>
+          <p>History lee la tabla <code>bgl_history</code> (<code>rowid</code>, <code>npc</code>, <code>gamets</code>, <code>ts</code>, <code>localts</code>, <code>data</code> y <code>category</code>). El filtro de NPC es una coincidencia exacta por nombre; <strong>Search</strong> hace un <code>ILIKE</code> sobre <code>data</code> (máximo 200 caracteres) y se lanza unos 300 ms después de dejar de escribir. <strong>Rows</strong> admite 20, 50 o 100 filas por página; la API limita el lote a 100 y ordena por <code>gamets DESC, ts DESC, rowid DESC</code>. La fecha de Tamriel se calcula con <code>convert_gamets2skyrim_long_date2</code>; la hora del servidor se formatea en UTC. La ficha del NPC reutiliza la misma tabla, pero limita a 20 los eventos de ese NPC. El runner ligero inserta las cartas que envía sin columna <code>category</code>, así que pueden aparecer como <code>activity</code> en lugar de <code>letter</code>.</p>
+        </details>
+      </section>
+
+      <!-- ===================== RUMORS ===================== -->
+      <section class="section" id="bgl-rumors">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Noticias del mundo</div>
+            <h2>Rumors: rumores que los NPC pueden mencionar</h2>
+          </div>
+        </div>
+        <p class="intro">La pestaña <strong>📰 Rumors</strong> sirve para crear y mantener los rumores y noticias que circulan por Skyrim. No son misiones ni diálogos fijos: son textos que CHIM añade al contexto de los NPC para que <em>puedan</em> hablar de ellos. Tú decides qué se rumorea, en qué zona y cuánto tiempo dura.</p>
+
+        <div class="callout tip">
+          <strong>📣 Cómo llega un rumor a la conversación</strong>
+          <ul>
+            <li><strong>Nace con fecha de juego.</strong> Al crearlo se le asigna la hora de juego actual y una duración en días. Sigue <em>activo</em> mientras no se superen esos días de juego; cuando vence pasa a <strong>Outdated Rumors</strong> y deja de entrar en el contexto normal de conversación, pero no se borra.</li>
+            <li><strong>En el diálogo normal</strong> se incluyen como máximo <strong>3 rumores activos</strong> que coincidan con tu hold/zona actual o con <strong>Skyrim</strong>. Los de Skyrim funcionan como comodín para todo el mapa; los de un hold concreto encajan cuando estás en esa zona. Si hay más de 3 activos que coincidan, CHIM incluye 3 y no hay prioridad configurable: para controlar cuál sale, mantén 3 o menos activos de esa zona.</li>
+            <li><strong>Background Life también los lee:</strong> los NPC con vida autónoma reciben rumores recientes de su zona (últimos 7 días de juego) para inspirar sus pensamientos y acciones.</li>
+            <li><strong>No es una orden.</strong> Que un rumor esté activo no garantiza que un NPC lo mencione ni que lo crea: la IA decide si encaja en la charla. Cuanto más local y creíble sea, mejor funciona.</li>
+            <li><strong>No todos los rumores los creas tú:</strong> los NPC con Background Life también pueden generar rumores propios al socializar o difundir noticias; aparecen en esta misma lista. Si el hold interno de uno de esos rumores no coincide con la lista del desplegable, al editarlo tendrás que elegir un hold válido.</li>
+          </ul>
+        </div>
+
+        <figure class="demo-fig">
+          <img src="assets/img/bgl-rumors.jpg" width="1540" height="920" loading="lazy" decoding="async" alt="Pestaña Rumors de Background Life con el botón Create Rumor, el contador 3 current y 2 outdated, dos columnas Current Rumors y Outdated Rumors con tarjetas de rumores en español, y botones Edit y Delete. Siete pines dorados numerados señalan las zonas.">
+          <figcaption><strong>Figura 16.</strong> Pestaña <strong>Rumors</strong> (interfaz real con datos de ejemplo). La columna izquierda tiene los rumores activos; la derecha, los caducados. Pulsa la imagen para ampliarla.</figcaption>
+        </figure>
+
+        <div class="legend-grid">
+          <a class="legend-item" href="#bgl-rumors"><span class="legend-num">1</span><span><strong>Pestaña Rumors:</strong> activa en dorado.</span></a>
+          <a class="legend-item" href="#bgl-rumors"><span class="legend-num">2</span><span><strong>Create Rumor:</strong> abre el formulario para añadir un rumor nuevo.</span></a>
+          <a class="legend-item" href="#bgl-rumors"><span class="legend-num">3</span><span><strong>Contador:</strong> cuántos rumores hay activos y cuántos caducados.</span></a>
+          <a class="legend-item" href="#bgl-rumors"><span class="legend-num">4</span><span><strong>Current Rumors:</strong> rumores vigentes. Son los que pueden entrar en el contexto de la conversación.</span></a>
+          <a class="legend-item" href="#bgl-rumors"><span class="legend-num">5</span><span><strong>Outdated Rumors:</strong> rumores vencidos. Ya no se usan en el diálogo normal, pero siguen aquí para consultarlos, editarlos o borrarlos.</span></a>
+          <a class="legend-item" href="#bgl-rumors"><span class="legend-num">6</span><span><strong>Tarjeta:</strong> arriba <em>Hold · Type</em>; debajo el texto del rumor y la fecha de creación con la duración en días.</span></a>
+          <a class="legend-item" href="#bgl-rumors"><span class="legend-num">7</span><span><strong>Edit / Delete:</strong> Edit abre el formulario para cambiar el rumor; Delete pide confirmación con un segundo clic en <em>Confirm</em> (unos 3,5 s).</span></a>
+        </div>
+
+        <h3>Crear o editar un rumor</h3>
+        <p>Pulsa <strong>Create Rumor</strong> para abrir el formulario. Si pulsas <strong>Edit</strong> en una tarjeta, se abre el mismo formulario con el título <em>Edit Rumor</em>, los datos ya cargados y el botón <em>Save Rumor</em>.</p>
+        <figure class="fig-760 demo-fig">
+          <img src="assets/img/bgl-rumor-modal.jpg" width="760" height="340" loading="lazy" decoding="async" alt="Formulario Create Rumor relleno con Hold Whiterun, Type Rumor, Length 7 días y un contenido en español sobre lobos atacando rebaños; abajo los botones Cancel y Create Rumor.">
+          <figcaption><strong>Figura 17.</strong> Formulario <strong>Create Rumor</strong> relleno con un ejemplo (interfaz real con datos de ejemplo): Hold, Type, Length (Days) y Content. El formulario de edición es idéntico, con el título <em>Edit Rumor</em> y el botón <em>Save Rumor</em>.</figcaption>
+        </figure>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Campo</th><th>Qué hace</th><th>Notas</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Hold</strong></td><td>Zona a la que se asocia el rumor.</td><td>Opciones del desplegable: <em>Skyrim</em>, <em>Whiterun</em>, <em>Eastmarch</em>, <em>Haafingar</em>, <em>The Reach</em>, <em>Hjaalmarch</em>, <em>The Pale</em>, <em>Falkreath</em>, <em>The Rift</em>, <em>Winterhold</em> y <em>Solstheim</em>. Equivalencias en español (con su ciudad principal): Whiterun = Carrera Blanca (Carrera Blanca); Eastmarch = Marca Oriental (Ventalia); Haafingar = Haafingar (Soledad); The Reach = La Cuenca (Markarth); Hjaalmarch = Marca de Hjaal (Morthal); The Pale = El Pálido (Lucero del Alba); Falkreath = Falkreath; The Rift = La Grieta (Riften); Winterhold = Hibernalia; Solstheim = Solstheim. <strong>Skyrim</strong> es el comodín global; los demás funcionan en su hold o zona asociada. Tu hold actual es la comarca donde estás en el juego: el panel no lo muestra como un campo aparte; si dudas, usa <em>Skyrim</em>.</td></tr>
+              <tr><td><strong>Type</strong></td><td>Etiqueta que acompaña al rumor en la tarjeta y en el contexto.</td><td>Texto libre. No hay lista cerrada; si se deja vacío se guarda <code>General</code>. Sirve para organizarte: <em>Rumor</em>, <em>Crime</em>, <em>Weather</em>, <em>Política</em>…</td></tr>
+              <tr><td><strong>Length (Days)</strong></td><td>Vida del rumor en días de juego, contados desde el momento de creación.</td><td>Entero mayor o igual que 1; por defecto 7. No hay máximo en la interfaz: para algo casi permanente usa un número alto (por ejemplo 3650). Se puede editar después.</td></tr>
+              <tr><td><strong>Content</strong></td><td>El texto que verán los NPC en su contexto.</td><td>Obligatorio. Tu texto se guarda tal cual y se usa en el idioma en que lo escribas; si lo escribes en español, entra en español. Los rumores generados automáticamente por los NPC pueden venir en inglés. Una o dos frases claras y verosímiles funcionan mejor que un párrafo largo; como solo caben 3 rumores como máximo, no lo llenes de detalles innecesarios.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout warn">
+          <strong>⚠️ Editar no reinicia el reloj</strong>
+          <p>Cuando editas un rumor cambian su hold, tipo, contenido y duración, pero <strong>la fecha de creación se conserva</strong>. Si un rumor está en <em>Outdated Rumors</em> y quieres reactivarlo, edítalo y sube <strong>Length (Days)</strong> por encima de los días de juego transcurridos desde que se creó; con los días justos seguirá caducado. Al contrario, bajar la duración puede hacer que caduque antes de lo previsto. Si el juego está en pausa y no avanza el tiempo de juego, los rumores no cambian de columna.</p>
+        </div>
+
+        <div class="three-col">
+          <div class="mini-card"><strong>✅ Crear</strong>Rellena Hold, Type, Length y Content y pulsa <em>Create Rumor</em>. Si falta el hold sale <em>Select a hold for this rumor</em>; si falta el texto, <em>Enter rumor content</em>; si la duración no es un entero ≥ 1, <em>Length (Days) must be a whole number of 1 or more</em>.</div>
+          <div class="mini-card"><strong>✏️ Editar</strong>Pulsa <em>Edit</em> en la tarjeta, cambia lo que quieras y guarda con <em>Save Rumor</em>. Los cambios se aplican al instante en la lista y en lo que saben los NPC.</div>
+          <div class="mini-card"><strong>🗑️ Borrar</strong>Pulsa <em>Delete</em>: el botón cambia a <em>Confirm</em> durante unos 3,5 s. Púlsalo otra vez para borrar. Si no, vuelve a <em>Delete</em>. Borrar es definitivo.</div>
+        </div>
+
+        <h3>Ejemplos de rumores que funcionan</h3>
+        <p>Escribe como si fueras un vecino o un viajero contando algo que ha oído. El texto se guarda tal cual y se usa en el idioma en que lo escribas. Copia solo el contenido y elige tú el hold, el tipo y los días.</p>
+        <div class="examples">
+          <div class="example">
+            <span class="ex-num">1</span>
+            <div class="ex-body"><span class="say">Se dice que los lobos han atacado los rebaños al este de Carrera Blanca y que los granjeros han pedido ayuda a los Compañeros.</span><span class="why"><strong>Hold:</strong> Whiterun · <strong>Type:</strong> Rumor · <strong>Length:</strong> 7 días. Peligro local concreto; fácil de comentar en la zona.</span></div>
+            <button class="copy-btn" type="button">Copiar</button>
+          </div>
+          <div class="example">
+            <span class="ex-num">2</span>
+            <div class="ex-body"><span class="say">Los viajeros aseguran que un carromato cargado de armas desapareció en el camino entre Falkreath y Helgen.</span><span class="why"><strong>Hold:</strong> Skyrim · <strong>Type:</strong> General · <strong>Length:</strong> 14 días. Noticia de alcance general; puede salir en cualquier hold.</span></div>
+            <button class="copy-btn" type="button">Copiar</button>
+          </div>
+          <div class="example">
+            <span class="ex-num">3</span>
+            <div class="ex-body"><span class="say">Se rumorea que una banda de ladrones está cobrando peaje en el puente de Ivarstead.</span><span class="why"><strong>Hold:</strong> The Rift · <strong>Type:</strong> Crime · <strong>Length:</strong> 5 días. Un problema muy local para una zona concreta.</span></div>
+            <button class="copy-btn" type="button">Copiar</button>
+          </div>
+          <div class="example">
+            <span class="ex-num">4</span>
+            <div class="ex-body"><span class="say">En la corte de Soledad se comenta que el jarl busca un espadachín de confianza para una misión discreta.</span><span class="why"><strong>Hold:</strong> Haafingar · <strong>Type:</strong> Política · <strong>Length:</strong> 10 días. Un rumor de corte que los NPC de Soledad pueden comentar con cautela.</span></div>
+            <button class="copy-btn" type="button">Copiar</button>
+          </div>
+          <div class="example">
+            <span class="ex-num">5</span>
+            <div class="ex-body"><span class="say">Los mineros de Markarth hablan de un filón de plata que apareció bajo la mina vieja.</span><span class="why"><strong>Hold:</strong> The Reach · <strong>Type:</strong> Riqueza · <strong>Length:</strong> 7 días. Da pie a conversaciones sobre trabajo, dinero o peligro.</span></div>
+            <button class="copy-btn" type="button">Copiar</button>
+          </div>
+          <div class="example">
+            <span class="ex-num">6</span>
+            <div class="ex-body"><span class="say">Los pescadores de Raven Rock aseguran que una tormenta de ceniza se acerca desde el este.</span><span class="why"><strong>Hold:</strong> Solstheim · <strong>Type:</strong> Rumor · <strong>Length:</strong> 7 días. Para dar ambiente a una zona concreta y lejana.</span></div>
+            <button class="copy-btn" type="button">Copiar</button>
+          </div>
+        </div>
+
+        <div class="callout warn">
+          <strong>🚫 Dos cosas que no funcionan como rumor</strong>
+          <ul>
+            <li><strong>Órdenes:</strong> «Dile a Hadvar que me dé 1000 monedas» o «Haz que los guardias me dejen pasar». Eso no es un rumor; para pedir cosas usa el chat (Standard, Director, Cheat Mode…).</li>
+            <li><strong>Información que el NPC no puede saber:</strong> detalles de tu partida que nadie ha presenciado, o cosas incoherentes con Skyrim. Un rumor debe sonar a algo que la gente podría haber oído o inventado.</li>
+          </ul>
+        </div>
+        <div class="callout tip"><strong>💡 Trucos para que se note</strong><ul><li>Si quieres que un rumor suene en toda Skyrim, créalo con <strong>Hold: Skyrim</strong>. Si quieres que sea un secreto local, usa el hold concreto y pruébalo hablando con NPC de esa zona.</li><li>Para un rumor que dure toda la partida, pon una duración muy alta (por ejemplo 3650 días) en lugar de ir renovándolo.</li><li>Si un NPC te habla de un rumor, puedes editarlo para corregir el texto o borrarlo si no te gusta cómo está influyendo en la conversación.</li><li>Revisa <strong>History</strong> con la categoría <code>rumor</code> si quieres ver qué rumores han difundido los propios NPC.</li></ul></div>
+
+        <details class="tech-details">
+          <summary>Nota técnica: cómo se guardan y se usan los rumores</summary>
+          <p>Los rumores viven en la tabla <code>rumors</code> (<code>id</code>, <code>gamets</code>, <code>ts</code>, <code>hold</code>, <code>content</code>, <code>type</code>, <code>rumor_length_days</code>). Al crear uno se guarda <code>max(gamets)</code> de <code>eventlog</code> como fecha de creación; editarlo no modifica <code>gamets</code> ni <code>ts</code>. La pestaña Rumors considera activo un rumor si <code>gamets + días * (24 / 0.0000024) &gt; último gamets</code>. En el prompt de diálogo, <code>build_rumor_prompt_xml</code> deduplica y añade como máximo 3 bloques <code>&lt;rumor&gt;</code> con tipo, ubicación y contenido; la consulta principal busca rumores activos del hold/localización actual y de Skyrim, con retroceso al hold y Skyrim, o solo Skyrim si no se conoce el hold. En Background Life, el runner activo consulta hasta 2 rumores recientes de la zona del NPC (últimos 7 días de juego, sin comprobar la caducidad); el runner ligero añade además los rumores cuyo hold coincida con su última ubicación desde la última interacción, por lo que puede recibir más de 2. La acción <code>SpreadRumors</code> del runner activo tiene 48 horas de juego de espera; el runner ligero también puede generar rumores sin ese cooldown. Borrar un rumor elimina la fila; Edit y Create llaman a la API de rumores del servidor.</p>
+        </details>
+      </section>
+
       <!-- ===================== TIPS ===================== -->
       <section class="section" id="tips">
         <div class="section-head">
@@ -1149,6 +1748,36 @@
             </tbody>
           </table>
         </div>
+
+        <h3 id="tips-bgl">Errores de Background Life, History y Rumors</h3>
+        <p>Estos son los avisos que más se ven en el panel de Background Life y en sus pestañas. La interfaz está en inglés; a la izquierda tienes el texto literal que aparece en pantalla.</p>
+        <figure class="fig-920 demo-fig demo-error">
+          <img src="assets/img/bgl-errors.jpg" width="940" height="675" loading="lazy" decoding="async" alt="Tres recortes del panel de Background Life mostrando avisos de error cuando el servidor no responde: Could not load dashboard: Load failed y Background Life NPCs could not be loaded en la pestaña principal; No data received from server en History; y Could not load rumors: Load failed en Rumors.">
+          <figcaption><strong>Figura 18.</strong> Los tres avisos de carga del panel cuando CHIM no responde (interfaz real, con el fallo reproducido). Si ves algo así, espera unos segundos y pulsa <strong>Refresh</strong>; si sigue igual, cierra Skyrim y vuelve a abrirlo con el lanzador.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Lo que ves</th><th>Qué suele significar</th><th>Qué hacer</th></tr></thead>
+            <tbody>
+              <tr><td><code>Could not load dashboard: Load failed</code><br><code>Background Life NPCs could not be loaded.</code><br><code>Could not load rumors: Load failed</code></td><td>El panel no puede hablar con el servidor de CHIM: no está arrancado, se acaba de reiniciar o se cortó la conexión (por ejemplo, si el juego sigue abierto con el servidor caído).</td><td>Espera unos segundos y pulsa <strong>Refresh</strong> o reabre el panel. Si sigue igual, cierra Skyrim y vuelve a abrirlo con el acceso directo del lanzador para que arranque CHIM; si acabas de empezar, espera a que cargue la partida. Si no se arregla, avisa a quien te instaló CHIM.</td></tr>
+              <tr><td><code>No data received from server</code> (en History, en rojo)</td><td>History pidió los datos al servidor y no obtuvo respuesta; es el mismo tipo de fallo de conexión que los avisos de carga.</td><td>Espera unos segundos y pulsa <strong>Refresh</strong> o reabre el panel. Si sigue igual, cierra Skyrim y vuelve a abrirlo con el acceso directo del lanzador; si no se arregla, avisa a quien te instaló CHIM. No es que no tengas actividad: es que el panel no recibió la respuesta.</td></tr>
+              <tr><td><code>No Background Life activity matches these filters.</code></td><td>No hay actividad que cumpla los filtros actuales (o no hay actividad todavía).</td><td>Pon NPC en All NPCs, borra Search y vuelve a la página 1. Si sigue vacío sin filtros, revisa que el NPC tenga reglas activas y Trigger Time; prueba <strong>Trigger Action</strong>.</td></tr>
+              <tr><td><code>NPC has not been discovered by CHIM</code></td><td>CHIM todavía no tiene ficha de ese NPC, o el desplegable de Nearby NPC apunta a alguien que no ha registrado.</td><td>Habla o interactúa con el NPC en el juego, acércate y pulsa <strong>Refresh</strong>; después elige el NPC en Nearby NPC.</td></tr>
+              <tr><td>Las casillas de <strong>Selected NPC Settings</strong> están desactivadas, o al tocar Rules salta <code>Enable Background Life before changing NPC settings</code></td><td>No hay un NPC cercano válido seleccionado, CHIM no lo conoce o no está inscrito. También pasa si activaste Show all NPC coordinates y tocas las Rules de una tarjeta que no pertenece a Background Life.</td><td>Elige un NPC en Nearby NPC y pulsa <strong>Add to Background Life</strong>; si la tarjeta vino de Show all NPC coordinates, acércate al NPC y inscríbelo con Nearby NPC o desmarca esa casilla.</td></tr>
+              <tr><td><strong>Request Letter</strong> deshabilitado; el aviso dice <code>Turn on Letters for X to request a letter</code></td><td>El NPC no tiene la regla <strong>Letters</strong> activada.</td><td>Activa <strong>Letters</strong> en sus Rules (columna derecha o tarjeta) y vuelve a pulsar Request Letter.</td></tr>
+              <tr><td><code>A letter to X is still waiting for the courier.</code></td><td>Ya hay una carta tuya esperando mensajero para ese NPC; solo puede haber una en esa fase.</td><td>Espera a que el mensajero la recoja o a que se entregue; puedes ver el estado en la pestaña <strong>Letters</strong> de la ficha.</td></tr>
+              <tr><td><code>The courier service takes no more letters today. Try again tomorrow.</code></td><td>El servidor tiene un límite diario de cartas y se ha alcanzado. En la configuración por defecto ese límite es 0 (sin límite), así que solo aparece si alguien lo activó.</td><td>Prueba al día siguiente de juego o revisa la configuración de cartas del servidor.</td></tr>
+              <tr><td><code>Letters are not available yet. Run the database update.</code></td><td>La base de datos del servidor no tiene la tabla de cartas (<code>bgl_letters</code>); suele pasar tras actualizar CHIM sin completar la actualización de la base de datos.</td><td>Pide a quien te instaló CHIM que actualice el servidor o complete la actualización de su base de datos. No es un problema de tu partida.</td></tr>
+              <tr><td><code>Trigger Action failed...</code>, <code>Request Letter failed...</code>, <code>Coordinate update failed...</code> o <code>Background Life request timed out</code></td><td>Fallo de comunicación o del proceso que atiende la petición: el servidor está ocupado o caído, la espera superó el límite o no se pudo lanzar la tarea. Un «failed» no significa que el juego esté en pausa; si el proceso termina pero el NPC se salta la pasada, suele responder «completed» sin cambiar nada.</td><td>Pulsa la acción, cierra el panel con la X, deja pasar unos segundos y vuelve a intentarlo; si se repite, pulsa Refresh y mira History. Si sigue fallando, avisa a quien te instaló CHIM.</td></tr>
+              <tr><td>Pulso Trigger Action y no veo nada cambiar</td><td>La petición se procesa en segundo plano y depende del modelo y de las reglas. La cabecera de la lista dice «completed» cuando la petición termina, aunque el NPC puede no haber hecho nada visible o estar en modo pasivo.</td><td>Espera, cierra el panel, pulsa Refresh y abre History o la ficha. Activa Actions si quieres el ciclo activo completo; recuerda que con Actions apagado la pasada forzada aún puede generar pensamientos, cartas, rumores o un desplazamiento sencillo.</td></tr>
+              <tr><td>Un rumor no aparece en la conversación</td><td>Puede estar caducado, ser de otro hold, haber otros 3 rumores activos ocupando el cupo o que el NPC no lo haya mencionado.</td><td>Revisa Hold y Length; crea uno con Hold Skyrim o el hold actual; deja 3 o menos rumores activos para esa zona; habla con más NPC. No es una respuesta garantizada.</td></tr>
+              <tr><td>El formulario de rumor no se guarda: <code>Select a hold for this rumor</code>, <code>Enter rumor content</code> o <code>Length (Days) must be a whole number of 1 or more</code></td><td>Falta el hold o el contenido, o la duración no es un entero mayor o igual que 1.</td><td>Selecciona un hold, escribe el contenido y pon un número entero de días (por defecto 7).</td></tr>
+              <tr><td>Create NPC: <code>Creation is still pending...</code>; o el juego no confirma el spawn</td><td>El perfil se guardó, pero el juego no respondió a tiempo (en pausa, en un menú o cargado).</td><td>Deja Skyrim despierto y sin pausa; vuelve a enviar el formulario con <strong>el mismo nombre</strong>. Se reanuda la creación, no se duplica.</td></tr>
+              <tr><td>Create NPC: <code>An NPC named ... already exists</code> o <code>This NPC is already being created</code></td><td>Ya hay un NPC con ese nombre, o hay una creación en curso para ese nombre. Si es una creación BGL ya completada, reenviar el mismo nombre responde que ya estaba creado.</td><td>Elige otro nombre o espera unos segundos y vuelve a intentarlo con el mismo si ya estaba en curso.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout tip"><strong>💡 Para probar rápido</strong><p>Guarda la partida, baja Trigger Time (por ejemplo a 6), activa Actions en un NPC que no llevas contigo y pulsa <strong>Trigger Action</strong>. Cierra el panel con la X, deja el juego despierto unos segundos y vuelve a abrir History. El panel pausa el juego mientras está delante, así que las órdenes que lanzas desde él surten efecto cuando lo cierras.</p></div>
       </section>
 
       <!-- ===================== CHULETA ===================== -->
@@ -1187,6 +1816,12 @@
               <tr><td>Que un NPC comente lo que estoy viendo</td><td>Soulgaze</td><td>—</td><td>Describe Scene</td></tr>
               <tr><td>Activar o desactivar la captura de charlas vanilla</td><td>Vanilla Dialogue</td><td>—</td><td>Botón ON / OFF</td></tr>
               <tr><td>Añadir o quitar un NPC de Background Life</td><td>Add BGL / Remove BGL</td><td>—</td><td>Junto a Current Target</td></tr>
+              <tr><td>Que un NPC viva su vida cuando no lo miro</td><td>Background Life → Add + Rules</td><td>—</td><td>Panel → Actions ON (y Letters si quieres cartas)</td></tr>
+              <tr><td>Ver dónde está y qué ha hecho un NPC</td><td>Background Life → mapa / tarjeta / History</td><td>—</td><td>Clic en la tarjeta o en su marcador; History → NPC</td></tr>
+              <tr><td>Que un NPC me escriba una carta</td><td>Letters ON + Request Letter / Reply</td><td>—</td><td>10 oro y ~6 h por defecto; una carta esperando mensajero a la vez</td></tr>
+              <tr><td>Crear un NPC nuevo con perfil propio</td><td>Background Life → Create NPC</td><td>—</td><td>Nombre único; el juego debe seguir abierto y sin pausa</td></tr>
+              <tr><td>Poner a circular un rumor en mi zona</td><td>Rumors → Create Rumor</td><td>—</td><td>Hold + Type + días + contenido</td></tr>
+              <tr><td>Revisar la actividad de todos los NPC</td><td>History → filtros</td><td>—</td><td>NPC, Search, Rows 20/50/100</td></tr>
             </tbody>
           </table>
         </div>
@@ -1287,17 +1922,64 @@
               <li>Recuerda: el modo decide quién puede responder; que la charla continúe depende también de la probabilidad y las rondas del perfil.</li>
             </ol>
           </div>
+          <div class="card">
+            <h4>🌍 10. Dar vida autónoma a un NPC que no llevas contigo</h4>
+            <ol>
+              <li>Elige a alguien que se quede en una ciudad, en tu casa o fuera de tu grupo: las pasadas programadas de Background Life se omiten mientras el NPC está a tu lado.</li>
+              <li>Acércate a él y abre <strong>menú principal de CHIM → Background Life</strong>; en <strong>Nearby NPC</strong>, elígelo y pulsa <strong>Add to Background Life</strong>. Si está lejos y ya está inscrito, cambia sus reglas desde los botones Rules de su tarjeta; si no está inscrito, tendrás que acercarte cuando puedas.</li>
+              <li>Activa <strong>Actions</strong>, <strong>Letters</strong> y <strong>Tracking</strong> en sus Rules. Deja el combate apagado.</li>
+              <li>Pulsa <strong>Update All NPC Coords</strong>, cierra el panel con la X, espera unos segundos y vuelve a abrirlo y refrescar el mapa; estará en su marcador.</li>
+              <li>Cuando quieras ver qué ha hecho, abre <strong>History</strong> o su ficha. Para forzar una pasada: <strong>Trigger Action</strong>, cierra el panel y espera; el resultado aparece en History.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>✉️ 11. Escribir una carta y responder</h4>
+            <ol>
+              <li>Inscribe al NPC y activa <strong>Letters</strong> en sus reglas. Deja que no esté pegado a ti si quieres que pueda actuar.</li>
+              <li>Pulsa <strong>Write Letter</strong> en su tarjeta o <strong>Write to</strong> en su ficha; escribe una carta breve y pulsa <strong>Send by Courier</strong>. Por defecto son 10 de oro y unas 6 horas de juego.</li>
+              <li>Cierra el panel, deja el juego despierto y espera al mensajero: aparecerá cerca de ti para recoger la carta y cobrar la tarifa. En la ficha → <strong>Letters</strong> verás <em>Waiting for courier</em>, <em>In transit</em> y <em>Delivered</em>.</li>
+              <li>El NPC contestará cuando le toque una pasada de Background Life (si Letters sigue activo); puede tardar. Si quieres animarle, pulsa <strong>Request Letter</strong> y cierra el panel: se salta la espera, pero la carta no está garantizada.</li>
+              <li>Cuando llegue su nota con el mensajero clásico, léela y abre la ficha → <strong>Letters</strong> → <strong>Reply</strong> para contestar citando la suya.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>🛠️ 12. Crear una curandera en Carrera Blanca</h4>
+            <ol>
+              <li>Guarda la partida y pulsa <strong>Create NPC</strong> en Background Life.</li>
+              <li>Rellena: <em>Elena</em>, mujer (<code>female</code>), bretona (<code>Breton</code>), maga (<code>mage</code>), Carrera Blanca (<code>Whiterun</code>); escribe un Background, Speech Style y Goals concretos (tienes un ejemplo en <a href="#bgl-crear">Create NPC</a>).</li>
+              <li>Pulsa <strong>Create NPC</strong>. Si el panel sigue delante, ciérralo con la X; deja Skyrim abierto y sin pausa hasta que confirme (puede tardar hasta un minuto). El NPC aparecerá en Carrera Blanca, no delante de ti.</li>
+              <li>Cuando aparezca en la lista, revisa su ficha y sus reglas. Si se queda en <em>still pending</em>, vuelve a enviar el mismo nombre sin duplicarlo.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>📰 13. Poner a circular un rumor</h4>
+            <ol>
+              <li>Abre <strong>Rumors → Create Rumor</strong>.</li>
+              <li>Elige Hold <em>Whiterun</em> (Carrera Blanca) o <em>Skyrim</em> para todo el mapa, Type <em>Rumor</em>, Length 7 y escribe una noticia local creíble en español.</li>
+              <li>Pulsa <strong>Create Rumor</strong>: aparecerá en <em>Current Rumors</em>.</li>
+              <li>Habla con NPC de esa zona y observa si lo sacan; si quieres más control, edita el texto o la duración desde la tarjeta. Recuerda que solo entran 3 rumores activos como máximo: si creas muchos, unos pueden quedar fuera.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h4>📚 14. Investigar qué pasó mientras estabas fuera</h4>
+            <ol>
+              <li>Abre <strong>History</strong> y elige el NPC en el filtro.</li>
+              <li>Pon <strong>Rows</strong> en 50 si esperas muchos eventos. Para buscar, escribe el término en inglés: <code>letter</code> para cartas, <code>error</code> o <code>warning</code> para problemas.</li>
+              <li>Lo útil de cada fila es la fecha de Tamriel y la frase de actividad. Haz clic en una fila solo si quieres ver datos técnicos (hora del servidor e History ID).</li>
+              <li>En la ficha del NPC, mira <strong>Inner Thoughts</strong> para entender su versión de lo ocurrido.</li>
+            </ol>
+          </div>
         </div>
       </section>
 
       <footer>
-        <span>CHIM Chat · Manual de uso · Versión 1.0 · 28 dic 2026</span>
+        <span>CHIM Chat · Manual de uso · Versión 1.1 · 28 dic 2026</span>
         <span>Hecho para jugadores de <a href="https://github.com/freddyeleazar/chim-chatbox-manual" target="_blank" rel="noopener">CHIM</a> · <a href="#inicio">Volver arriba ↑</a></span>
       </footer>
     </div>
   </main>
 
   <button class="to-top" type="button" aria-label="Volver arriba">↑</button>
-  <script src="assets/js/manual.js?v=1.3"></script>
+  <script src="assets/js/manual.js?v=1.4"></script>
 </body>
 </html>

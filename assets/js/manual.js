@@ -40,12 +40,13 @@
 
   // Figures: zoom hint, keyboard access and lazy loading support
   document.querySelectorAll('figure img').forEach((img) => {
-    if (!img.closest('figure').querySelector('.zoom-hint')) {
+    const figure = img.closest('figure');
+    if (!figure.querySelector('.zoom-hint')) {
       const hint = document.createElement('span');
       hint.className = 'zoom-hint';
       hint.setAttribute('aria-hidden', 'true');
       hint.textContent = '🔍 Ampliar';
-      img.closest('figure').appendChild(hint);
+      (figure.querySelector('figcaption') || figure).appendChild(hint);
     }
     img.tabIndex = 0;
     img.setAttribute('role', 'button');
@@ -61,6 +62,7 @@
   }).filter(Boolean);
 
   let ticking = false;
+  let lastActiveLink = null;
   function updateActive() {
     const marker = window.scrollY + window.innerHeight * 0.32;
     let best = null;
@@ -71,8 +73,24 @@
     if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4 && targets.length) {
       best = targets[targets.length - 1];
     }
-    navLinks.forEach((a) => a.classList.remove('active'));
-    if (best) best.a.classList.add('active');
+    navLinks.forEach((a) => {
+      a.classList.remove('active');
+      a.removeAttribute('aria-current');
+    });
+    if (best) {
+      best.a.classList.add('active');
+      best.a.setAttribute('aria-current', 'location');
+      if (best.a !== lastActiveLink) {
+        lastActiveLink = best.a;
+        const side = best.a.closest('.sidebar');
+        if (side) {
+          const sr = side.getBoundingClientRect();
+          const ar = best.a.getBoundingClientRect();
+          if (ar.top < sr.top + 12) side.scrollTop -= (sr.top + 12 - ar.top);
+          else if (ar.bottom > sr.bottom - 12) side.scrollTop += (ar.bottom - (sr.bottom - 12));
+        }
+      }
+    }
     const topBtn = document.querySelector('.to-top');
     if (topBtn) topBtn.classList.toggle('show', window.scrollY > 620);
     ticking = false;
